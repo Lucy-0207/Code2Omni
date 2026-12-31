@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light"><title>完整作品 · Code2Omni</title>
+<meta name="description" content="我们提出了 Code2Omni，一种基于统一代码表示的多模态生成与编辑方法，并将其封装为可供大语言模型使用的 Skill。">
+<link rel="icon" href="omni-mark.svg"><link rel="preload" as="image" href="stills/ode.jpg">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="postcard.css">
+<link rel="stylesheet" href="cues.css">
+<script defer src="evidence.js"></script><script defer src="cues.js"></script><script defer src="chapter-player.js?v=20261231"></script><script defer src="postcard.js"></script>
+<style id="editorial-revision">
+:root{--paper:#f8f7f2;--ink:#22221f;--quiet:#605e59;--line:#d6d2c9;--accent:#963f30;--pine:#28645e;--reading:710px}
+.wide{width:min(1056px,100% - 2*var(--gutter))}
+#title{padding-block:clamp(58px,8vw,112px) clamp(36px,4vw,62px)}
+h1{font-size:clamp(58px,10.5vw,146px)}
+.chapter p,.prose p,.terms{font-size:clamp(16px,1.25vw,18px);line-height:1.83;letter-spacing:.012em}
+.prose p{font-family:inherit}
+.chapter p,.prose p{margin-bottom:1.12em}
+.chapter h2{padding-top:28px;margin-block:clamp(80px,8vw,130px) clamp(36px,4vw,65px)}
+.chapter h2 strong{font-size:clamp(42px,5vw,69px);letter-spacing:-.045em}
+.chapter h2 span{font-size:clamp(25px,3vw,43px)}
+.chapter h3{font-size:clamp(25px,2.4vw,34px);margin-block:clamp(55px,6vw,90px) 22px}
+.chapter h4,.prose h2{font:500 clamp(20px,2vw,24px)/1.55 var(--serif);margin-bottom:15px}
+.chapter blockquote{font-size:clamp(21px,1.9vw,27px);line-height:1.68;margin-block:36px!important;padding-left:1em;border-left:2px solid var(--accent)}
+.terms{margin-block:26px}.terms li{padding:11px 0}
+.case,#postcard{margin-block:clamp(35px,4vw,58px) clamp(44px,5.5vw,85px)}
+.case figcaption{font-size:clamp(22px,2.05vw,28px)}
+#xiaoman,#vocal,#friends,.pc-case #pc-out{max-width:960px;margin-inline:auto}
+.diagram,.listing{margin-block:36px}.diagram figcaption{padding-bottom:22px}
+.note,.explain{font-size:14px;line-height:1.76;color:var(--quiet)}
+.hint{font-size:13px;color:var(--quiet);margin-top:12px;line-height:1.7}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.player :focus-visible{outline-color:white;outline-offset:-4px}
+#sewing .stage{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(265px,1fr);align-items:center;column-gap:clamp(16px,2vw,32px)}
+#sewing :is(.cues,.tracks,.hint){grid-column:1/-1}
+.live{display:grid;align-self:stretch;grid-template-rows:auto 1fr 1fr 1.6fr;align-items:center;padding-block:12px;border-block:1px solid var(--line);font:20px/1.4 var(--serif);min-width:0;gap:9px}
+.live time,.live small{font:12px/1.6 var(--mono);color:var(--quiet)}.live time{float:right}
+.live small,.live code{display:block}
+.live code{font:13px/1.56 var(--mono);color:var(--accent);overflow-wrap:anywhere}
+.live .line:nth-child(3) code{color:var(--pine)}.live .line.rest code{color:var(--quiet)}
+.tracks{margin-top:18px}
+.lane{display:grid;grid-template-columns:50px minmax(0,1fr);align-items:center;font-size:14px}
+.lane>div{height:34px;position:relative;background:linear-gradient(var(--line),var(--line)) center/100% 1px no-repeat;color:var(--accent)}
+.lane:nth-child(2)>div{color:var(--pine)}.lane:last-child>div{color:#775323}
+.lane>div:after,.gauge>div:after,.osc:after{content:'';position:absolute;top:0;left:var(--head,0%);height:100%;width:1px;background:var(--ink);pointer-events:none}
+.lane button{position:absolute;top:0;height:100%}
+.lane button:after{content:'';display:block;background:currentColor;height:14px;margin-right:1px;opacity:.38}
+.lane button:is(:hover,:focus-visible,[aria-current]):after{opacity:1;height:22px}
+.distance{margin-block:24px 10px}
+.axis,.points{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;font:19px/1.5 var(--serif)}
+.axis time,.gauge output{font:12px var(--mono);text-align:right}
+.gauge{display:grid;grid-template-columns:68px minmax(0,1fr) 82px;font-size:13px;align-items:center;border-bottom:1px solid var(--line)}
+.gauge>div,.osc{position:relative;min-width:0}
+.gauge svg{display:block;width:100%;height:46px;fill:none;stroke:var(--pine)}
+.gauge polyline{vector-effect:non-scaling-stroke;stroke-width:1.6}
+.gauge>div:after,.osc:after{background:var(--accent)}
+.points button,.solos button{font:13px/1.5 var(--mono);color:var(--accent);min-height:44px}
+.ears{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,4.3vw,68px)}
+.solos{display:flex;flex-wrap:wrap;gap:0 15px}
+.solos button:disabled{color:var(--quiet);cursor:default}
+.solos button[aria-pressed=true]{border-bottom:1px solid}
+.solo,#xiaoman .cue-trace.sounding{color:var(--accent);background:#eee4d7}
+.solo .cue-plot:after{content:'';position:absolute;inset:0 auto 0 var(--single,0%);width:1px;background:var(--accent)}
+.duo.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:12px}
+.side video{width:100%;display:block;aspect-ratio:16/9;background:#171611}
+.side span{display:block;font-size:13px;line-height:44px;text-align:center}
+.compare{min-height:44px;font-size:14px}
+.compare[aria-pressed=true]{color:var(--accent);border-bottom:1px solid currentColor}
+.case .switches{flex-wrap:wrap;gap:0 18px}
+.trade{padding-top:18px;border-top:1px solid var(--ink);margin-bottom:clamp(42px,6vw,82px)}
+.trade h4{margin:0 0 20px}.trade i{color:var(--accent);margin-right:1em}
+.beforeafter{display:grid;grid-template-columns:minmax(0,1fr) 7% minmax(0,1fr);align-items:center}
+.beforeafter b{display:block;font:16px/1.55 var(--serif);margin-bottom:12px}
+.beforeafter>span{font:30px var(--serif);text-align:center;color:var(--accent)}
+.beforeafter .pc-score{margin-top:0}
+.beforeafter img{width:100%;aspect-ratio:2100/1320}
+.beforeafter .pc-score img{aspect-ratio:1200/326}
+.beforeafter svg{width:100%;display:block;color:var(--pine)}
+.beforeafter div:last-child svg{color:var(--accent)}
+.trade pre{margin:20px 0 12px;padding:16px clamp(14px,2vw,24px);background:#eeece5}
+.trade pre,.trade code,.plates code{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.65 var(--mono);color:#803926}
+.flow{text-align:center;max-width:900px;font-size:15px;line-height:1.6}
+.branches,.strips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5%;text-align:center;font-size:15px}
+.branches>div,.solve,.finish{padding:14px 10px;background:#efece4;display:grid;align-content:center;min-width:0;overflow-wrap:anywhere}
+.branches b,.flow b{font-weight:550}
+.branches small,.flow small{display:block;color:var(--quiet);font-size:14px;line-height:1.65;margin-top:4px}
+.flow em,.route{font:21px/1.45 var(--serif);color:var(--accent);display:block}
+.flow .fork{display:block;width:100%;height:30px;fill:none;stroke:#958e83}
+.reverse{transform:rotate(180deg)}
+.scoreline{background:#252823;color:var(--paper);padding:18px 8px}
+.scoreline b{font:22px/1.6 var(--serif)}.scoreline small{color:#e1d8c9}
+.scoreline>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:12px 4%;padding:10px 0;border-block:1px solid #ffffff40}
+.scoreline span+span{border-left:1px solid #ffffff40}
+.solve,.finish{width:min(92%,480px);margin:auto}
+.finish{background:#873c30;color:white}.finish small{color:white}
+.returnpath{position:relative;isolation:isolate}.returnpath:before{content:"";position:absolute;left:-15px;top:70px;bottom:10px;width:calc(50% + 15px);border:1px dashed #b29884;border-right:0;pointer-events:none;z-index:-1}
+.returnpath:after{content:"";position:absolute;top:66px;left:-8px;border-block:4px solid transparent;border-left:7px solid var(--accent)}
+.loop{width:fit-content;max-width:96%;margin:16px auto 0;background:var(--paper);padding-inline:12px;font-size:14px;color:#833a2c}
+.live .line{align-self:start}.live .line:last-child{min-height:86px}
+#sewing .note:empty{display:none}.solos button:not(:disabled):before{content:"▷ ";font:12px var(--mono)}.solos button[aria-pressed=true]:before{content:"Ⅱ "}
+@media(max-width:520px){.points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.points button{line-height:1.8;white-space:pre-line}.points button+button{border-left:1px solid var(--line)}.live{align-items:start}.live .line{min-height:80px}}
+.route{text-align:center;padding:15px;font-size:16px}
+.strips{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;text-align:left;color:var(--quiet);font-size:14px}
+.strips b{color:var(--ink);font-weight:500}.strips img{display:block;width:100%;height:auto;margin-bottom:12px}
+.plates code{display:block;margin-top:6px}
+.forknote{font-size:14px}.forknote div{margin:14px 0;padding-bottom:7px;border-bottom:4px solid var(--accent)}
+.forknote div+div{width:72%;border-color:var(--pine)}
+.listen svg{width:100%;height:168px;display:block}
+@media(max-width:840px){
+ #sewing .stage{display:block}
+ .live{margin-top:14px;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto}
+ .live>div:first-child,.live .line:last-child{grid-column:1/-1}
+ .live small{font-size:11px}.live code{font-size:12px}.live .line:last-child{min-height:76px}
+ .duo.open{display:block}.side{margin-top:10px}
+ .case .player{margin-inline:0}
+}
+@media(max-width:680px){
+ h1{font-size:16vw}.chapter h2 strong{font-size:10vw}.chapter h2 span{margin-bottom:8px}
+ .trade .beforeafter,.strips{display:block}.strips>div+div{margin-top:24px}
+ .beforeafter>span{display:block;transform:rotate(90deg);line-height:1.55}
+ .beforeafter b{font-size:16px}.trade pre,.trade code,.plates code{font-size:12px}
+ .branches{gap:10px;font-size:14px}.branches small,.flow small{font-size:13px}
+ .branches>div{padding:10px 6px}.flow figcaption{text-align:left}
+ .scoreline b{font-size:19px}.scoreline>div{grid-template-columns:1.4fr 1fr 1fr 1fr;margin:10px 0;font-size:13px}
+ .points button{font-size:12px}.solos{column-gap:12px}.solos button{font-size:12px}
+ .case figcaption span{font-size:12px}.case .cue-head time{white-space:normal}
+}
+</style><link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="extra-cases.css"><link rel="stylesheet" href="editorial-next.css"><script defer src="studio-data.js"></script><script defer src="workbench-data.js"></script><script defer src="workbench.js?v=1356"></script><script defer src="chapter-extra.js?v=20261231"></script><script defer src="editorial-next-figures.js"></script>
+<link rel="stylesheet" href="interactive-next.css?v=20261230-2"><link rel="stylesheet" href="workbench.css"><link rel="stylesheet" href="workbench-light.css?v=1336"><link rel="stylesheet" href="publication-final.css?v=1424"><script defer src="opening-scroll.js?v=1354"></script><link rel="stylesheet" href="release-links.css?v=20261230-1530"><link rel="stylesheet" href="chapter-layout.css?v=20261231"><script defer src="chapter-nav.js?v=20261231"></script></head>
+<body data-chapter="showcase"><svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3.2Q6 2.2 7 2.8L21 11.4Q22 12 21 12.6L7 21.2Q6 21.8 6 20.8Z"/></symbol><symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="4" stroke-linecap="butt" d="M8 4v16m8-16v16"/></symbol><symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 010 8M19 5a10 10 0 010 14"/></symbol><symbol id="i-muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6l-6 6"/></symbol><symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol><symbol id="i-exit" viewBox="0 0 24 24"><path d="M9 4v5H4m11-5v5h5m0 6h-5v5m-6 0v-5H4"/></symbol><symbol id="i-down" viewBox="0 0 24 24"><path d="M12 2v19m-7-7 7 7 7-7"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h14"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19L19 5"/></symbol><symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 12h1m3-3v6m3-10v14m3-16v18m3-14v10m3-8v6m3-3h1"/></symbol></svg>
+<header class="omni-top"><div class="top-inner"><a class="omni-brand" href="index.html" aria-label="Code2Omni"><img src="omni-mark.svg" width="36" height="36" alt=""><span>Code<span class="brand-two">2</span>Omni</span></a><div class="top-nav"><a class="chapter-link" href="index.html"><span class="chapter-number">01</span><span>总览</span></a><a class="chapter-link" href="enables.html"><span class="chapter-number">02</span><span>创作能力</span></a><a class="chapter-link" href="works.html"><span class="chapter-number">03</span><span>技术实现</span></a><a class="chapter-link selected" href="showcase.html" aria-current="page"><span class="chapter-number">04</span><span>完整作品</span></a></div><div class="top-actions"><a class="language-link" href="showcase.en.html" data-locale-link lang="en">EN</a><a class="repository-link" href="https://github.com/Lucy-0207/Code2Omni" target="_blank" rel="noopener" aria-label="GitHub repository"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.86c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.58 9.58 0 0 1 5.01 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.76c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg><span>GitHub</span></a><button type="button" class="mobile-nav-toggle" aria-controls="chapter-sidebar" aria-expanded="false" aria-label="展开章节目录"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></div><div class="chapter-progress" aria-hidden="true"></div></header><div class="chapter-shell"><aside class="chapter-sidebar" id="chapter-sidebar" aria-label="章节目录"><div class="side-inner"><div class="side-eyebrow">阅读导航</div><a class="chapter-link" href="index.html"><span class="chapter-number">01</span><span>总览</span></a><a class="chapter-link" href="enables.html"><span class="chapter-number">02</span><span>创作能力</span></a><a class="chapter-link" href="works.html"><span class="chapter-number">03</span><span>技术实现</span></a><a class="chapter-link selected" href="showcase.html" aria-current="page"><span class="chapter-number">04</span><span>完整作品</span></a><div class="chapter-subnav"><a data-section="carmen-study" href="#carmen-study">卡门</a><a data-section="finale" href="#finale">终章 · 山河报时</a></div><a class="side-credit" href="index.html#attribution">素材与署名 <span>↗</span></a></div></aside><main class="chapter-main" id="main-content"><section id="showcase" class="chapter"><h2 class="wide"><span>04</span><strong>完整作品</strong></h2><p>从短案例走向完整作品。以下两部影片结合多种视觉、听觉内容与共享时间轴，展示它们在较长叙事中的协同创作。</p></section><section class="wide carmen-study" id="carmen-study"><div class="edit-kicker">完整创作 · 歌剧</div><h3>卡门</h3><p>一段结合演唱、乐团伴奏、旁白和人物动作的完整歌剧舞台创作。</p><video controls playsinline preload="none" src="media/carmen/Carmen-D18-master-1080p.mp4" poster="stills/carmen/d18-finale.jpg" aria-label="卡门"></video></section>
+<aside class="outro"><div><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M2 12h1m3-3v6m3-10v14m3-16v18m3-14v10m3-8v6m3-3h1"/></svg></div>最后，让我们听一听新年钟声响起的那一刻。
+<a download href="source/films/newyear.svg">《山河报时》源稿 ↓</a></aside>
+<section id="finale" class="cinema" aria-label="山河报时"><div class="player wall" data-file="newyear" role="group" aria-label="山河报时播放器">
+ <video playsinline preload="none" controls src="media/newyear.mp4" poster="stills/newyear.jpg" aria-label="山河报时" tabindex="0"></video>
+ <div class="credit"><div class="opus">终章 <i></i> <span lang="en">New Year 2027</span></div>
+     <div class="film-name">山河报时</div>
+     <button class="watch" aria-label="播放山河报时"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path fill="currentColor" stroke="none" d="M6 3.2Q6 2.2 7 2.8L21 11.4Q22 12 21 12.6L7 21.2Q6 21.8 6 20.8Z"/></svg><span>播放影片</span><time>01:00</time></button></div><button class="audio-toggle loud" aria-label="静音"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 010 8M19 5a10 10 0 010 14"/></svg><span>声音已开</span></button>
+ <div class="controlbar">
+ <button class="toggle" aria-label="播放"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path fill="currentColor" stroke="none" d="M6 3.2Q6 2.2 7 2.8L21 11.4Q22 12 21 12.6L7 21.2Q6 21.8 6 20.8Z"/></svg></button>
+ <span class="elapsed">00:00</span>
+ <div class="scrub"><div class="ticks"></div><input class="seek" type="range" aria-label="播放位置" min="0" max="60.0" step="0.001" value="0"></div>
+ <span class="length">01:00</span>
+ <button class="audio-toggle" aria-label="静音"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 010 8M19 5a10 10 0 010 14"/></svg></button>
+ <button class="full" aria-label="进入全屏"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+ </div><div class="error" role="status"></div></div></section>
+<p class="finale-easter-egg" style="margin:0;text-align:center;padding:24px var(--gutter) 32px;font:16px/1.7 var(--serif);color:var(--quiet);text-wrap:balance"><strong style="color:var(--ink)">跨年彩蛋</strong>：钟声在影片的第 48 秒响起。12 月 31 日北京时间 <strong style="color:var(--ink);font-variant-numeric:tabular-nums">23:59:12</strong> 从头播放，便能伴着钟声迎来 2027 年。建议提前下载影片或完成缓冲。</p>
+<div class="chapter-pager"><a class="page-prev" href="works.html"><small>上一章</small><strong>← 03 · 技术实现</strong></a><span></span></div></main></div><script src="interactive-next.js?v=20261230-2" defer></script><script src="color-studio.js?v=20261230-2" defer></script></body></html>
