@@ -127,3 +127,22 @@ body[data-chapter] #opening .hero-project b span{color:inherit;font-style:normal
 .omni-brand{gap:8px}.omni-brand img{width:29px;height:auto}.brand-display{gap:.85rem}.brand-display img{width:clamp(56px,6.1vw,87px);height:auto}.hero-mark{width:39px;height:auto;margin-right:8px}
 @media(max-width:850px){.omni-brand img{width:27px}}
 @media(max-width:540px){.brand-display img{width:48px}.brand-display{gap:9px}}
+
+/* Keep chapter navigation local; the header owns cross-chapter travel. */
+.chapter-sidebar .chapter-subnav{margin:0 0 6px 10px;padding:3px 0}
+.chapter-sidebar .chapter-subnav a{font-size:13px;padding:9px 8px 9px 12px}
+@media(max-width:850px){
+  :root{--nav:98px}
+  .top-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:60px 38px;gap:0 8px;align-items:center}
+  .omni-brand{grid-column:1;grid-row:1;justify-self:start}
+  .top-actions{grid-column:2;grid-row:1;justify-self:end;margin:0}
+  .top-nav{display:flex;grid-column:1/-1;grid-row:2;justify-content:space-between;gap:8px;margin:0;min-width:0;overflow-x:auto;scrollbar-width:none}
+  .top-nav .chapter-link{font-size:12px;flex:0 0 auto;padding:0 4px}
+  body[data-chapter="index"] .mobile-nav-toggle{display:none}
+}
+@media(max-width:540px){
+  :root{--nav:92px}
+  .top-inner{grid-template-rows:56px 36px}
+  .top-nav{gap:4px}
+  .top-nav .chapter-link{padding:0 3px}
+}
