@@ -81,3 +81,33 @@ body[data-chapter="showcase"] .outro{width:calc(100% - 2*var(--gutter));margin-i
 
 #title.legacy-anchor{display:block!important;width:0!important;height:0!important;padding:0!important;margin:0!important;border:0!important;scroll-margin-top:0!important}
 body[data-chapter] #opening .player.wall{max-width:1080px}
+
+/* Feedback pass: centered global navigation and a standalone overview. */
+@media(min-width:851px){
+  .top-inner{display:grid;grid-template-columns:minmax(0,1fr) max-content minmax(0,1fr);gap:18px}
+  .top-nav{margin:0;justify-self:center;gap:26px}
+  .top-actions{justify-self:end;margin:0}
+  .omni-brand{justify-self:start}
+  body[data-chapter="index"] .chapter-shell{display:block;max-width:1560px}
+  body[data-chapter="index"] .chapter-sidebar{display:none!important}
+}
+body[data-chapter="index"] .chapter-main{max-width:1260px;margin-inline:auto}
+body[data-chapter="index"] #opening{padding-top:26px}
+body[data-chapter="index"] #opening .player.wall{max-width:1100px}
+body[data-chapter="index"] .overview-page,
+body[data-chapter="index"] #attribution,
+body[data-chapter="index"] .chapter-pager{max-width:1100px}
+body[data-chapter="index"] .overview-page{padding-top:36px}
+.omni-brand{font:650 23px/1.05 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.055em;gap:8px}
+.omni-brand img{width:31px;height:31px}
+.omni-brand .brand-two{font-style:normal;color:inherit}
+.brand-display{gap:13px}
+.brand-display img{width:clamp(42px,5.8vw,64px)}
+.brand-display h1{font:650 clamp(43px,6vw,74px)/1.06 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.065em}
+.brand-display h1 span{font-style:normal;color:inherit}
+body[data-chapter] #opening .hero-project b{font:600 clamp(22px,3vw,33px)/1.1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.055em}
+body[data-chapter] #opening .hero-project b span{color:inherit;font-style:normal}
+.hero-mark{width:31px;height:31px;filter:none;margin-right:7px}
+@media(min-width:851px) and (max-width:1120px){.top-nav{gap:13px}.omni-brand{font-size:20px}.omni-brand img{width:27px;height:27px}}
+@media(max-width:850px){body[data-chapter="index"] .chapter-sidebar:not(.is-open){display:none}body[data-chapter="index"] #opening{padding-top:17px}body[data-chapter="index"] .overview-page{padding-top:25px}.omni-brand{font-size:22px}.omni-brand img{width:28px;height:28px}}
+@media(max-width:540px){.brand-display h1{font-size:clamp(38px,10.3vw,52px)}.brand-display img{width:42px}.brand-display{gap:9px}.omni-brand{font-size:21px}.hero-mark{display:none}}
