@@ -116,3 +116,8 @@ body[data-chapter] #opening .hero-project b span{color:inherit;font-style:normal
 .omni-brand img{width:33px;height:30px}.brand-display img{width:clamp(43px,5.2vw,62px);height:auto}.hero-mark{width:34px;height:31px;margin-right:9px}.brand-display{gap:13px}
 @media(max-width:850px){.omni-brand img{width:29px;height:27px}}
 @media(max-width:540px){.brand-display img{width:41px}.brand-display{gap:9px}}
+
+/* One horizontal axis; keep its long, low silhouette in all three lockups. */
+.omni-brand img{width:47px;height:auto}.brand-display img{width:clamp(62px,6.8vw,93px);height:auto}.hero-mark{width:48px;height:auto;margin-right:8px}.brand-display{gap:12px}
+@media(max-width:850px){.omni-brand img{width:39px;height:auto}}
+@media(max-width:540px){.brand-display img{width:61px}.brand-display{gap:8px}}
