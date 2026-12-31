@@ -1,0 +1,42 @@
+/* The case cards inherit the editorial site's palette. Only the player chrome is changed. */
+.case-workbench{--wb-bg:#fff;--wb-edge:#e2e7ee;--wb-light:#17212b;--wb-muted:#67778b;--wb-accent:#dbe3ff}
+.case-workbench .wb-player{background:#fff!important;color:#253349!important;border:1px solid #dfe5ed;box-shadow:0 10px 32px #2339570c}
+.wb-heading{background:#fff;border-bottom:1px solid #e5e9f0}
+.wb-title{color:#1c2b40}.wb-state{color:#667d9b}.wb-state:before{background:#5974c9}
+.case-workbench .wb-action{color:#586b89!important}.case-workbench .wb-action:hover{color:#3356b8!important}
+.wb-code{background:#f6f8fb;border-color:#e3e8ef}
+.wb-code-head{color:#718095}.wb-filename{color:#405675}.wb-filename:before{color:#526ccd}.wb-code-clock{color:#718095}
+.case-workbench .wb-snippet{border:1px solid #e1e6ef!important;border-left:2px solid var(--track)!important;background:#fff!important;color:#33465e!important;border-radius:5px!important}
+.case-workbench .wb-snippet:hover{background:#eef2ff!important;border-color:#c4cfee!important;border-left-color:var(--track)!important}
+.wb-snippet-meta{color:#728298}.wb-snippet-meta b{color:var(--track)}.wb-event-state{color:#718294}
+.wb-snippet-label{color:#243a55}.case-workbench .wb-snippet code{color:#31445f!important}.wb-string{color:var(--track)}.wb-tag{color:#4c60ac}
+.wb-code-note,.wb-empty{color:#738198}
+.case-workbench .wb-player .controlbar{background:#fff;border-top:1px solid #e5e9f0}
+.case-workbench .wb-bar .toggle{background:#344fc1!important;color:white!important}.case-workbench .wb-bar .toggle svg{color:white!important}
+.case-workbench .wb-bar .wb-pill{background:#f7f9fc!important;color:#455876!important;border-color:#dae3f1!important}.case-workbench .wb-bar .wb-pill:hover{background:#e9efff!important;color:#2e4bb2!important}
+.case-workbench .wb-bar .audio-toggle,.case-workbench .wb-bar .full,.case-workbench .wb-bar .audio-toggle svg,.case-workbench .wb-bar .full svg{color:#43536b!important}.wb-exact{color:#42546c}
+.case-workbench .wb-bar .seek{background:#d8e0eb!important;accent-color:#536dd1;color:#536dd1}.case-workbench .wb-bar .seek::-webkit-slider-thumb{background:#5069cf!important}
+.wb-timeline{background:#fff}.wb-ruler-label,.wb-chapter-label,.wb-ruler-track{color:#76869b}
+.case-workbench .wb-chapter{background:#edf1f7!important;color:#52627a!important}.case-workbench .wb-chapter[aria-current=true]{background:#dce5ff!important;color:#2949a6!important}
+.case-workbench .wb-lane-name{color:#45566e!important}.wb-lane{background:#f0f3f8}.wb-cursor{background:#405cc4;box-shadow:0 0 1px #405cc4}
+.case-workbench .wb-event{opacity:.48}.case-workbench .wb-event:hover,.case-workbench .wb-event.is-active{opacity:.95}.wb-lane svg path{opacity:.86}
+.wb-track-note,.wb-compare-label,.wb-ab-note{color:#718198}
+.case-workbench .wb-ab{color:#3f5578!important;background:#f6f8fc!important;border-color:#dce3ef!important}.case-workbench .wb-ab:hover{color:#2848ab!important;background:#edf2ff!important}.case-workbench .wb-ab[aria-pressed=true]{color:#2d4bba!important;background:#e8eeff!important;border-color:#a4b7f0}.case-workbench .wb-ab[aria-pressed=true]:hover{background:#dae5ff!important;color:#2744a8!important}
+.case-workbench .wb-shot[aria-current=true]{background:#f0f4ff!important;border-color:#b3c0ee!important}
+.case-workbench .wb-lane:focus-visible,.case-workbench button:focus-visible{outline:2px solid #718aec;outline-offset:2px}
+@media(max-width:700px){.wb-code{border-color:#e2e7ef}.wb-heading{background:#fff}.wb-code-head{color:#687a91}}
+
+.case-workbench .wb-bar .seek{background:linear-gradient(to right,#4f67ce var(--pos,0%),#d5deec var(--pos,0%)) center / 100% 3px no-repeat!important}.case-workbench .wb-bar .seek::-webkit-slider-thumb{background:#5069cf!important}.case-workbench .wb-bar .seek::-moz-range-thumb{background:#5069cf!important}
+
+/* Sewing sequence: the legacy two-column stage placed the new storyboard beside the player. */
+#sewing.case-workbench .stage{display:block;min-width:0;width:100%}
+#sewing.case-workbench .stage>.wb-player{width:100%;max-width:none;box-sizing:border-box}
+#sewing.case-workbench .stage>.wb-thumbs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;overflow:visible;scroll-snap-type:none;margin:14px 0 0;padding:0;width:100%;box-sizing:border-box}
+#sewing.case-workbench .wb-thumbs .wb-shot{min-width:0;max-width:none;display:grid;grid-template-columns:minmax(0,1fr);gap:6px;align-content:start;padding:6px!important;border:1px solid #e1e7ee!important;background:white!important;border-radius:9px!important}
+#sewing.case-workbench .wb-thumbs .wb-shot img{width:100%;aspect-ratio:16/9;object-fit:cover}
+#sewing.case-workbench .wb-shot-meta{padding:2px 3px 3px;gap:3px}
+#sewing.case-workbench .wb-thumbs .wb-shot:is(:hover,[aria-current=true]){border-color:#8fa4e6!important;background:#f0f4ff!important}
+#sewing.case-workbench .film-panel>.note{display:none}
+#sewing.case-workbench .wb-instruction{margin:10px 0 0}
+@media(max-width:920px){#sewing.case-workbench .stage>.wb-thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){#sewing.case-workbench .stage>.wb-thumbs{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}}

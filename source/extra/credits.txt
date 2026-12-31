@@ -1,0 +1,124 @@
+语音参考与改编说明
+
+晴汽、纸鹤、夜班列车、水之精灵、音高阶梯与山河报时的普通话使用以下参考。改编包括字位编排、时长、力度、过渡及 MDCT 系数调整。改编语音沿用 CC BY-SA 4.0。
+
+The Paper Crane / 纸鹤展翅
+
+Original procedural artwork, instrumental notes and paper sounds. English narration uses the local experimental LF voice and Q9 encoding. Mandarin narration uses edited Audio-CMN spectral references, recast as a continuous Q9 performance with new pressure, transitions, pauses and phrasing. Retain these credits with the Mandarin media.
+
+Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.
+https://github.com/hugolpz/audio-cmn/  ·  https://creativecommons.org/licenses/by-sa/4.0/
+原录音 zh_syllabs，© 2013 Wang Chen, Lopez Hugo, Vion Nicolas。原 MP3 内标 CC BY-SA 3.0，https://creativecommons.org/licenses/by-sa/3.0/
+本次改编采用 CC BY-SA 4.0。保留同一说话人的录音，做单声道 16 kHz 重采样、边缘修剪与淡化、必要的峰值衰减、声韵分界估计、基频分析及 MDCT Q9 量化。纸鹤普通话改编进一步调整了声韵衔接、响度、节奏与句内连读。
+
+
+Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.
+https://github.com/hugolpz/audio-cmn/  ·  https://creativecommons.org/licenses/by-sa/4.0/
+原录音 zh_syllabs，© 2013 Wang Chen, Lopez Hugo, Vion Nicolas。原 MP3 内标 CC BY-SA 3.0，https://creativecommons.org/licenses/by-sa/3.0/
+本次改编采用 CC BY-SA 4.0。保留同一说话人的录音，做单声道 16 kHz 重采样、边缘修剪与淡化、必要的峰值衰减、声韵分界估计、基频分析及 MDCT Q9 量化。
+《夜班列车》普通话旁白沿用上述声韵参考，重新编排过渡、时长、停顿、增益及连读。改编语音沿用 CC BY-SA 4.0。
+
+
+Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.
+https://github.com/hugolpz/audio-cmn/  ·  https://creativecommons.org/licenses/by-sa/4.0/
+原录音 zh_syllabs，© 2013 Wang Chen, Lopez Hugo, Vion Nicolas。原 MP3 内标 CC BY-SA 3.0，https://creativecommons.org/licenses/by-sa/3.0/
+本次改编采用 CC BY-SA 4.0。保留同一说话人的录音，做单声道 16 kHz 重采样、边缘修剪与淡化、必要的峰值衰减、声韵分界估计、基频分析及 MDCT Q9 量化。
+Ondine · 分句重配声韵，调整增益包络、交接频谱和时长。改编沿用 CC BY-SA 4.0。
+
+英文来自实验分支。长片保留已有配乐与演奏录音，仅供本机私人审阅。语音授权不覆盖影片的其他素材。
+
+短片的英语来自 V3 实验声线，发声参数参考了公开语料的音素统计。画面、词界和事件时刻沿用原版。保留试听标识，听感尚待评审。长片沿用原配音。
+This adaptation uses aggregate phone statistics derived from CMU ARCTIC BDL 0.95, Carnegie Mellon University, John Kominek and Alan W Black. Modified for the English listening experiment. No original recording units are replayed.
+
+This voice is free for use for any purpose (commercial or otherwise)
+subject to the pretty light restrictions detailed below.
+
+############################################################################
+###                                                                       ##
+###                     Carnegie Mellon University                        ##
+###                         Copyright (c) 2003                            ##
+###                        All Rights Reserved.                           ##
+###                                                                       ##
+###  Permission to use, copy, modify,  and licence this software and its  ##
+###  documentation for any purpose, is hereby granted without fee,        ##
+###  subject to the following conditions:                                 ##
+###   1. The code must retain the above copyright notice, this list of    ##
+###      conditions and the following disclaimer.                         ##
+###   2. Any modifications must be clearly marked as such.                ##
+###   3. Original authors' names are not deleted.                         ##
+###                                                                       ##
+###  THE AUTHORS OF THIS WORK DISCLAIM ALL WARRANTIES WITH REGARD TO      ##
+###  THIS SOFTWARE, INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY   ##
+###  AND FITNESS, IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY         ##
+###  SPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES            ##
+###  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN   ##
+###  AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,          ##
+###  ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF       ##
+###  THIS SOFTWARE.                                                       ##
+###                                                                       ##
+############################################################################
+###                                                                       ##
+###  See http://www.festvox.org/cmu_arctic/ for more details              ##
+###                                                                       ##
+############################################################################
+
+
+
+# Glottal source attribution
+
+The numerical zero-area LF construction in dsp.mjs adapts the earlier Code2Omni lf.mjs port of [klatt-lf-synth 0.7.4](https://github.com/KasumiKitsune/klatt-lf-synth/tree/d50a51574aaf182a5dee35db053135f8508d1c0b), crates/klatt-dsp/src/glottal_lf.rs. This modification controls open time and return separately and evaluates a finite cycle in the frequency domain. No text front end or upstream voice data is included.
+
+MIT License
+
+Copyright (c) 2026 klatt-lf-synth contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+
+# Source record and modification notice
+
+C is an optional recording-calibrated statistical profile. It is a modification of data from **CMU ARCTIC BDL 0.95**, Carnegie Mellon University, John Kominek and Alan W Black. The analysis uses one US English talker. Producing anonymous aggregate phone statistics cannot guarantee complete speaker independence. Generic pitches and tract dimensions are separately authored. No named voice is targeted.
+
+The [CMU ARCTIC paper](https://www.isca-archive.org/ssw_2004/kominek04b_ssw.html) describes the corpus. The [official BDL page](http://festvox.org/cmu_arctic/dbs_bdl.html) documents studio capture and automatically generated labels without hand correction. The package-specific [COPYING](http://festvox.org/cmu_arctic/cmu_arctic/cmu_us_bdl_arctic/COPYING) and [README](http://festvox.org/cmu_arctic/cmu_arctic/cmu_us_bdl_arctic/README) were retrieved separately from that same official directory. The full notice is retained in BDL-COPYING, the optional JSON, the listening sheets and C scene descriptions. Retain the copyright, conditions, disclaimer, author names and this modification notice with derivatives.
+
+## Acquisition
+
+- Verified the official terms, size, author attribution and expected hash before fetching audio. FestVox HTTPS failed. The official HTTP [archive](http://festvox.org/cmu_arctic/packed/cmu_us_bdl_arctic.tar.bz2) is 73,590,286 bytes. Expected and measured SHA-256 are both `26b91aaf48b2799b2956792b4632c2f926cd0542f402b5452d5adecb60942904`. The independent expected digest comes from [PyTorch Audio v2.8.0](https://github.com/pytorch/audio/blob/v2.8.0/src/torchaudio/datasets/cmuarctic.py), recorded in checksum.txt. Only this talker was fetched.
+- The compact archive contains wav and etc. An attempted check for an embedded COPYING reported no such member. The authoritative sidecars reside in the official uncompressed tree. Downloaded [aligned phone labels](http://festvox.org/cmu_arctic/cmu_arctic/cmu_us_bdl_arctic/lab/) arctic_a0001.lab through arctic_a0320.lab only. The sidecar and label hashes were computed locally on receipt. No independently published digests were found for these small HTTP files. They are parsed strictly as data. No downloaded scripts or executable voice packages are run.
+- Refit using source/fetch.sh and source/profile.py from the project root only when intentionally refreshing the analysis. Normal authoring and rendering are offline. No corpus audio or lab files are included in the overlay. The matched SHA-256 of overlay/bdl-v1.json is `ecc4d03009f0b53717577a2819b3f88656984206ea9d695a47cc1b0bbedcf3a9`.
+
+## What was changed
+
+The 320 selected 16 kHz waveforms were analyzed in memory using official phone boundaries. Label ends were 15.0–15.0625 ms before file ends. This is an endpoint check, not evidence of internal alignment accuracy. Seven relative points use Hann-window power on widening frequency bands, level against utterance vowel median, normalized periodicity, relative pitch in semitones, and a same-taper pitch-lag mismatch in five bands. Pitch-lag mismatch includes phonetic motion and measurement error. It is used as a bounded noise control. Durations are stored as 10th, 50th and 90th percentiles in milliseconds. The comparisons keep the authored clock fixed.
+
+Each profile cell pools at least eight intervals. The estimator drops the outer floor(0.18 n) values on each side of each statistic. It retains 569 phone and left or right neighbor-class groups. The first three integers per row are tenths of dB, hundredths of correlation and tenths of a semitone. The next 78 are normalized band dB in tenths, followed by five mismatch fractions in hundredths. Context weights shrink toward the pooled phone for smaller groups. There is no waveform, phrase, word mapping, phase, time index, recording ID or single example in the profile.
+
+The [WORLD paper](https://www.jstage.jst.go.jp/article/transinf/E99.D/7/E99.D_2015EDP7457/_article) informed the separation of excitation, spectral envelope and noise. No WORLD code, weights, engine or binaries were used. The custom Node synthesizer creates fresh phase-coherent pulse responses and random-phase air. LF numerical construction in B adapts the earlier local MIT port, with the complete notice in overlay/NOTICE.md. Code2Omni is a private project. The four author-side stock helpers under overlay/stock match the release snapshot by hash and retain its LICENSE. This experiment conveys no public redistribution permission for Code2Omni.
+
+
+Code2Omni — private project snapshot. No public redistribution license has
+been selected for the project. The project owner can choose terms before
+publication. No transfer of third-party rights is implied.
+
+Third-party components remain under their own terms. See src/render/mdct/legal/
+for the original notices accompanying pinyin-pro.
+Optional dependencies and external encoders are installed separately.
+
+For Audio-CMN data and derived audio, see THIRD_PARTY.md (CC BY-SA 4.0).

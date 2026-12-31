@@ -1,0 +1,910 @@
+{
+  "fps": 25,
+  "samples": 1374720,
+  "duration": 28.64,
+  "frames": 716,
+  "phrases": {
+    "pulse": {
+      "caption": "针一上一下，",
+      "en": "The needle goes up and down.",
+      "words": [
+        {
+          "index": 1,
+          "char": "针",
+          "start": 16896,
+          "end": 30720,
+          "py": "zhen1",
+          "t": 0.352
+        },
+        {
+          "index": 2,
+          "char": "一",
+          "start": 30720,
+          "end": 38400,
+          "py": "yi2",
+          "t": 0.64
+        },
+        {
+          "index": 3,
+          "char": "上",
+          "start": 38400,
+          "end": 50688,
+          "py": "shang4",
+          "t": 0.8
+        },
+        {
+          "index": 4,
+          "char": "一",
+          "start": 50688,
+          "end": 58368,
+          "py": "yi2",
+          "t": 1.056
+        },
+        {
+          "index": 5,
+          "char": "下",
+          "start": 58368,
+          "end": 76800,
+          "py": "xia4",
+          "t": 1.216
+        }
+      ],
+      "in": 0.352,
+      "out": 1.6,
+      "capIn": 0.297,
+      "capOut": 1.668
+    },
+    "ask": {
+      "caption": "怎么缝出一条线？",
+      "en": "How does that make a seam?",
+      "words": [
+        {
+          "index": 6,
+          "char": "怎",
+          "start": 82944,
+          "end": 96768,
+          "py": "zen3",
+          "t": 1.728
+        },
+        {
+          "index": 7,
+          "char": "么",
+          "start": 96768,
+          "end": 104448,
+          "py": "me5",
+          "t": 2.016
+        },
+        {
+          "index": 8,
+          "char": "缝",
+          "start": 104448,
+          "end": 119808,
+          "py": "feng2",
+          "t": 2.176
+        },
+        {
+          "index": 9,
+          "char": "出",
+          "start": 119808,
+          "end": 132096,
+          "py": "chu1",
+          "t": 2.496
+        },
+        {
+          "index": 10,
+          "char": "一",
+          "start": 132096,
+          "end": 139776,
+          "py": "yi4",
+          "t": 2.752
+        },
+        {
+          "index": 11,
+          "char": "条",
+          "start": 139776,
+          "end": 155136,
+          "py": "tiao2",
+          "t": 2.912
+        },
+        {
+          "index": 12,
+          "char": "线",
+          "start": 155136,
+          "end": 172032,
+          "py": "xian4",
+          "t": 3.232
+        }
+      ],
+      "in": 1.728,
+      "out": 3.584,
+      "capIn": 1.673,
+      "capOut": 3.764
+    },
+    "look": {
+      "caption": "看，红线跟着针穿过布。",
+      "en": "Watch the needle carry the red thread through the fabric.",
+      "words": [
+        {
+          "index": 13,
+          "char": "看",
+          "start": 188928,
+          "end": 204288,
+          "py": "kan4",
+          "t": 3.936
+        },
+        {
+          "index": 14,
+          "char": "红",
+          "start": 210432,
+          "end": 225792,
+          "py": "hong2",
+          "t": 4.384
+        },
+        {
+          "index": 15,
+          "char": "线",
+          "start": 225792,
+          "end": 238080,
+          "py": "xian4",
+          "t": 4.704
+        },
+        {
+          "index": 16,
+          "char": "跟",
+          "start": 238080,
+          "end": 250368,
+          "py": "gen1",
+          "t": 4.96
+        },
+        {
+          "index": 17,
+          "char": "着",
+          "start": 250368,
+          "end": 259584,
+          "py": "zhe5",
+          "t": 5.216
+        },
+        {
+          "index": 18,
+          "char": "针",
+          "start": 259584,
+          "end": 273408,
+          "py": "zhen1",
+          "t": 5.408
+        },
+        {
+          "index": 19,
+          "char": "穿",
+          "start": 273408,
+          "end": 287232,
+          "py": "chuan1",
+          "t": 5.696
+        },
+        {
+          "index": 20,
+          "char": "过",
+          "start": 287232,
+          "end": 297984,
+          "py": "guo4",
+          "t": 5.984
+        },
+        {
+          "index": 21,
+          "char": "布",
+          "start": 297984,
+          "end": 313344,
+          "py": "bu4",
+          "t": 6.208
+        }
+      ],
+      "in": 3.936,
+      "out": 6.528,
+      "capIn": 3.881,
+      "capOut": 6.708
+    },
+    "rise": {
+      "caption": "针一回升，",
+      "en": "As the needle rises slightly,",
+      "words": [
+        {
+          "index": 22,
+          "char": "针",
+          "start": 327168,
+          "end": 340992,
+          "py": "zhen1",
+          "t": 6.816
+        },
+        {
+          "index": 23,
+          "char": "一",
+          "start": 340992,
+          "end": 348672,
+          "py": "yi4",
+          "t": 7.104
+        },
+        {
+          "index": 24,
+          "char": "回",
+          "start": 348672,
+          "end": 364032,
+          "py": "hui2",
+          "t": 7.264
+        },
+        {
+          "index": 25,
+          "char": "升",
+          "start": 364032,
+          "end": 379392,
+          "py": "sheng1",
+          "t": 7.584
+        }
+      ],
+      "in": 6.816,
+      "out": 7.904,
+      "capIn": 6.761,
+      "capOut": 7.972
+    },
+    "loop": {
+      "caption": "背后就鼓起一个线环。",
+      "en": "a loop forms behind it.",
+      "words": [
+        {
+          "index": 26,
+          "char": "背",
+          "start": 385536,
+          "end": 397824,
+          "py": "bei4",
+          "t": 8.032
+        },
+        {
+          "index": 27,
+          "char": "后",
+          "start": 397824,
+          "end": 410112,
+          "py": "hou4",
+          "t": 8.288
+        },
+        {
+          "index": 28,
+          "char": "就",
+          "start": 410112,
+          "end": 420864,
+          "py": "jiu4",
+          "t": 8.544
+        },
+        {
+          "index": 29,
+          "char": "鼓",
+          "start": 420864,
+          "end": 434688,
+          "py": "gu2",
+          "t": 8.768
+        },
+        {
+          "index": 30,
+          "char": "起",
+          "start": 434688,
+          "end": 446976,
+          "py": "qi3",
+          "t": 9.056
+        },
+        {
+          "index": 31,
+          "char": "一",
+          "start": 446976,
+          "end": 454656,
+          "py": "yi2",
+          "t": 9.312
+        },
+        {
+          "index": 32,
+          "char": "个",
+          "start": 454656,
+          "end": 462336,
+          "py": "ge5",
+          "t": 9.472
+        },
+        {
+          "index": 33,
+          "char": "线",
+          "start": 462336,
+          "end": 474624,
+          "py": "xian4",
+          "t": 9.632
+        },
+        {
+          "index": 34,
+          "char": "环",
+          "start": 474624,
+          "end": 493056,
+          "py": "huan2",
+          "t": 9.888
+        }
+      ],
+      "in": 8.032,
+      "out": 10.272,
+      "capIn": 7.977,
+      "capOut": 10.452
+    },
+    "hook": {
+      "caption": "旋梭钩住线环，",
+      "en": "The rotary hook catches the loop",
+      "words": [
+        {
+          "index": 35,
+          "char": "旋",
+          "start": 508416,
+          "end": 525312,
+          "py": "xuan2",
+          "t": 10.592
+        },
+        {
+          "index": 36,
+          "char": "梭",
+          "start": 525312,
+          "end": 537600,
+          "py": "suo1",
+          "t": 10.944
+        },
+        {
+          "index": 37,
+          "char": "钩",
+          "start": 537600,
+          "end": 551424,
+          "py": "gou1",
+          "t": 11.2
+        },
+        {
+          "index": 38,
+          "char": "住",
+          "start": 551424,
+          "end": 562176,
+          "py": "zhu4",
+          "t": 11.488
+        },
+        {
+          "index": 39,
+          "char": "线",
+          "start": 562176,
+          "end": 574464,
+          "py": "xian4",
+          "t": 11.712
+        },
+        {
+          "index": 40,
+          "char": "环",
+          "start": 574464,
+          "end": 589824,
+          "py": "huan2",
+          "t": 11.968
+        }
+      ],
+      "in": 10.592,
+      "out": 12.288,
+      "capIn": 10.537,
+      "capOut": 12.388
+    },
+    "round": {
+      "caption": "绕过梭芯，",
+      "en": "and carries it around the bobbin.",
+      "words": [
+        {
+          "index": 41,
+          "char": "绕",
+          "start": 597504,
+          "end": 612864,
+          "py": "rao4",
+          "t": 12.448
+        },
+        {
+          "index": 42,
+          "char": "过",
+          "start": 612864,
+          "end": 625152,
+          "py": "guo4",
+          "t": 12.768
+        },
+        {
+          "index": 43,
+          "char": "梭",
+          "start": 625152,
+          "end": 637440,
+          "py": "suo1",
+          "t": 13.024
+        },
+        {
+          "index": 44,
+          "char": "芯",
+          "start": 637440,
+          "end": 655872,
+          "py": "xin1",
+          "t": 13.28
+        }
+      ],
+      "in": 12.448,
+      "out": 13.664,
+      "capIn": 12.393,
+      "capOut": 13.732
+    },
+    "link": {
+      "caption": "套住蓝色的底线。",
+      "en": "The loop slips around the blue bobbin thread.",
+      "words": [
+        {
+          "index": 45,
+          "char": "套",
+          "start": 662016,
+          "end": 675840,
+          "py": "tao4",
+          "t": 13.792
+        },
+        {
+          "index": 46,
+          "char": "住",
+          "start": 675840,
+          "end": 688128,
+          "py": "zhu4",
+          "t": 14.08
+        },
+        {
+          "index": 47,
+          "char": "蓝",
+          "start": 688128,
+          "end": 703488,
+          "py": "lan2",
+          "t": 14.336
+        },
+        {
+          "index": 48,
+          "char": "色",
+          "start": 703488,
+          "end": 714240,
+          "py": "se4",
+          "t": 14.656
+        },
+        {
+          "index": 49,
+          "char": "的",
+          "start": 714240,
+          "end": 721920,
+          "py": "de5",
+          "t": 14.88
+        },
+        {
+          "index": 50,
+          "char": "底",
+          "start": 721920,
+          "end": 734208,
+          "py": "di3",
+          "t": 15.04
+        },
+        {
+          "index": 51,
+          "char": "线",
+          "start": 734208,
+          "end": 751104,
+          "py": "xian4",
+          "t": 15.296
+        }
+      ],
+      "in": 13.792,
+      "out": 15.648,
+      "capIn": 13.737,
+      "capOut": 15.828
+    },
+    "lever": {
+      "caption": "挑线杆一拉，",
+      "en": "The take-up lever pulls the top thread taut.",
+      "words": [
+        {
+          "index": 52,
+          "char": "挑",
+          "start": 766464,
+          "end": 786432,
+          "py": "tiao3",
+          "t": 15.968
+        },
+        {
+          "index": 53,
+          "char": "线",
+          "start": 786432,
+          "end": 798720,
+          "py": "xian4",
+          "t": 16.384
+        },
+        {
+          "index": 54,
+          "char": "杆",
+          "start": 798720,
+          "end": 812544,
+          "py": "gan3",
+          "t": 16.64
+        },
+        {
+          "index": 55,
+          "char": "一",
+          "start": 812544,
+          "end": 820224,
+          "py": "yi4",
+          "t": 16.928
+        },
+        {
+          "index": 56,
+          "char": "拉",
+          "start": 820224,
+          "end": 837120,
+          "py": "la1",
+          "t": 17.088
+        }
+      ],
+      "in": 15.968,
+      "out": 17.44,
+      "capIn": 15.913,
+      "capOut": 17.54
+    },
+    "lock": {
+      "caption": "两根线就在布中间扣紧了。",
+      "en": "The threads interlock inside the fabric.",
+      "words": [
+        {
+          "index": 57,
+          "char": "两",
+          "start": 844800,
+          "end": 860160,
+          "py": "liang3",
+          "t": 17.6
+        },
+        {
+          "index": 58,
+          "char": "根",
+          "start": 860160,
+          "end": 872448,
+          "py": "gen1",
+          "t": 17.92
+        },
+        {
+          "index": 59,
+          "char": "线",
+          "start": 872448,
+          "end": 884736,
+          "py": "xian4",
+          "t": 18.176
+        },
+        {
+          "index": 60,
+          "char": "就",
+          "start": 884736,
+          "end": 895488,
+          "py": "jiu4",
+          "t": 18.432
+        },
+        {
+          "index": 61,
+          "char": "在",
+          "start": 895488,
+          "end": 906240,
+          "py": "zai4",
+          "t": 18.656
+        },
+        {
+          "index": 62,
+          "char": "布",
+          "start": 906240,
+          "end": 918528,
+          "py": "bu4",
+          "t": 18.88
+        },
+        {
+          "index": 63,
+          "char": "中",
+          "start": 918528,
+          "end": 930816,
+          "py": "zhong1",
+          "t": 19.136
+        },
+        {
+          "index": 64,
+          "char": "间",
+          "start": 930816,
+          "end": 944640,
+          "py": "jian1",
+          "t": 19.392
+        },
+        {
+          "index": 65,
+          "char": "扣",
+          "start": 944640,
+          "end": 958464,
+          "py": "kou4",
+          "t": 19.68
+        },
+        {
+          "index": 66,
+          "char": "紧",
+          "start": 958464,
+          "end": 973824,
+          "py": "jin3",
+          "t": 19.968
+        },
+        {
+          "index": 67,
+          "char": "了",
+          "start": 973824,
+          "end": 983040,
+          "py": "le5",
+          "t": 20.288
+        }
+      ],
+      "in": 17.6,
+      "out": 20.48,
+      "capIn": 17.545,
+      "capOut": 20.66
+    },
+    "free": {
+      "caption": "针尖离开布，",
+      "en": "Once the needle is clear,",
+      "words": [
+        {
+          "index": 68,
+          "char": "针",
+          "start": 998400,
+          "end": 1012224,
+          "py": "zhen1",
+          "t": 20.8
+        },
+        {
+          "index": 69,
+          "char": "尖",
+          "start": 1012224,
+          "end": 1024512,
+          "py": "jian1",
+          "t": 21.088
+        },
+        {
+          "index": 70,
+          "char": "离",
+          "start": 1024512,
+          "end": 1036800,
+          "py": "li2",
+          "t": 21.344
+        },
+        {
+          "index": 71,
+          "char": "开",
+          "start": 1036800,
+          "end": 1049088,
+          "py": "kai1",
+          "t": 21.6
+        },
+        {
+          "index": 72,
+          "char": "布",
+          "start": 1049088,
+          "end": 1064448,
+          "py": "bu4",
+          "t": 21.856
+        }
+      ],
+      "in": 20.8,
+      "out": 22.176,
+      "capIn": 20.745,
+      "capOut": 22.244
+    },
+    "feed": {
+      "caption": "送布牙才往前推。",
+      "en": "the feed dogs push the fabric forward.",
+      "words": [
+        {
+          "index": 73,
+          "char": "送",
+          "start": 1070592,
+          "end": 1085952,
+          "py": "song4",
+          "t": 22.304
+        },
+        {
+          "index": 74,
+          "char": "布",
+          "start": 1085952,
+          "end": 1098240,
+          "py": "bu4",
+          "t": 22.624
+        },
+        {
+          "index": 75,
+          "char": "牙",
+          "start": 1098240,
+          "end": 1113600,
+          "py": "ya2",
+          "t": 22.88
+        },
+        {
+          "index": 76,
+          "char": "才",
+          "start": 1113600,
+          "end": 1130496,
+          "py": "cai2",
+          "t": 23.2
+        },
+        {
+          "index": 77,
+          "char": "往",
+          "start": 1130496,
+          "end": 1142784,
+          "py": "wang3",
+          "t": 23.552
+        },
+        {
+          "index": 78,
+          "char": "前",
+          "start": 1142784,
+          "end": 1156608,
+          "py": "qian2",
+          "t": 23.808
+        },
+        {
+          "index": 79,
+          "char": "推",
+          "start": 1156608,
+          "end": 1176576,
+          "py": "tui1",
+          "t": 24.096
+        }
+      ],
+      "in": 22.304,
+      "out": 24.512,
+      "capIn": 22.249,
+      "capOut": 24.692
+    },
+    "run": {
+      "caption": "一针接一针，",
+      "en": "Stitch by stitch,",
+      "words": [
+        {
+          "index": 80,
+          "char": "一",
+          "start": 1190400,
+          "end": 1198080,
+          "py": "yi4",
+          "t": 24.8
+        },
+        {
+          "index": 81,
+          "char": "针",
+          "start": 1198080,
+          "end": 1211904,
+          "py": "zhen1",
+          "t": 24.96
+        },
+        {
+          "index": 82,
+          "char": "接",
+          "start": 1211904,
+          "end": 1224192,
+          "py": "jie1",
+          "t": 25.248
+        },
+        {
+          "index": 83,
+          "char": "一",
+          "start": 1224192,
+          "end": 1231872,
+          "py": "yi4",
+          "t": 25.504
+        },
+        {
+          "index": 84,
+          "char": "针",
+          "start": 1231872,
+          "end": 1248768,
+          "py": "zhen1",
+          "t": 25.664
+        }
+      ],
+      "in": 24.8,
+      "out": 26.016,
+      "capIn": 24.745,
+      "capOut": 26.116
+    },
+    "seam": {
+      "caption": "就缝成了一条线。",
+      "en": "a seam takes shape.",
+      "words": [
+        {
+          "index": 85,
+          "char": "就",
+          "start": 1256448,
+          "end": 1267200,
+          "py": "jiu4",
+          "t": 26.176
+        },
+        {
+          "index": 86,
+          "char": "缝",
+          "start": 1267200,
+          "end": 1281024,
+          "py": "feng2",
+          "t": 26.4
+        },
+        {
+          "index": 87,
+          "char": "成",
+          "start": 1281024,
+          "end": 1294848,
+          "py": "cheng2",
+          "t": 26.688
+        },
+        {
+          "index": 88,
+          "char": "了",
+          "start": 1294848,
+          "end": 1304064,
+          "py": "le5",
+          "t": 26.976
+        },
+        {
+          "index": 89,
+          "char": "一",
+          "start": 1304064,
+          "end": 1311744,
+          "py": "yi4",
+          "t": 27.168
+        },
+        {
+          "index": 90,
+          "char": "条",
+          "start": 1311744,
+          "end": 1327104,
+          "py": "tiao2",
+          "t": 27.328
+        },
+        {
+          "index": 91,
+          "char": "线",
+          "start": 1327104,
+          "end": 1344000,
+          "py": "xian4",
+          "t": 27.648
+        }
+      ],
+      "in": 26.176,
+      "out": 28,
+      "capIn": 26.121,
+      "capOut": 28.18
+    }
+  },
+  "action": {
+    "push": 2.016,
+    "macro": 3.796,
+    "red": 4.384,
+    "down": 5.228000000000001,
+    "pierce": 5.696,
+    "low": 6.3180000000000005,
+    "up": 7.184,
+    "slack": 8.032,
+    "bulge": 8.768,
+    "eye": 9.632,
+    "hook": 10.592,
+    "catch": 11.2,
+    "carry": 11.948,
+    "around": 13.024,
+    "shed": 13.792,
+    "blue": 14.336,
+    "bobbin": 15.04,
+    "lever": 15.968,
+    "pull": 16.928,
+    "lift": 17.088,
+    "pair": 17.6,
+    "middle": 19.136,
+    "tight": 19.968,
+    "clear": 20.8,
+    "teeth": 22.304,
+    "forward": 23.381999999999998,
+    "stop": 24.216,
+    "run": 24.720000000000002,
+    "seam": 26.4,
+    "final": 27.648,
+    "period": 0.28,
+    "cycles": 7
+  }
+}

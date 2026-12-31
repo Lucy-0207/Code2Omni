@@ -1,0 +1,22 @@
+{
+  "voice_whole_wav_sha256": "643200d14292b507a7c4e1a368e27610c33cc62b8f62784743c8991ca4b9596e",
+  "piano_whole_wav_sha256": "14c8055b01cbd8509e7ebb6c4d994b2e7fb349033ed1b7e1c96a4b2d9c1a8f87",
+  "near_master_pcm_phrase_sha256": "56af78dccdef7ac660a5731514a3ec85fc28052c2e3af30e52e660d06d0e04f3",
+  "near_phrase_samples": 516096,
+  "far_master_pcm_phrase_sha256": "4e31e49be5ced220c967eabd651a5f2c0a162896cb47f3566a2a290487d75caa",
+  "far_phrase_samples": 516096,
+  "Vocalise-English.mp4": {
+    "size_bytes": 8434524,
+    "duration": 39.6,
+    "video_frames": 990,
+    "audio_packets": 1858
+  },
+  "Vocalise-English-Mobile.mp4": {
+    "size_bytes": 4622644,
+    "duration": 39.6,
+    "video_frames": 990,
+    "audio_packets": 1858
+  },
+  "svg_XML_IDs_numeric_animation_starts": "passed",
+  "limitations": "Official full Code2Omni CLI not installed on cloud. Native Q9 stock decoder, Python PCM identity, original numeric SMIL sampler, XML parse/IDs, ffprobe and full ffmpeg decode independently checked. Tool does not support audible monitoring."
+}

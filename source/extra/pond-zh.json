@@ -1,0 +1,97 @@
+{
+  "lang": "zh",
+  "sec": 12,
+  "width": 1920,
+  "height": 1080,
+  "copy": "三滴水。第二滴，轻一点。",
+  "cues": [
+    {
+      "s": 0.075,
+      "label": "三滴水",
+      "attrs": [
+        {
+          "id": "readA",
+          "line": 10,
+          "attr": "begin=\"75ms\"",
+          "tag": "<omni:mdct id=\"readA\" source=\"real59\" gain=\"0.92\" begin=\"75ms\">"
+        },
+        {
+          "id": "takeA",
+          "line": 56,
+          "attr": "begin=\"1000ms\"",
+          "tag": "<omni:mdct id=\"takeA\" source=\"original\" gain=\".87\" begin=\"1000ms\">"
+        }
+      ],
+      "hand": "第一轮播放从代码解出的三滴水。"
+    },
+    {
+      "s": 3.304,
+      "label": "原响度",
+      "attrs": [
+        {
+          "id": "fallA2",
+          "line": 511,
+          "attr": "omni:begin=\"takeA.word(2)-365ms\"",
+          "tag": "<animateTransform id=\"fallA2\" attributeName=\"transform\" type=\"translate\" begin=\"indefinite\" omni:begin=\"takeA.word(2)-365ms\" dur=\"365ms\" values=\"0 …"
+        }
+      ],
+      "hand": "入水前 365 毫秒，水滴开始下落。"
+    },
+    {
+      "s": 6.342,
+      "label": "荷叶变色",
+      "attrs": [
+        {
+          "id": "turn",
+          "line": 458,
+          "attr": "omni:begin=\"readB.word(4)\"",
+          "tag": "<animate id=\"turn\" attributeName=\"fill\" begin=\"indefinite\" omni:begin=\"readB.word(4)\" dur=\"650ms\" values=\"#309785;#e77248\" fill=\"freeze\" …"
+        }
+      ],
+      "hand": "「轻」字触发从碧绿到珊瑚色的过渡。"
+    },
+    {
+      "s": 9.504,
+      "label": "第二滴减弱",
+      "attrs": [
+        {
+          "id": "fallB2",
+          "line": 514,
+          "attr": "omni:begin=\"takeB.word(2)-365ms\"",
+          "tag": "<animateTransform id=\"fallB2\" attributeName=\"transform\" type=\"translate\" begin=\"indefinite\" omni:begin=\"takeB.word(2)-365ms\" dur=\"365ms\" values=\"0 …"
+        }
+      ],
+      "hand": "同样的下落时间，更轻的入水声。"
+    }
+  ],
+  "base": "Ondine-zh.svg",
+  "diff": "− color=\"#309785\"\n+ color=\"#e77248\"",
+  "provenance": {
+    "archive": "Code2Omni-Blog-Final.zip",
+    "timeline": "web/data/v2-timeline.js",
+    "key": "pond-zh",
+    "note": "Original indexed source excerpts, not the complete SVG. Times are recorded cues for this rendered variant."
+  },
+  "media": {
+    "sha256": "4b5f45de288656678a557467d97e221279e2c021b364e0869dcaf862321ecfc3",
+    "ffprobe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "12.000000"
+      }
+    }
+  }
+}

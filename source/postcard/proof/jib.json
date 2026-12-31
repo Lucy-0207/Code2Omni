@@ -1,0 +1,21 @@
+{
+  "id": "jib",
+  "only_change": "fill #ee7250 → #3154a5",
+  "time": 7.75,
+  "frame": "1920 × 1080",
+  "changed_pixels": 13509,
+  "diff_bounds_xyxy_half_open": [
+    1218,
+    429,
+    1387,
+    677
+  ],
+  "sha256": {
+    "postcard/film/postcard.svg": "28f6b96e50031da502e607c19c50f26fbcaafed73ce22cf22d42f4252ed8bfd6",
+    ".work/cobalt.svg": "43f1b98b69023847c9a28e9e850373fdd01b8791fd5a8d5a4e1d00b03514a45c",
+    ".work/final-A.wav": "3bb3509fbdafba51115c9033edfd945001b72a638da75728c0a3a845f27db9a6",
+    ".work/final-B.wav": "3bb3509fbdafba51115c9033edfd945001b72a638da75728c0a3a845f27db9a6",
+    ".work/verified.json": "40d9e9a553ae61efe60671bb243138dd439fba0a0aaf5efd6be85cee35be86bd",
+    ".work/verified-B.json": "40d9e9a553ae61efe60671bb243138dd439fba0a0aaf5efd6be85cee35be86bd"
+  }
+}

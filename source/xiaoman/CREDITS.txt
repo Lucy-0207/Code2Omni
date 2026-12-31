@@ -1,0 +1,6 @@
+Audio-CMN (CC BY-SA 4.0, 2015), Chen Wang, Hugo Pierre Lopez.
+https://github.com/hugolpz/audio-cmn/  ·  https://creativecommons.org/licenses/by-sa/4.0/
+原录音 zh_syllabs，© 2013 Wang Chen, Lopez Hugo, Vion Nicolas。原 MP3 内标 CC BY-SA 3.0，https://creativecommons.org/licenses/by-sa/3.0/
+本次改编采用 CC BY-SA 4.0。保留同一说话人的录音，做单声道 16 kHz 重采样、边缘修剪与淡化、必要的峰值衰减、声韵分界估计、基频分析及 MDCT Q9 量化。
+小满的录音棚 · 本次改编重新编排普通话声韵帧、四声、停连、频带和重音。改编语音沿用 CC BY-SA 4.0。
+音乐由 Lucy 提供并授权本次使用，取自 Vinyl-Press《妈妈的唱片里，藏着四岁的我》的原始 Code2Omni 分轨，未另行授权分发音乐。

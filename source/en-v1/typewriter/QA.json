@@ -1,0 +1,17 @@
+{
+  "duration": 37.76,
+  "frames": 944,
+  "fps": 25,
+  "size": "1280x720",
+  "fullDecodeHQAndMobile": "passed",
+  "sharedEvents": 122,
+  "timingDifferences": [],
+  "words": 81,
+  "phones": 268,
+  "maxWordGridOffsetMs": 16.0,
+  "mechanismExactSHA256": "b60d066ff1799dd3d36aeb78780c64a732c5349366cb60a65480803e4f07f664",
+  "peak": 0.63612961769104,
+  "silence": false,
+  "HQSHA256": "c36fc96cc1efee354b9fcb995722325354acb1de7c169c73a9e3a26ed8137443",
+  "mobileSHA256": "8dfe152052a4b4e15c67b0e80e57b83520bbba47006386351874e37607cc3052"
+}

@@ -1,0 +1,127 @@
+{
+  "lang": "zh",
+  "sec": 12,
+  "width": 1280,
+  "height": 720,
+  "copy": "折下左翼。抬起右翼。现在，飞吧。",
+  "cues": [
+    {
+      "s": 1.504,
+      "label": "折下左翼",
+      "attrs": [
+        {
+          "id": "fold",
+          "line": 393,
+          "attr": "omni:begin=\"v.word(3)\"",
+          "tag": "<animate id=\"fold\" attributeName=\"cx\" begin=\"indefinite\" omni:begin=\"v.word(3)\" from=\"0\" to=\"1\" dur=\"384ms\" fill=\"freeze\"/>"
+        },
+        {
+          "id": "slide",
+          "line": 256,
+          "attr": "begin=\"fold.begin\"",
+          "tag": "<omni:mdct id=\"slide\" begin=\"fold.begin\" source=\"original\" gain=\"1.84\">"
+        }
+      ],
+      "hand": "左翼的时刻在 A、B 两版保持一致。"
+    },
+    {
+      "s": 4.256,
+      "label": "翅根抬起",
+      "attrs": [
+        {
+          "id": "lift",
+          "line": 395,
+          "attr": "omni:begin=\"v.word(5)\"",
+          "tag": "<animate id=\"lift\" attributeName=\"cx\" begin=\"indefinite\" omni:begin=\"v.word(5)\" from=\"0\" to=\"1\" dur=\"640ms\" fill=\"freeze\"/>"
+        },
+        {
+          "id": "turn",
+          "line": 284,
+          "attr": "begin=\"lift.begin\"",
+          "tag": "<omni:mdct id=\"turn\" begin=\"lift.begin\" source=\"original\" gain=\"1.84\">"
+        }
+      ],
+      "hand": "「抬」带起右边的翅根。"
+    },
+    {
+      "s": 4.896,
+      "label": "翼尖扬起",
+      "attrs": [
+        {
+          "id": "rise",
+          "line": 396,
+          "attr": "omni:begin=\"v.word(7)\"",
+          "tag": "<animate id=\"rise\" attributeName=\"cx\" begin=\"indefinite\" omni:begin=\"v.word(7)\" from=\"0\" to=\"1\" dur=\"408ms\" fill=\"freeze\"/>"
+        },
+        {
+          "id": "flick",
+          "line": 297,
+          "attr": "begin=\"rise.begin\"",
+          "tag": "<omni:mdct id=\"flick\" begin=\"rise.begin\" source=\"original\" gain=\"1.84\">"
+        },
+        {
+          "id": "treble",
+          "line": 310,
+          "attr": "begin=\"rise.begin\"",
+          "tag": "<omni:note id=\"treble\" begin=\"rise.begin\" instrument=\"pluck\" midi=\"72\" dur=\"1500ms\" gain=\"0.2100\" pan=\"0.67\"/>"
+        },
+        {
+          "id": "spark",
+          "line": 403,
+          "attr": "omni:begin=\"treble.begin\"",
+          "tag": "<animate id=\"spark\" attributeName=\"cx\" begin=\"indefinite\" omni:begin=\"treble.begin\" from=\"0\" to=\"1\" dur=\"520ms\" fill=\"freeze\"/>"
+        }
+      ],
+      "hand": "「右」牵动翼尖，纸响与拨弦跟上。"
+    },
+    {
+      "s": 7.392,
+      "label": "纸鹤起飞",
+      "attrs": [
+        {
+          "id": "launch",
+          "line": 399,
+          "attr": "omni:begin=\"v.word(11)\"",
+          "tag": "<animate id=\"launch\" attributeName=\"cx\" begin=\"indefinite\" omni:begin=\"v.word(11)\" from=\"0\" to=\"1\" dur=\"600ms\" fill=\"freeze\"/>"
+        },
+        {
+          "id": "beat0",
+          "line": 334,
+          "attr": "begin=\"launch.begin\"",
+          "tag": "<omni:mdct id=\"beat0\" begin=\"launch.begin\" source=\"original\" gain=\"1.84\">"
+        }
+      ],
+      "hand": "前面多等的时间，在这里已经补回。"
+    }
+  ],
+  "base": "zh-B.svg",
+  "diff": "− \"breathFrames\": 38\n+ \"breathFrames\": 63",
+  "provenance": {
+    "archive": "Code2Omni-Blog-Final.zip",
+    "timeline": "web/data/v2-timeline.js",
+    "key": "crane-zh-B",
+    "note": "Original indexed source excerpts, not the complete SVG. Times are recorded cues for this rendered variant."
+  },
+  "media": {
+    "sha256": "a135e21b22ba2d392840a238a463ac8e6d87bf2c1efbe9090bb67fa807e21e6f",
+    "ffprobe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "12.000000"
+      }
+    }
+  }
+}

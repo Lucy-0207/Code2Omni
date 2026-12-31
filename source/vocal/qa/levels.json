@@ -1,0 +1,87 @@
+{
+  "file": "Lucy-V3.mp4",
+  "bytes": 5029829,
+  "sha256": "db9958c3112a13eae751870d72d0f01cb59dbceb996478395bd8fd0a4f2dd368",
+  "full_decode": "passed",
+  "video": {
+    "width": 1280,
+    "height": 720,
+    "codec_name": "h264",
+    "pix_fmt": "yuv420p",
+    "avg_frame_rate": "25/1",
+    "nb_frames": "990",
+    "duration": "39.600000"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration": "39.600000"
+  },
+  "pcm": {
+    "near": {
+      "piano_track_null_LSB": 0,
+      "piano_from_master_minus_voice_null_LSB": 0,
+      "voice_from_master_minus_piano_null_LSB": 0,
+      "voice_track_null_LSB": 0,
+      "music_sum_null_LSB": 0,
+      "piano_pcm_sha256": "e5c705b3cd47f9f1787a8439a27e4b3880c81dcdbae9df58e8c875662c01215c",
+      "phrase_pcm_sha256": "d02fd4f82c624172fb72183fc81dd5fc362ec2efa93618c289ca7693a625b276",
+      "piano_first_nonzero_sample": 271417,
+      "vocal_score_start_sample": 288000,
+      "piano_seconds": 5.654520833333334,
+      "vocal_seconds": 6.0,
+      "rms_stereo_dBFS": -14.5979,
+      "tail_400ms_dBFS": -15.66277
+    },
+    "far": {
+      "piano_track_null_LSB": 0,
+      "piano_from_master_minus_voice_null_LSB": 0,
+      "voice_from_master_minus_piano_null_LSB": 0,
+      "voice_track_null_LSB": 0,
+      "music_sum_null_LSB": 0,
+      "piano_pcm_sha256": "e5c705b3cd47f9f1787a8439a27e4b3880c81dcdbae9df58e8c875662c01215c",
+      "phrase_pcm_sha256": "e12f53b0bc8b4cdde9e6146c584998f9d15b98a8fabef15dd0e5b2f097ed15ff",
+      "piano_first_nonzero_sample": 1137337,
+      "vocal_score_start_sample": 1153920,
+      "piano_seconds": 23.694520833333332,
+      "vocal_seconds": 24.04,
+      "rms_stereo_dBFS": -19.62349,
+      "tail_400ms_dBFS": -32.82778
+    },
+    "piano_repeat_null_LSB": 0
+  },
+  "pcm_peak": 0.8399658203125,
+  "aac_decoded_peak": 0.8324892520904541,
+  "aac_decoded_frames": 1900800,
+  "aac_local_alignment": {
+    "near": {
+      "piano": {
+        "start_sample": 271417,
+        "length_samples": 13920,
+        "lag_samples": 0,
+        "correlation": 0.9988178
+      },
+      "voice_over_piano": {
+        "start_sample": 288000,
+        "length_samples": 27840,
+        "lag_samples": 0,
+        "correlation": 0.9998697
+      }
+    },
+    "far": {
+      "piano": {
+        "start_sample": 1137337,
+        "length_samples": 13920,
+        "lag_samples": 0,
+        "correlation": 0.9991701
+      },
+      "voice_over_piano": {
+        "start_sample": 1153920,
+        "length_samples": 27840,
+        "lag_samples": 0,
+        "correlation": 0.9998895
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+/* Interim review: harmonize typography and media while detailed panels are built. */
+:root { --reading: 710px; --gutter: clamp(22px, 6vw, 96px); }
+.wide { width:min(1060px, calc(100% - 2*var(--gutter))); }
+.chapter p,.prose p,.terms { font-family:"Helvetica Neue","PingFang SC","Hiragino Sans GB",sans-serif; font-size:clamp(16px,1.22vw,18px); line-height:1.82; letter-spacing:.01em; }
+.prose p { font-size:clamp(17px,1.35vw,19px); }
+.chapter h2 { margin:clamp(74px,8vw,130px) auto clamp(38px,4.2vw,65px); padding-top:28px; gap:3.3vw; }
+.chapter h2 span { font-size:clamp(25px,3vw,41px); }
+.chapter h2 strong { font-size:clamp(42px,4.9vw,69px); line-height:1.1; }
+.chapter h3 { font-size:clamp(27px,2.4vw,35px); margin-top:clamp(56px,6vw,92px); margin-bottom:24px; }
+.chapter h4 { margin-top:45px; }
+.case,#postcard { margin-block:clamp(36px,4vw,60px) clamp(48px,6vw,88px); }
+.case figcaption { font-size:clamp(23px,2vw,30px); }
+@media(max-width:720px) {
+ .wide{width:calc(100% - 2*var(--gutter))}
+ .chapter h2 strong{font-size:clamp(38px,9vw,54px)}
+ .chapter p,.prose p,.terms{font-size:16.5px;line-height:1.86}
+ .case .player{margin-inline:0}
+ .chapter h3{font-size:25px}
+}

@@ -1,0 +1,98 @@
+{
+  "files": {
+    "sound/Narration.wav": "c0727f4539a5c56f0d128bd9cc1fbf5271eb297d697738087eab0bb25538508a",
+    "sound/stems/keys.wav": "ed3a4abff0d3bb96f68c4b7f0893d8c2f8124e56ae4211781101498b2d2a6d7f",
+    "sound/stems/drum.wav": "45d4c1f9b30da11d921dd166f79fa714098bcf56c0d40b7ea9a129257303fc56",
+    "sound/stems/full.wav": "965fdbe2889450e4485c2037f670aec1ac62b3834df3cbd949df2a62f374f151"
+  },
+  "gain": 2.5,
+  "windows": [
+    {
+      "start": 22240,
+      "end": 27240,
+      "offset": 0,
+      "source": "full.wav",
+      "samplesPerChannel": 240000,
+      "full": {
+        "peak": 10528,
+        "nonzero": 475753,
+        "dBFS": -27.85737
+      },
+      "keys": {
+        "peak": 6695,
+        "nonzero": 464968,
+        "dBFS": -29.16836
+      },
+      "drum": {
+        "peak": 9749,
+        "nonzero": 278260,
+        "dBFS": -33.15708
+      },
+      "fullMinusKeys": {
+        "peak": 10589,
+        "nonzero": 320755,
+        "dBFS": -33.03132
+      },
+      "residual": {
+        "peak": 2484,
+        "nonzero": 274515,
+        "dBFS": -47.84492
+      },
+      "scaled": {
+        "peak": 26320,
+        "nonzero": 475753,
+        "dBFS": -19.89857
+      },
+      "voiceNonzero": 0
+    },
+    {
+      "start": 30920,
+      "end": 35920,
+      "offset": 5000,
+      "source": "full.wav",
+      "samplesPerChannel": 240000,
+      "full": {
+        "peak": 6686,
+        "nonzero": 464968,
+        "dBFS": -29.16937
+      },
+      "keys": {
+        "peak": 6695,
+        "nonzero": 464968,
+        "dBFS": -29.16836
+      },
+      "drum": {
+        "peak": 0,
+        "nonzero": 0,
+        "dBFS": "-inf"
+      },
+      "fullMinusKeys": {
+        "peak": 10,
+        "nonzero": 15544,
+        "dBFS": -97.77547
+      },
+      "residual": {
+        "peak": 10,
+        "nonzero": 15544,
+        "dBFS": -97.77547
+      },
+      "scaled": {
+        "peak": 16715,
+        "nonzero": 464968,
+        "dBFS": -21.21057
+      },
+      "voiceNonzero": 0
+    }
+  ],
+  "keysRepeat": true,
+  "master": {
+    "peak": 26320,
+    "nonzero": 3671113,
+    "dBFS": -20.53745
+  },
+  "voice": {
+    "peak": 24921,
+    "nonzero": 2730392,
+    "dBFS": -21.68216
+  }
+}

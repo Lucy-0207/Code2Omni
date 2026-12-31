@@ -1,0 +1,127 @@
+{
+  "lang": "en",
+  "sec": 12,
+  "width": 1280,
+  "height": 720,
+  "copy": "Fold the left wing. Lift the right. Now let it fly.",
+  "cues": [
+    {
+      "s": 1.497,
+      "label": "折下左翼",
+      "attrs": [
+        {
+          "id": "fold",
+          "line": 381,
+          "attr": "omni:begin=\"v.word(3)+89ms\"",
+          "tag": "<animate id=\"fold\" attributeName=\"cx\" begin=\"indefinite\" omni:begin=\"v.word(3)+89ms\" from=\"0\" to=\"1\" dur=\"428ms\" fill=\"freeze\"/>"
+        },
+        {
+          "id": "slide",
+          "line": 244,
+          "attr": "begin=\"fold.begin\"",
+          "tag": "<omni:mdct id=\"slide\" begin=\"fold.begin\" source=\"original\" gain=\"1.84\">"
+        }
+      ],
+      "hand": "左翼的时刻在 A、B 两版保持一致。"
+    },
+    {
+      "s": 3.538,
+      "label": "翅根抬起",
+      "attrs": [
+        {
+          "id": "lift",
+          "line": 383,
+          "attr": "omni:begin=\"v.word(5)+114ms\"",
+          "tag": "<animate id=\"lift\" attributeName=\"cx\" begin=\"indefinite\" omni:begin=\"v.word(5)+114ms\" from=\"0\" to=\"1\" dur=\"586ms\" fill=\"freeze\"/>"
+        },
+        {
+          "id": "turn",
+          "line": 272,
+          "attr": "begin=\"lift.begin\"",
+          "tag": "<omni:mdct id=\"turn\" begin=\"lift.begin\" source=\"original\" gain=\"1.84\">"
+        }
+      ],
+      "hand": "Lift 的元音带起翅根。"
+    },
+    {
+      "s": 4.124,
+      "label": "翼尖扬起",
+      "attrs": [
+        {
+          "id": "rise",
+          "line": 384,
+          "attr": "omni:begin=\"v.word(7)+124ms\"",
+          "tag": "<animate id=\"rise\" attributeName=\"cx\" begin=\"indefinite\" omni:begin=\"v.word(7)+124ms\" from=\"0\" to=\"1\" dur=\"488ms\" fill=\"freeze\"/>"
+        },
+        {
+          "id": "flick",
+          "line": 285,
+          "attr": "begin=\"rise.begin\"",
+          "tag": "<omni:mdct id=\"flick\" begin=\"rise.begin\" source=\"original\" gain=\"1.84\">"
+        },
+        {
+          "id": "treble",
+          "line": 298,
+          "attr": "begin=\"rise.begin\"",
+          "tag": "<omni:note id=\"treble\" begin=\"rise.begin\" instrument=\"pluck\" midi=\"72\" dur=\"1500ms\" gain=\"0.2100\" pan=\"0.67\"/>"
+        },
+        {
+          "id": "spark",
+          "line": 391,
+          "attr": "omni:begin=\"treble.begin\"",
+          "tag": "<animate id=\"spark\" attributeName=\"cx\" begin=\"indefinite\" omni:begin=\"treble.begin\" from=\"0\" to=\"1\" dur=\"520ms\" fill=\"freeze\"/>"
+        }
+      ],
+      "hand": "right 的 AY 元音牵动翼尖。"
+    },
+    {
+      "s": 7.425,
+      "label": "纸鹤起飞",
+      "attrs": [
+        {
+          "id": "launch",
+          "line": 388,
+          "attr": "omni:begin=\"v.word(11)+225ms\"",
+          "tag": "<animate id=\"launch\" attributeName=\"cx\" begin=\"indefinite\" omni:begin=\"v.word(11)+225ms\" from=\"0\" to=\"1\" dur=\"600ms\" fill=\"freeze\"/>"
+        },
+        {
+          "id": "beat0",
+          "line": 322,
+          "attr": "begin=\"launch.begin\"",
+          "tag": "<omni:mdct id=\"beat0\" begin=\"launch.begin\" source=\"original\" gain=\"1.84\">"
+        }
+      ],
+      "hand": "前面多等的时间，在这里已经补回。"
+    }
+  ],
+  "base": "The-Paper-Crane-en-A.svg",
+  "diff": "− \"breathMs\": 1160\n+ \"breathMs\": 1880",
+  "provenance": {
+    "archive": "Code2Omni-Blog-Final.zip",
+    "timeline": "web/data/v2-timeline.js",
+    "key": "crane-en-A",
+    "note": "Original indexed source excerpts, not the complete SVG. Times are recorded cues for this rendered variant."
+  },
+  "media": {
+    "sha256": "8483f85a152b7f5363378e868a487f3d865168e781fa2e8c50f4c812af58170a",
+    "ffprobe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "12.000000"
+      }
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "lang": "zh",
+  "sec": 11.04,
+  "width": 960,
+  "height": 720,
+  "copy": "拧开。砰！倒满。晴汽，一口阳光！",
+  "cues": [
+    {
+      "s": 0,
+      "label": "乐句起拍",
+      "attrs": [
+        {
+          "id": "start",
+          "line": 163,
+          "attr": "begin=\"0s\"",
+          "tag": "<omni:note id=\"start\" instrument=\"bass\" midi=\"41\" begin=\"0s\" dur=\"360ms\" gain=\"0.52\" pan=\"0\"/>"
+        },
+        {
+          "id": "skate",
+          "line": 286,
+          "attr": "begin=\"40ms\"",
+          "tag": "<omni:mdct id=\"skate\" begin=\"40ms\" source=\"original\" gain=\"0.47\">"
+        }
+      ],
+      "hand": "低音先起，瓶身滑入。"
+    },
+    {
+      "s": 1.9,
+      "label": "旋开瓶盖",
+      "attrs": [
+        {
+          "id": "turn",
+          "line": 521,
+          "attr": "omni:begin=\"twisting.word(2)\"",
+          "tag": "<animateTransform id=\"turn\" attributeName=\"transform\" type=\"scale\" begin=\"indefinite\" omni:begin=\"twisting.word(2)\" dur=\"440ms\" values=\"0;1.13;.97;1\" fill=\"freeze\"/>"
+        },
+        {
+          "id": "ratchet",
+          "line": 310,
+          "attr": "begin=\"turn.begin-32ms\"",
+          "tag": "<omni:mdct id=\"ratchet\" begin=\"turn.begin-32ms\" source=\"original\" gain=\"0.34\">"
+        }
+      ],
+      "hand": "旋盖字样与螺纹声共用一个起点，声音给编码窗留了余量。"
+    },
+    {
+      "s": 3.12,
+      "label": "瓶盖弹起",
+      "attrs": [
+        {
+          "id": "release",
+          "line": 525,
+          "attr": "omni:begin=\"popping.word(1)+448ms\"",
+          "tag": "<animateTransform id=\"release\" attributeName=\"transform\" type=\"scale\" begin=\"indefinite\" omni:begin=\"popping.word(1)+448ms\" dur=\"320ms\" …"
+        },
+        {
+          "id": "eject",
+          "line": 517,
+          "attr": "begin=\"release.begin\"",
+          "tag": "<animateTransform id=\"eject\" attributeName=\"transform\" type=\"translate\" begin=\"release.begin\" dur=\"800ms\" values=\"0.00 0.00;6.47 -47.41;13.55 …"
+        },
+        {
+          "id": "accent",
+          "line": 164,
+          "attr": "begin=\"release.begin\"",
+          "tag": "<omni:note id=\"accent\" instrument=\"pluck\" midi=\"81\" begin=\"release.begin\" dur=\"380ms\" gain=\"0.49\" pan=\"0.25\"/>"
+        },
+        {
+          "id": "snap",
+          "line": 327,
+          "attr": "begin=\"release.begin-32ms\"",
+          "tag": "<omni:mdct id=\"snap\" begin=\"release.begin-32ms\" source=\"original\" gain=\"0.86\">"
+        }
+      ],
+      "hand": "从「砰」的字头数 448 毫秒。"
+    },
+    {
+      "s": 4.399,
+      "label": "汽水入杯",
+      "attrs": [
+        {
+          "id": "stream",
+          "line": 529,
+          "attr": "omni:begin=\"pouring.word(1)+96ms\"",
+          "tag": "<animateTransform id=\"stream\" attributeName=\"transform\" type=\"scale\" begin=\"indefinite\" omni:begin=\"pouring.word(1)+96ms\" dur=\"360ms\" …"
+        },
+        {
+          "id": "cascade",
+          "line": 381,
+          "attr": "begin=\"stream.begin-32ms\"",
+          "tag": "<omni:mdct id=\"cascade\" begin=\"stream.begin-32ms\" source=\"original\" gain=\"0.49\">"
+        },
+        {
+          "id": "clink",
+          "line": 165,
+          "attr": "begin=\"stream.begin+960ms\"",
+          "tag": "<omni:note id=\"clink\" instrument=\"rhodes\" midi=\"77\" begin=\"stream.begin+960ms\" dur=\"440ms\" gain=\"0.36\" pan=\"-0.26\"/>"
+        }
+      ],
+      "hand": "液流出现，960 毫秒后电钢琴点出冰块的落点。"
+    },
+    {
+      "s": 7.2,
+      "label": "产品定镜",
+      "attrs": [
+        {
+          "id": "pack",
+          "line": 166,
+          "attr": "begin=\"name.word(1)-240ms\"",
+          "tag": "<omni:note id=\"pack\" instrument=\"bass\" midi=\"41\" begin=\"name.word(1)-240ms\" dur=\"420ms\" gain=\"0.56\" pan=\"0\"/>"
+        },
+        {
+          "id": "line",
+          "line": 536,
+          "attr": "omni:begin=\"promise.word(1)\"",
+          "tag": "<animateTransform id=\"line\" attributeName=\"transform\" type=\"scale\" begin=\"indefinite\" omni:begin=\"promise.word(1)\" dur=\"440ms\" values=\"0;1.13;.97;1\" fill=\"freeze\"/>"
+        }
+      ],
+      "hand": "低音带出最后一句，广告语跟随旁白亮相。"
+    }
+  ],
+  "base": "Sunpop-zh.svg",
+  "provenance": {
+    "archive": "Code2Omni-Blog-Final.zip",
+    "timeline": "web/data/v2-timeline.js",
+    "key": "ad-zh",
+    "note": "Original indexed source excerpts, not the complete SVG. Times are recorded cues for this rendered variant."
+  },
+  "media": {
+    "sha256": "4cb61631e36c664593c6f05dae79646e9be1eafa2b58994ffe4aa23ed200c891",
+    "ffprobe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 960,
+          "height": 720
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ],
+      "format": {
+        "duration": "11.040000"
+      }
+    }
+  }
+}

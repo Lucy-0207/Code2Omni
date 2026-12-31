@@ -1,0 +1,21 @@
+.sew-live-grid{display:grid;grid-template-columns:1.7fr 1fr;align-items:start;gap:20px}
+.sew-live-evidence{min-width:0;background:#273b35;color:#e8eee8;border-radius:3px;padding:17px;min-height:300px}
+.sew-live-flag{display:flex;gap:10px;align-items:center;justify-content:space-between;color:#b7ccb9;font:12px Menlo,monospace;letter-spacing:.07em;margin:0 0 14px}
+.sew-live-label{font:600 13px/1.5 "PingFang SC",sans-serif;color:#b7ccb9;margin-bottom:4px;display:flex;justify-content:space-between;gap:6px}
+.sew-live-label small{font:10px Menlo,monospace;color:#9eaea2}
+.sew-live-block{padding:10px 0;border-top:1px solid #496059}
+.sew-live-block pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.55 Menlo,monospace;color:#f4eacb;margin:8px 0 3px;min-height:38px}
+.sew-live-block.active pre{color:#ffce8b}
+.sew-live-now{color:#fff;font-weight:600;font-size:16px}
+.sew-live-lanes{width:100%;background:#f0ede5;margin-top:16px;padding:18px 16px;position:relative;border:1px solid #dfd9ce}
+.sew-live-lane{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center;gap:10px;margin:9px 0}
+.sew-live-lane-label{font:13px "PingFang SC",sans-serif;color:#45463c}
+.sew-live-track{position:relative;background:#e4dfd3;height:28px;overflow:hidden;border-radius:3px}
+.sew-live-event{position:absolute;height:18px;top:5px;min-width:4px;opacity:.55;border-radius:2px}
+.sew-live-event[data-track=speech]{background:#507469}.sew-live-event[data-track=visual]{background:#b26744}.sew-live-event[data-track=sound]{background:#586fa4}
+.sew-live-event.active{opacity:1;outline:1px solid #2f3028}
+.sew-live-cursor{position:absolute;top:0;bottom:0;width:1.5px;background:#242925;pointer-events:none;z-index:3}
+.sew-live-note{font-size:12px !important;color:#69695c;margin:12px 0 0!important}
+@media(max-width:900px){.sew-live-grid{grid-template-columns:1fr}.sew-live-evidence{min-height:0}.sew-live-block pre{min-height:0}.sew-live-lanes{padding:10px}.sew-live-lane{grid-template-columns:55px minmax(0,1fr)}}
+.sew-live-evidence{padding:13px 15px}.sew-live-block{padding:8px 0}.sew-live-block pre{font-size:11px;line-height:1.5;margin-top:4px}.sew-live-now{font-size:14px}.sew-live-grid{grid-template-columns:1.8fr 1fr}.sew-live-flag{margin-bottom:8px}
+@media(max-width:900px){.sew-live-grid{grid-template-columns:1fr}}

@@ -1,0 +1,1905 @@
+{
+  "rate": 48000,
+  "durationMs": 37760,
+  "lines": [
+    {
+      "title": "按下一个键，为什么纸上就多了一个字？",
+      "start": 384,
+      "end": 4480,
+      "first": 1,
+      "last": 16
+    },
+    {
+      "title": "按下键，键杆通过连杆带动字锤抬起。",
+      "start": 4896,
+      "end": 9728,
+      "first": 17,
+      "last": 31
+    },
+    {
+      "title": "字锤打到纸上之前，",
+      "start": 10080,
+      "end": 12544,
+      "first": 32,
+      "last": 39
+    },
+    {
+      "title": "色带先抬到纸前。",
+      "start": 12704,
+      "end": 14880,
+      "first": 40,
+      "last": 46
+    },
+    {
+      "title": "字锤一击，",
+      "start": 15264,
+      "end": 16448,
+      "first": 47,
+      "last": 50
+    },
+    {
+      "title": "墨迹就印到纸上。",
+      "start": 16768,
+      "end": 18720,
+      "first": 51,
+      "last": 57
+    },
+    {
+      "title": "字锤弹回，",
+      "start": 19136,
+      "end": 20448,
+      "first": 58,
+      "last": 61
+    },
+    {
+      "title": "擒纵机构让纸架前进一步，",
+      "start": 20608,
+      "end": 23840,
+      "first": 62,
+      "last": 72
+    },
+    {
+      "title": "下一格留给下一个字。",
+      "start": 24064,
+      "end": 26208,
+      "first": 73,
+      "last": 81
+    },
+    {
+      "title": "接着按下一个键，",
+      "start": 26656,
+      "end": 28416,
+      "first": 82,
+      "last": 88
+    },
+    {
+      "title": "同样的动作再来一次。",
+      "start": 28608,
+      "end": 31040,
+      "first": 89,
+      "last": 97
+    },
+    {
+      "title": "一行快写完，铃就响，",
+      "start": 31488,
+      "end": 34240,
+      "first": 98,
+      "last": 105
+    },
+    {
+      "title": "扳回纸架并换行。",
+      "start": 34656,
+      "end": 36832,
+      "first": 106,
+      "last": 112
+    }
+  ],
+  "words": [
+    {
+      "char": "按",
+      "syll": "an4",
+      "start": 384,
+      "end": 640,
+      "index": 1
+    },
+    {
+      "char": "下",
+      "syll": "xia4",
+      "start": 640,
+      "end": 928,
+      "index": 2
+    },
+    {
+      "char": "一",
+      "syll": "yi2",
+      "start": 928,
+      "end": 1120,
+      "index": 3
+    },
+    {
+      "char": "个",
+      "syll": "ge5",
+      "start": 1120,
+      "end": 1280,
+      "index": 4
+    },
+    {
+      "char": "键",
+      "syll": "jian4",
+      "start": 1280,
+      "end": 1664,
+      "index": 5
+    },
+    {
+      "char": "为",
+      "syll": "wei4",
+      "start": 1824,
+      "end": 2080,
+      "index": 6
+    },
+    {
+      "char": "什",
+      "syll": "shen2",
+      "start": 2080,
+      "end": 2400,
+      "index": 7
+    },
+    {
+      "char": "么",
+      "syll": "me5",
+      "start": 2400,
+      "end": 2560,
+      "index": 8
+    },
+    {
+      "char": "纸",
+      "syll": "zhi3",
+      "start": 2560,
+      "end": 2848,
+      "index": 9
+    },
+    {
+      "char": "上",
+      "syll": "shang4",
+      "start": 2848,
+      "end": 3200,
+      "index": 10
+    },
+    {
+      "char": "就",
+      "syll": "jiu4",
+      "start": 3200,
+      "end": 3456,
+      "index": 11
+    },
+    {
+      "char": "多",
+      "syll": "duo1",
+      "start": 3456,
+      "end": 3712,
+      "index": 12
+    },
+    {
+      "char": "了",
+      "syll": "le5",
+      "start": 3712,
+      "end": 3872,
+      "index": 13
+    },
+    {
+      "char": "一",
+      "syll": "yi2",
+      "start": 3872,
+      "end": 4064,
+      "index": 14
+    },
+    {
+      "char": "个",
+      "syll": "ge5",
+      "start": 4064,
+      "end": 4224,
+      "index": 15
+    },
+    {
+      "char": "字",
+      "syll": "zi4",
+      "start": 4224,
+      "end": 4480,
+      "index": 16
+    },
+    {
+      "char": "按",
+      "syll": "an4",
+      "start": 4896,
+      "end": 5152,
+      "index": 17
+    },
+    {
+      "char": "下",
+      "syll": "xia4",
+      "start": 5152,
+      "end": 5440,
+      "index": 18
+    },
+    {
+      "char": "键",
+      "syll": "jian4",
+      "start": 5440,
+      "end": 5824,
+      "index": 19
+    },
+    {
+      "char": "键",
+      "syll": "jian4",
+      "start": 6016,
+      "end": 6400,
+      "index": 20
+    },
+    {
+      "char": "杆",
+      "syll": "gan3",
+      "start": 6400,
+      "end": 6688,
+      "index": 21
+    },
+    {
+      "char": "通",
+      "syll": "tong1",
+      "start": 6688,
+      "end": 7040,
+      "index": 22
+    },
+    {
+      "char": "过",
+      "syll": "guo4",
+      "start": 7040,
+      "end": 7296,
+      "index": 23
+    },
+    {
+      "char": "连",
+      "syll": "lian2",
+      "start": 7296,
+      "end": 7616,
+      "index": 24
+    },
+    {
+      "char": "杆",
+      "syll": "gan3",
+      "start": 7616,
+      "end": 7904,
+      "index": 25
+    },
+    {
+      "char": "带",
+      "syll": "dai4",
+      "start": 7904,
+      "end": 8160,
+      "index": 26
+    },
+    {
+      "char": "动",
+      "syll": "dong4",
+      "start": 8160,
+      "end": 8416,
+      "index": 27
+    },
+    {
+      "char": "字",
+      "syll": "zi4",
+      "start": 8416,
+      "end": 8672,
+      "index": 28
+    },
+    {
+      "char": "锤",
+      "syll": "chui2",
+      "start": 8672,
+      "end": 9056,
+      "index": 29
+    },
+    {
+      "char": "抬",
+      "syll": "tai2",
+      "start": 9056,
+      "end": 9376,
+      "index": 30
+    },
+    {
+      "char": "起",
+      "syll": "qi3",
+      "start": 9376,
+      "end": 9728,
+      "index": 31
+    },
+    {
+      "char": "字",
+      "syll": "zi4",
+      "start": 10080,
+      "end": 10336,
+      "index": 32
+    },
+    {
+      "char": "锤",
+      "syll": "chui2",
+      "start": 10336,
+      "end": 10720,
+      "index": 33
+    },
+    {
+      "char": "打",
+      "syll": "da3",
+      "start": 10720,
+      "end": 10976,
+      "index": 34
+    },
+    {
+      "char": "到",
+      "syll": "dao4",
+      "start": 10976,
+      "end": 11200,
+      "index": 35
+    },
+    {
+      "char": "纸",
+      "syll": "zhi3",
+      "start": 11200,
+      "end": 11488,
+      "index": 36
+    },
+    {
+      "char": "上",
+      "syll": "shang4",
+      "start": 11488,
+      "end": 11840,
+      "index": 37
+    },
+    {
+      "char": "之",
+      "syll": "zhi1",
+      "start": 11840,
+      "end": 12128,
+      "index": 38
+    },
+    {
+      "char": "前",
+      "syll": "qian2",
+      "start": 12128,
+      "end": 12544,
+      "index": 39
+    },
+    {
+      "char": "色",
+      "syll": "se4",
+      "start": 12704,
+      "end": 13024,
+      "index": 40
+    },
+    {
+      "char": "带",
+      "syll": "dai4",
+      "start": 13024,
+      "end": 13280,
+      "index": 41
+    },
+    {
+      "char": "先",
+      "syll": "xian1",
+      "start": 13280,
+      "end": 13632,
+      "index": 42
+    },
+    {
+      "char": "抬",
+      "syll": "tai2",
+      "start": 13632,
+      "end": 13952,
+      "index": 43
+    },
+    {
+      "char": "到",
+      "syll": "dao4",
+      "start": 13952,
+      "end": 14176,
+      "index": 44
+    },
+    {
+      "char": "纸",
+      "syll": "zhi3",
+      "start": 14176,
+      "end": 14464,
+      "index": 45
+    },
+    {
+      "char": "前",
+      "syll": "qian2",
+      "start": 14464,
+      "end": 14880,
+      "index": 46
+    },
+    {
+      "char": "字",
+      "syll": "zi4",
+      "start": 15264,
+      "end": 15520,
+      "index": 47
+    },
+    {
+      "char": "锤",
+      "syll": "chui2",
+      "start": 15520,
+      "end": 15904,
+      "index": 48
+    },
+    {
+      "char": "一",
+      "syll": "yi4",
+      "start": 15904,
+      "end": 16096,
+      "index": 49
+    },
+    {
+      "char": "击",
+      "syll": "ji1",
+      "start": 16096,
+      "end": 16448,
+      "index": 50
+    },
+    {
+      "char": "墨",
+      "syll": "mo4",
+      "start": 16768,
+      "end": 17024,
+      "index": 51
+    },
+    {
+      "char": "迹",
+      "syll": "ji4",
+      "start": 17024,
+      "end": 17312,
+      "index": 52
+    },
+    {
+      "char": "就",
+      "syll": "jiu4",
+      "start": 17312,
+      "end": 17568,
+      "index": 53
+    },
+    {
+      "char": "印",
+      "syll": "yin4",
+      "start": 17568,
+      "end": 17856,
+      "index": 54
+    },
+    {
+      "char": "到",
+      "syll": "dao4",
+      "start": 17856,
+      "end": 18080,
+      "index": 55
+    },
+    {
+      "char": "纸",
+      "syll": "zhi3",
+      "start": 18080,
+      "end": 18368,
+      "index": 56
+    },
+    {
+      "char": "上",
+      "syll": "shang4",
+      "start": 18368,
+      "end": 18720,
+      "index": 57
+    },
+    {
+      "char": "字",
+      "syll": "zi4",
+      "start": 19136,
+      "end": 19392,
+      "index": 58
+    },
+    {
+      "char": "锤",
+      "syll": "chui2",
+      "start": 19392,
+      "end": 19776,
+      "index": 59
+    },
+    {
+      "char": "弹",
+      "syll": "tan2",
+      "start": 19776,
+      "end": 20096,
+      "index": 60
+    },
+    {
+      "char": "回",
+      "syll": "hui2",
+      "start": 20096,
+      "end": 20448,
+      "index": 61
+    },
+    {
+      "char": "擒",
+      "syll": "qin2",
+      "start": 20608,
+      "end": 20960,
+      "index": 62
+    },
+    {
+      "char": "纵",
+      "syll": "zong4",
+      "start": 20960,
+      "end": 21216,
+      "index": 63
+    },
+    {
+      "char": "机",
+      "syll": "ji1",
+      "start": 21216,
+      "end": 21568,
+      "index": 64
+    },
+    {
+      "char": "构",
+      "syll": "gou4",
+      "start": 21568,
+      "end": 21824,
+      "index": 65
+    },
+    {
+      "char": "让",
+      "syll": "rang4",
+      "start": 21824,
+      "end": 22080,
+      "index": 66
+    },
+    {
+      "char": "纸",
+      "syll": "zhi3",
+      "start": 22080,
+      "end": 22368,
+      "index": 67
+    },
+    {
+      "char": "架",
+      "syll": "jia4",
+      "start": 22368,
+      "end": 22656,
+      "index": 68
+    },
+    {
+      "char": "前",
+      "syll": "qian2",
+      "start": 22656,
+      "end": 23072,
+      "index": 69
+    },
+    {
+      "char": "进",
+      "syll": "jin4",
+      "start": 23072,
+      "end": 23360,
+      "index": 70
+    },
+    {
+      "char": "一",
+      "syll": "yi2",
+      "start": 23360,
+      "end": 23552,
+      "index": 71
+    },
+    {
+      "char": "步",
+      "syll": "bu4",
+      "start": 23552,
+      "end": 23840,
+      "index": 72
+    },
+    {
+      "char": "下",
+      "syll": "xia4",
+      "start": 24064,
+      "end": 24352,
+      "index": 73
+    },
+    {
+      "char": "一",
+      "syll": "yi4",
+      "start": 24352,
+      "end": 24544,
+      "index": 74
+    },
+    {
+      "char": "格",
+      "syll": "ge2",
+      "start": 24544,
+      "end": 24768,
+      "index": 75
+    },
+    {
+      "char": "留",
+      "syll": "liu2",
+      "start": 24768,
+      "end": 25056,
+      "index": 76
+    },
+    {
+      "char": "给",
+      "syll": "gei3",
+      "start": 25056,
+      "end": 25312,
+      "index": 77
+    },
+    {
+      "char": "下",
+      "syll": "xia4",
+      "start": 25312,
+      "end": 25600,
+      "index": 78
+    },
+    {
+      "char": "一",
+      "syll": "yi2",
+      "start": 25600,
+      "end": 25792,
+      "index": 79
+    },
+    {
+      "char": "个",
+      "syll": "ge5",
+      "start": 25792,
+      "end": 25952,
+      "index": 80
+    },
+    {
+      "char": "字",
+      "syll": "zi4",
+      "start": 25952,
+      "end": 26208,
+      "index": 81
+    },
+    {
+      "char": "接",
+      "syll": "jie1",
+      "start": 26656,
+      "end": 26944,
+      "index": 82
+    },
+    {
+      "char": "着",
+      "syll": "zhe5",
+      "start": 26944,
+      "end": 27136,
+      "index": 83
+    },
+    {
+      "char": "按",
+      "syll": "an4",
+      "start": 27136,
+      "end": 27392,
+      "index": 84
+    },
+    {
+      "char": "下",
+      "syll": "xia4",
+      "start": 27392,
+      "end": 27680,
+      "index": 85
+    },
+    {
+      "char": "一",
+      "syll": "yi2",
+      "start": 27680,
+      "end": 27872,
+      "index": 86
+    },
+    {
+      "char": "个",
+      "syll": "ge5",
+      "start": 27872,
+      "end": 28032,
+      "index": 87
+    },
+    {
+      "char": "键",
+      "syll": "jian4",
+      "start": 28032,
+      "end": 28416,
+      "index": 88
+    },
+    {
+      "char": "同",
+      "syll": "tong2",
+      "start": 28608,
+      "end": 28928,
+      "index": 89
+    },
+    {
+      "char": "样",
+      "syll": "yang4",
+      "start": 28928,
+      "end": 29184,
+      "index": 90
+    },
+    {
+      "char": "的",
+      "syll": "de5",
+      "start": 29184,
+      "end": 29344,
+      "index": 91
+    },
+    {
+      "char": "动",
+      "syll": "dong4",
+      "start": 29344,
+      "end": 29600,
+      "index": 92
+    },
+    {
+      "char": "作",
+      "syll": "zuo4",
+      "start": 29600,
+      "end": 29888,
+      "index": 93
+    },
+    {
+      "char": "再",
+      "syll": "zai4",
+      "start": 29888,
+      "end": 30144,
+      "index": 94
+    },
+    {
+      "char": "来",
+      "syll": "lai2",
+      "start": 30144,
+      "end": 30496,
+      "index": 95
+    },
+    {
+      "char": "一",
+      "syll": "yi2",
+      "start": 30496,
+      "end": 30688,
+      "index": 96
+    },
+    {
+      "char": "次",
+      "syll": "ci4",
+      "start": 30688,
+      "end": 31040,
+      "index": 97
+    },
+    {
+      "char": "一",
+      "syll": "yi4",
+      "start": 31488,
+      "end": 31680,
+      "index": 98
+    },
+    {
+      "char": "行",
+      "syll": "hang2",
+      "start": 31680,
+      "end": 32032,
+      "index": 99
+    },
+    {
+      "char": "快",
+      "syll": "kuai4",
+      "start": 32032,
+      "end": 32384,
+      "index": 100
+    },
+    {
+      "char": "写",
+      "syll": "xie3",
+      "start": 32384,
+      "end": 32736,
+      "index": 101
+    },
+    {
+      "char": "完",
+      "syll": "wan2",
+      "start": 32736,
+      "end": 33056,
+      "index": 102
+    },
+    {
+      "char": "铃",
+      "syll": "ling2",
+      "start": 33216,
+      "end": 33568,
+      "index": 103
+    },
+    {
+      "char": "就",
+      "syll": "jiu4",
+      "start": 33568,
+      "end": 33824,
+      "index": 104
+    },
+    {
+      "char": "响",
+      "syll": "xiang3",
+      "start": 33824,
+      "end": 34240,
+      "index": 105
+    },
+    {
+      "char": "扳",
+      "syll": "ban1",
+      "start": 34656,
+      "end": 34944,
+      "index": 106
+    },
+    {
+      "char": "回",
+      "syll": "hui2",
+      "start": 34944,
+      "end": 35296,
+      "index": 107
+    },
+    {
+      "char": "纸",
+      "syll": "zhi3",
+      "start": 35296,
+      "end": 35584,
+      "index": 108
+    },
+    {
+      "char": "架",
+      "syll": "jia4",
+      "start": 35584,
+      "end": 35872,
+      "index": 109
+    },
+    {
+      "char": "并",
+      "syll": "bing4",
+      "start": 35872,
+      "end": 36128,
+      "index": 110
+    },
+    {
+      "char": "换",
+      "syll": "huan4",
+      "start": 36128,
+      "end": 36480,
+      "index": 111
+    },
+    {
+      "char": "行",
+      "syll": "hang2",
+      "start": 36480,
+      "end": 36832,
+      "index": 112
+    }
+  ],
+  "motionMs": {
+    "sheetIntro": {
+      "begin": 2560,
+      "end": 4270
+    },
+    "titleIn": {
+      "begin": 120,
+      "end": 3380
+    },
+    "shot-desk": {
+      "begin": 0,
+      "end": 4600
+    },
+    "feed": {
+      "begin": 36128,
+      "end": 36683
+    },
+    "lever": {
+      "begin": 34656,
+      "end": 37406
+    },
+    "leverTag": {
+      "begin": 34656,
+      "end": 36126
+    },
+    "return": {
+      "begin": 34944,
+      "end": 36114
+    },
+    "shot-return": {
+      "begin": 34560,
+      "end": 37760
+    },
+    "keyLeverTag": {
+      "begin": 6016,
+      "end": 9616
+    },
+    "pressure": {
+      "begin": 6016,
+      "end": 7676
+    },
+    "downArrow": {
+      "begin": 4896,
+      "end": 6126
+    },
+    "keyLever": {
+      "begin": 4896,
+      "end": 16240
+    },
+    "bellCrank": {
+      "begin": 4896,
+      "end": 16240
+    },
+    "shortLink": {
+      "begin": 4896,
+      "end": 16240
+    },
+    "ribbonDown": {
+      "begin": 19776,
+      "end": 20150
+    },
+    "ribbonUp": {
+      "begin": 13280,
+      "end": 14016
+    },
+    "fling": {
+      "begin": 8416,
+      "end": 10156
+    },
+    "rise": {
+      "begin": 4896,
+      "end": 16240
+    },
+    "recoil": {
+      "begin": 19776,
+      "end": 20470
+    },
+    "pullLight": {
+      "begin": 7296,
+      "end": 8976
+    },
+    "pullLink": {
+      "begin": 4896,
+      "end": 16240
+    },
+    "linkTag": {
+      "begin": 7296,
+      "end": 9736
+    },
+    "barTag": {
+      "begin": 8416,
+      "end": 10366
+    },
+    "paperTag": {
+      "begin": 11200,
+      "end": 16570
+    },
+    "platenTag": {
+      "begin": 10720,
+      "end": 16780
+    },
+    "silkTag": {
+      "begin": 12704,
+      "end": 16624
+    },
+    "impact": {
+      "begin": 16240,
+      "end": 16485
+    },
+    "inkEdge": {
+      "begin": 16240,
+      "end": 20490
+    },
+    "inkView": {
+      "begin": 16768,
+      "end": 18908
+    },
+    "shot-section": {
+      "begin": 4600,
+      "end": 20520
+    },
+    "print1": {
+      "begin": 29360,
+      "end": 29368
+    },
+    "space1": {
+      "begin": 29405,
+      "end": 29492
+    },
+    "lift1": {
+      "begin": 29271,
+      "end": 29474
+    },
+    "slug1": {
+      "begin": 29280,
+      "end": 29480
+    },
+    "print2": {
+      "begin": 30680,
+      "end": 30688
+    },
+    "space2": {
+      "begin": 30725,
+      "end": 30812
+    },
+    "lift2": {
+      "begin": 30591,
+      "end": 30794
+    },
+    "slug2": {
+      "begin": 30600,
+      "end": 30800
+    },
+    "print3": {
+      "begin": 31480,
+      "end": 31488
+    },
+    "space3": {
+      "begin": 31525,
+      "end": 31612
+    },
+    "lift3": {
+      "begin": 31391,
+      "end": 31594
+    },
+    "slug3": {
+      "begin": 31400,
+      "end": 31600
+    },
+    "print4": {
+      "begin": 32640,
+      "end": 32648
+    },
+    "space4": {
+      "begin": 32685,
+      "end": 32772
+    },
+    "lift4": {
+      "begin": 32551,
+      "end": 32754
+    },
+    "slug4": {
+      "begin": 32560,
+      "end": 32760
+    },
+    "print5": {
+      "begin": 33440,
+      "end": 33448
+    },
+    "space5": {
+      "begin": 33485,
+      "end": 33572
+    },
+    "lift5": {
+      "begin": 33351,
+      "end": 33554
+    },
+    "slug5": {
+      "begin": 33360,
+      "end": 33560
+    },
+    "print6": {
+      "begin": 33640,
+      "end": 33648
+    },
+    "space6": {
+      "begin": 33685,
+      "end": 33772
+    },
+    "lift6": {
+      "begin": 33551,
+      "end": 33754
+    },
+    "slug6": {
+      "begin": 33560,
+      "end": 33760
+    },
+    "print7": {
+      "begin": 33840,
+      "end": 33848
+    },
+    "space7": {
+      "begin": 33885,
+      "end": 33972
+    },
+    "lift7": {
+      "begin": 33751,
+      "end": 33954
+    },
+    "slug7": {
+      "begin": 33760,
+      "end": 33960
+    },
+    "print8": {
+      "begin": 34040,
+      "end": 34048
+    },
+    "space8": {
+      "begin": 34085,
+      "end": 34172
+    },
+    "lift8": {
+      "begin": 33951,
+      "end": 34154
+    },
+    "slug8": {
+      "begin": 33960,
+      "end": 34160
+    },
+    "print9": {
+      "begin": 34240,
+      "end": 34248
+    },
+    "space9": {
+      "begin": 34285,
+      "end": 34372
+    },
+    "lift9": {
+      "begin": 34151,
+      "end": 34354
+    },
+    "slug9": {
+      "begin": 34160,
+      "end": 34360
+    },
+    "paperStep": {
+      "begin": 22656,
+      "end": 23656
+    },
+    "fixedPoint": {
+      "begin": 20520,
+      "end": 29210
+    },
+    "leftward": {
+      "begin": 22080,
+      "end": 26280
+    },
+    "newCell": {
+      "begin": 24064,
+      "end": 28694
+    },
+    "openGate": {
+      "begin": 29360,
+      "end": 30550
+    },
+    "nextKey": {
+      "begin": 26520,
+      "end": 29360
+    },
+    "shot-type": {
+      "begin": 20520,
+      "end": 32720
+    },
+    "shot-word": {
+      "begin": 33400,
+      "end": 34560
+    },
+    "advance": {
+      "begin": 22656,
+      "end": 23656
+    },
+    "oneTooth": {
+      "begin": 22656,
+      "end": 23656
+    },
+    "fixedDog": {
+      "begin": 22406,
+      "end": 23656
+    },
+    "looseDog": {
+      "begin": 22406,
+      "end": 23656
+    },
+    "carriageTag": {
+      "begin": 22080,
+      "end": 25440
+    },
+    "pitchMark": {
+      "begin": 22656,
+      "end": 25356
+    },
+    "escapementWindow": {
+      "begin": 20520,
+      "end": 26510
+    },
+    "trip": {
+      "begin": 32772,
+      "end": 32894
+    },
+    "ringOut": {
+      "begin": 32920,
+      "end": 33315
+    },
+    "hammer": {
+      "begin": 32772,
+      "end": 32920
+    },
+    "hammerReset": {
+      "begin": 32920,
+      "end": 33110
+    },
+    "ringLight": {
+      "begin": 32920,
+      "end": 33203
+    },
+    "warning": {
+      "begin": 32772,
+      "end": 33357
+    },
+    "shot-chime": {
+      "begin": 32720,
+      "end": 33400
+    },
+    "findT": {
+      "begin": 480,
+      "end": 4260
+    },
+    "press": {
+      "begin": 4896,
+      "end": 5881
+    },
+    "pressY": {
+      "begin": 27136,
+      "end": 28286
+    },
+    "findY": {
+      "begin": 26520,
+      "end": 29560
+    },
+    "read1": {
+      "begin": 384,
+      "end": 640
+    },
+    "read2": {
+      "begin": 640,
+      "end": 928
+    },
+    "read3": {
+      "begin": 928,
+      "end": 1120
+    },
+    "read4": {
+      "begin": 1120,
+      "end": 1280
+    },
+    "read5": {
+      "begin": 1280,
+      "end": 1664
+    },
+    "read6": {
+      "begin": 1824,
+      "end": 2080
+    },
+    "read7": {
+      "begin": 2080,
+      "end": 2400
+    },
+    "read8": {
+      "begin": 2400,
+      "end": 2560
+    },
+    "read9": {
+      "begin": 2560,
+      "end": 2848
+    },
+    "read10": {
+      "begin": 2848,
+      "end": 3200
+    },
+    "read11": {
+      "begin": 3200,
+      "end": 3456
+    },
+    "read12": {
+      "begin": 3456,
+      "end": 3712
+    },
+    "read13": {
+      "begin": 3712,
+      "end": 3872
+    },
+    "read14": {
+      "begin": 3872,
+      "end": 4064
+    },
+    "read15": {
+      "begin": 4064,
+      "end": 4224
+    },
+    "read16": {
+      "begin": 4224,
+      "end": 4480
+    },
+    "caption0": {
+      "begin": 384,
+      "end": 4480
+    },
+    "read17": {
+      "begin": 4896,
+      "end": 5152
+    },
+    "read18": {
+      "begin": 5152,
+      "end": 5440
+    },
+    "read19": {
+      "begin": 5440,
+      "end": 5824
+    },
+    "read20": {
+      "begin": 6016,
+      "end": 6400
+    },
+    "read21": {
+      "begin": 6400,
+      "end": 6688
+    },
+    "read22": {
+      "begin": 6688,
+      "end": 7040
+    },
+    "read23": {
+      "begin": 7040,
+      "end": 7296
+    },
+    "read24": {
+      "begin": 7296,
+      "end": 7616
+    },
+    "read25": {
+      "begin": 7616,
+      "end": 7904
+    },
+    "read26": {
+      "begin": 7904,
+      "end": 8160
+    },
+    "read27": {
+      "begin": 8160,
+      "end": 8416
+    },
+    "read28": {
+      "begin": 8416,
+      "end": 8672
+    },
+    "read29": {
+      "begin": 8672,
+      "end": 9056
+    },
+    "read30": {
+      "begin": 9056,
+      "end": 9376
+    },
+    "read31": {
+      "begin": 9376,
+      "end": 9728
+    },
+    "caption1": {
+      "begin": 4896,
+      "end": 9728
+    },
+    "read32": {
+      "begin": 10080,
+      "end": 10336
+    },
+    "read33": {
+      "begin": 10336,
+      "end": 10720
+    },
+    "read34": {
+      "begin": 10720,
+      "end": 10976
+    },
+    "read35": {
+      "begin": 10976,
+      "end": 11200
+    },
+    "read36": {
+      "begin": 11200,
+      "end": 11488
+    },
+    "read37": {
+      "begin": 11488,
+      "end": 11840
+    },
+    "read38": {
+      "begin": 11840,
+      "end": 12128
+    },
+    "read39": {
+      "begin": 12128,
+      "end": 12544
+    },
+    "caption2": {
+      "begin": 10080,
+      "end": 12544
+    },
+    "read40": {
+      "begin": 12704,
+      "end": 13024
+    },
+    "read41": {
+      "begin": 13024,
+      "end": 13280
+    },
+    "read42": {
+      "begin": 13280,
+      "end": 13632
+    },
+    "read43": {
+      "begin": 13632,
+      "end": 13952
+    },
+    "read44": {
+      "begin": 13952,
+      "end": 14176
+    },
+    "read45": {
+      "begin": 14176,
+      "end": 14464
+    },
+    "read46": {
+      "begin": 14464,
+      "end": 14880
+    },
+    "caption3": {
+      "begin": 12704,
+      "end": 14880
+    },
+    "read47": {
+      "begin": 15264,
+      "end": 15520
+    },
+    "read48": {
+      "begin": 15520,
+      "end": 15904
+    },
+    "read49": {
+      "begin": 15904,
+      "end": 16096
+    },
+    "read50": {
+      "begin": 16096,
+      "end": 16448
+    },
+    "caption4": {
+      "begin": 15264,
+      "end": 16448
+    },
+    "read51": {
+      "begin": 16768,
+      "end": 17024
+    },
+    "read52": {
+      "begin": 17024,
+      "end": 17312
+    },
+    "read53": {
+      "begin": 17312,
+      "end": 17568
+    },
+    "read54": {
+      "begin": 17568,
+      "end": 17856
+    },
+    "read55": {
+      "begin": 17856,
+      "end": 18080
+    },
+    "read56": {
+      "begin": 18080,
+      "end": 18368
+    },
+    "read57": {
+      "begin": 18368,
+      "end": 18720
+    },
+    "caption5": {
+      "begin": 16768,
+      "end": 18720
+    },
+    "read58": {
+      "begin": 19136,
+      "end": 19392
+    },
+    "read59": {
+      "begin": 19392,
+      "end": 19776
+    },
+    "read60": {
+      "begin": 19776,
+      "end": 20096
+    },
+    "read61": {
+      "begin": 20096,
+      "end": 20448
+    },
+    "caption6": {
+      "begin": 19136,
+      "end": 20448
+    },
+    "read62": {
+      "begin": 20608,
+      "end": 20960
+    },
+    "read63": {
+      "begin": 20960,
+      "end": 21216
+    },
+    "read64": {
+      "begin": 21216,
+      "end": 21568
+    },
+    "read65": {
+      "begin": 21568,
+      "end": 21824
+    },
+    "read66": {
+      "begin": 21824,
+      "end": 22080
+    },
+    "read67": {
+      "begin": 22080,
+      "end": 22368
+    },
+    "read68": {
+      "begin": 22368,
+      "end": 22656
+    },
+    "read69": {
+      "begin": 22656,
+      "end": 23072
+    },
+    "read70": {
+      "begin": 23072,
+      "end": 23360
+    },
+    "read71": {
+      "begin": 23360,
+      "end": 23552
+    },
+    "read72": {
+      "begin": 23552,
+      "end": 23840
+    },
+    "caption7": {
+      "begin": 20608,
+      "end": 23840
+    },
+    "read73": {
+      "begin": 24064,
+      "end": 24352
+    },
+    "read74": {
+      "begin": 24352,
+      "end": 24544
+    },
+    "read75": {
+      "begin": 24544,
+      "end": 24768
+    },
+    "read76": {
+      "begin": 24768,
+      "end": 25056
+    },
+    "read77": {
+      "begin": 25056,
+      "end": 25312
+    },
+    "read78": {
+      "begin": 25312,
+      "end": 25600
+    },
+    "read79": {
+      "begin": 25600,
+      "end": 25792
+    },
+    "read80": {
+      "begin": 25792,
+      "end": 25952
+    },
+    "read81": {
+      "begin": 25952,
+      "end": 26208
+    },
+    "caption8": {
+      "begin": 24064,
+      "end": 26208
+    },
+    "read82": {
+      "begin": 26656,
+      "end": 26944
+    },
+    "read83": {
+      "begin": 26944,
+      "end": 27136
+    },
+    "read84": {
+      "begin": 27136,
+      "end": 27392
+    },
+    "read85": {
+      "begin": 27392,
+      "end": 27680
+    },
+    "read86": {
+      "begin": 27680,
+      "end": 27872
+    },
+    "read87": {
+      "begin": 27872,
+      "end": 28032
+    },
+    "read88": {
+      "begin": 28032,
+      "end": 28416
+    },
+    "caption9": {
+      "begin": 26656,
+      "end": 28416
+    },
+    "read89": {
+      "begin": 28608,
+      "end": 28928
+    },
+    "read90": {
+      "begin": 28928,
+      "end": 29184
+    },
+    "read91": {
+      "begin": 29184,
+      "end": 29344
+    },
+    "read92": {
+      "begin": 29344,
+      "end": 29600
+    },
+    "read93": {
+      "begin": 29600,
+      "end": 29888
+    },
+    "read94": {
+      "begin": 29888,
+      "end": 30144
+    },
+    "read95": {
+      "begin": 30144,
+      "end": 30496
+    },
+    "read96": {
+      "begin": 30496,
+      "end": 30688
+    },
+    "read97": {
+      "begin": 30688,
+      "end": 31040
+    },
+    "caption10": {
+      "begin": 28608,
+      "end": 31040
+    },
+    "read98": {
+      "begin": 31488,
+      "end": 31680
+    },
+    "read99": {
+      "begin": 31680,
+      "end": 32032
+    },
+    "read100": {
+      "begin": 32032,
+      "end": 32384
+    },
+    "read101": {
+      "begin": 32384,
+      "end": 32736
+    },
+    "read102": {
+      "begin": 32736,
+      "end": 33056
+    },
+    "read103": {
+      "begin": 33216,
+      "end": 33568
+    },
+    "read104": {
+      "begin": 33568,
+      "end": 33824
+    },
+    "read105": {
+      "begin": 33824,
+      "end": 34240
+    },
+    "caption11": {
+      "begin": 31488,
+      "end": 34240
+    },
+    "read106": {
+      "begin": 34656,
+      "end": 34944
+    },
+    "read107": {
+      "begin": 34944,
+      "end": 35296
+    },
+    "read108": {
+      "begin": 35296,
+      "end": 35584
+    },
+    "read109": {
+      "begin": 35584,
+      "end": 35872
+    },
+    "read110": {
+      "begin": 35872,
+      "end": 36128
+    },
+    "read111": {
+      "begin": 36128,
+      "end": 36480
+    },
+    "read112": {
+      "begin": 36480,
+      "end": 36832
+    },
+    "caption12": {
+      "begin": 34656,
+      "end": 36832
+    }
+  },
+  "onsets": [
+    {
+      "id": "keyCup",
+      "target": "guide.word(17)",
+      "preroll": 32
+    },
+    {
+      "id": "keyBottom",
+      "target": "press.end",
+      "preroll": 32
+    },
+    {
+      "id": "pin",
+      "target": "pullLight.begin",
+      "preroll": 32
+    },
+    {
+      "id": "whip",
+      "target": "fling.begin",
+      "preroll": 32
+    },
+    {
+      "id": "ribbon",
+      "target": "ribbonUp.begin",
+      "preroll": 32
+    },
+    {
+      "id": "imprint",
+      "target": "rise.end",
+      "preroll": 32
+    },
+    {
+      "id": "keyReturn",
+      "target": "recoil.begin",
+      "preroll": 32
+    },
+    {
+      "id": "tripLoose",
+      "target": "advance.begin",
+      "preroll": 32
+    },
+    {
+      "id": "stopRack",
+      "target": "advance.begin+890ms",
+      "preroll": 32
+    },
+    {
+      "id": "touch1",
+      "target": "lift1.begin",
+      "preroll": 32
+    },
+    {
+      "id": "type1",
+      "target": "print1.begin",
+      "preroll": 32
+    },
+    {
+      "id": "touch2",
+      "target": "lift2.begin",
+      "preroll": 32
+    },
+    {
+      "id": "type2",
+      "target": "print2.begin",
+      "preroll": 32
+    },
+    {
+      "id": "touch3",
+      "target": "lift3.begin",
+      "preroll": 32
+    },
+    {
+      "id": "type3",
+      "target": "print3.begin",
+      "preroll": 32
+    },
+    {
+      "id": "touch4",
+      "target": "lift4.begin",
+      "preroll": 32
+    },
+    {
+      "id": "type4",
+      "target": "print4.begin",
+      "preroll": 32
+    },
+    {
+      "id": "touch5",
+      "target": "lift5.begin",
+      "preroll": 32
+    },
+    {
+      "id": "type5",
+      "target": "print5.begin",
+      "preroll": 32
+    },
+    {
+      "id": "touch6",
+      "target": "lift6.begin",
+      "preroll": 32
+    },
+    {
+      "id": "type6",
+      "target": "print6.begin",
+      "preroll": 32
+    },
+    {
+      "id": "touch7",
+      "target": "lift7.begin",
+      "preroll": 32
+    },
+    {
+      "id": "type7",
+      "target": "print7.begin",
+      "preroll": 32
+    },
+    {
+      "id": "touch8",
+      "target": "lift8.begin",
+      "preroll": 32
+    },
+    {
+      "id": "type8",
+      "target": "print8.begin",
+      "preroll": 32
+    },
+    {
+      "id": "touch9",
+      "target": "lift9.begin",
+      "preroll": 32
+    },
+    {
+      "id": "type9",
+      "target": "print9.begin",
+      "preroll": 32
+    },
+    {
+      "id": "marginBell",
+      "target": "hammer.end",
+      "preroll": 32
+    },
+    {
+      "id": "lineSpace",
+      "target": "feed.begin",
+      "preroll": 32
+    },
+    {
+      "id": "glide",
+      "target": "return.begin",
+      "preroll": 32
+    }
+  ]
+}

@@ -1,0 +1,869 @@
+{
+  "ms": 43480,
+  "frames": 1087,
+  "fps": 25,
+  "words": [
+    {
+      "index": 1,
+      "char": "三",
+      "py": "san1",
+      "start": 352,
+      "end": 704
+    },
+    {
+      "index": 2,
+      "char": "件",
+      "py": "jian4",
+      "start": 704,
+      "end": 992
+    },
+    {
+      "index": 3,
+      "char": "乐",
+      "py": "yue4",
+      "start": 992,
+      "end": 1216
+    },
+    {
+      "index": 4,
+      "char": "器",
+      "py": "qi4",
+      "start": 1216,
+      "end": 1504
+    },
+    {
+      "index": 5,
+      "char": "为",
+      "py": "wei4",
+      "start": 1664,
+      "end": 1888
+    },
+    {
+      "index": 6,
+      "char": "什",
+      "py": "shen2",
+      "start": 1888,
+      "end": 2176
+    },
+    {
+      "index": 7,
+      "char": "么",
+      "py": "me5",
+      "start": 2176,
+      "end": 2336
+    },
+    {
+      "index": 8,
+      "char": "能",
+      "py": "neng2",
+      "start": 2336,
+      "end": 2592
+    },
+    {
+      "index": 9,
+      "char": "录",
+      "py": "lu4",
+      "start": 2592,
+      "end": 2880
+    },
+    {
+      "index": 10,
+      "char": "到",
+      "py": "dao4",
+      "start": 2880,
+      "end": 3072
+    },
+    {
+      "index": 11,
+      "char": "同",
+      "py": "tong2",
+      "start": 3072,
+      "end": 3360
+    },
+    {
+      "index": 12,
+      "char": "一",
+      "py": "yi4",
+      "start": 3360,
+      "end": 3552
+    },
+    {
+      "index": 13,
+      "char": "条",
+      "py": "tiao2",
+      "start": 3552,
+      "end": 3872
+    },
+    {
+      "index": 14,
+      "char": "声",
+      "py": "sheng1",
+      "start": 3872,
+      "end": 4160
+    },
+    {
+      "index": 15,
+      "char": "音",
+      "py": "yin1",
+      "start": 4160,
+      "end": 4384
+    },
+    {
+      "index": 16,
+      "char": "里",
+      "py": "li3",
+      "start": 4384,
+      "end": 4736
+    },
+    {
+      "index": 17,
+      "char": "每",
+      "py": "mei3",
+      "start": 5120,
+      "end": 5376
+    },
+    {
+      "index": 18,
+      "char": "一",
+      "py": "yi2",
+      "start": 5376,
+      "end": 5536
+    },
+    {
+      "index": 19,
+      "char": "瞬",
+      "py": "shun4",
+      "start": 5536,
+      "end": 5824
+    },
+    {
+      "index": 20,
+      "char": "间",
+      "py": "jian1",
+      "start": 5824,
+      "end": 6208
+    },
+    {
+      "index": 21,
+      "char": "声",
+      "py": "sheng1",
+      "start": 6336,
+      "end": 6624
+    },
+    {
+      "index": 22,
+      "char": "音",
+      "py": "yin1",
+      "start": 6624,
+      "end": 6848
+    },
+    {
+      "index": 23,
+      "char": "的",
+      "py": "de5",
+      "start": 6848,
+      "end": 7008
+    },
+    {
+      "index": 24,
+      "char": "振",
+      "py": "zhen4",
+      "start": 7008,
+      "end": 7264
+    },
+    {
+      "index": 25,
+      "char": "动",
+      "py": "dong4",
+      "start": 7264,
+      "end": 7520
+    },
+    {
+      "index": 26,
+      "char": "都",
+      "py": "dou1",
+      "start": 7520,
+      "end": 7744
+    },
+    {
+      "index": 27,
+      "char": "会",
+      "py": "hui4",
+      "start": 7744,
+      "end": 8032
+    },
+    {
+      "index": 28,
+      "char": "相",
+      "py": "xiang1",
+      "start": 8032,
+      "end": 8320
+    },
+    {
+      "index": 29,
+      "char": "加",
+      "py": "jia1",
+      "start": 8320,
+      "end": 8736
+    },
+    {
+      "index": 30,
+      "char": "这",
+      "py": "zhe4",
+      "start": 9056,
+      "end": 9248
+    },
+    {
+      "index": 31,
+      "char": "一",
+      "py": "yi2",
+      "start": 9248,
+      "end": 9408
+    },
+    {
+      "index": 32,
+      "char": "刻",
+      "py": "ke4",
+      "start": 9408,
+      "end": 9696
+    },
+    {
+      "index": 33,
+      "char": "只",
+      "py": "zhi3",
+      "start": 9824,
+      "end": 10112
+    },
+    {
+      "index": 34,
+      "char": "看",
+      "py": "kan4",
+      "start": 10112,
+      "end": 10400
+    },
+    {
+      "index": 35,
+      "char": "钢",
+      "py": "gang1",
+      "start": 10400,
+      "end": 10688
+    },
+    {
+      "index": 36,
+      "char": "琴",
+      "py": "qin2",
+      "start": 10688,
+      "end": 11040
+    },
+    {
+      "index": 37,
+      "char": "和",
+      "py": "he2",
+      "start": 11040,
+      "end": 11232
+    },
+    {
+      "index": 38,
+      "char": "贝",
+      "py": "bei4",
+      "start": 11232,
+      "end": 11456
+    },
+    {
+      "index": 39,
+      "char": "斯",
+      "py": "si1",
+      "start": 11456,
+      "end": 11776
+    },
+    {
+      "index": 40,
+      "char": "钢",
+      "py": "gang1",
+      "start": 12032,
+      "end": 12320
+    },
+    {
+      "index": 41,
+      "char": "琴",
+      "py": "qin2",
+      "start": 12320,
+      "end": 12640
+    },
+    {
+      "index": 42,
+      "char": "向",
+      "py": "xiang4",
+      "start": 12640,
+      "end": 12928
+    },
+    {
+      "index": 43,
+      "char": "右",
+      "py": "you4",
+      "start": 12928,
+      "end": 13184
+    },
+    {
+      "index": 44,
+      "char": "六",
+      "py": "liu4",
+      "start": 13184,
+      "end": 13504
+    },
+    {
+      "index": 45,
+      "char": "格",
+      "py": "ge2",
+      "start": 13504,
+      "end": 13792
+    },
+    {
+      "index": 46,
+      "char": "贝",
+      "py": "bei4",
+      "start": 13984,
+      "end": 14208
+    },
+    {
+      "index": 47,
+      "char": "斯",
+      "py": "si1",
+      "start": 14208,
+      "end": 14496
+    },
+    {
+      "index": 48,
+      "char": "向",
+      "py": "xiang4",
+      "start": 14496,
+      "end": 14784
+    },
+    {
+      "index": 49,
+      "char": "左",
+      "py": "zuo3",
+      "start": 14784,
+      "end": 15072
+    },
+    {
+      "index": 50,
+      "char": "四",
+      "py": "si4",
+      "start": 15072,
+      "end": 15360
+    },
+    {
+      "index": 51,
+      "char": "格",
+      "py": "ge2",
+      "start": 15360,
+      "end": 15648
+    },
+    {
+      "index": 52,
+      "char": "叠",
+      "py": "die2",
+      "start": 15872,
+      "end": 16160
+    },
+    {
+      "index": 53,
+      "char": "起",
+      "py": "qi3",
+      "start": 16160,
+      "end": 16384
+    },
+    {
+      "index": 54,
+      "char": "来",
+      "py": "lai5",
+      "start": 16384,
+      "end": 16640
+    },
+    {
+      "index": 55,
+      "char": "就",
+      "py": "jiu4",
+      "start": 16736,
+      "end": 16928
+    },
+    {
+      "index": 56,
+      "char": "向",
+      "py": "xiang4",
+      "start": 16928,
+      "end": 17216
+    },
+    {
+      "index": 57,
+      "char": "右",
+      "py": "you4",
+      "start": 17216,
+      "end": 17472
+    },
+    {
+      "index": 58,
+      "char": "两",
+      "py": "liang3",
+      "start": 17472,
+      "end": 17824
+    },
+    {
+      "index": 59,
+      "char": "格",
+      "py": "ge2",
+      "start": 17824,
+      "end": 18112
+    },
+    {
+      "index": 60,
+      "char": "那",
+      "py": "na4",
+      "start": 18560,
+      "end": 18784
+    },
+    {
+      "index": 61,
+      "char": "少",
+      "py": "shao3",
+      "start": 18784,
+      "end": 19168
+    },
+    {
+      "index": 62,
+      "char": "了",
+      "py": "le5",
+      "start": 19168,
+      "end": 19328
+    },
+    {
+      "index": 63,
+      "char": "鼓",
+      "py": "gu3",
+      "start": 19328,
+      "end": 19616
+    },
+    {
+      "index": 64,
+      "char": "呢",
+      "py": "ne5",
+      "start": 19616,
+      "end": 19808
+    },
+    {
+      "index": 65,
+      "char": "先",
+      "py": "xian1",
+      "start": 20064,
+      "end": 20352
+    },
+    {
+      "index": 66,
+      "char": "听",
+      "py": "ting1",
+      "start": 20352,
+      "end": 20704
+    },
+    {
+      "index": 67,
+      "char": "一",
+      "py": "yi2",
+      "start": 20704,
+      "end": 20864
+    },
+    {
+      "index": 68,
+      "char": "遍",
+      "py": "bian4",
+      "start": 20864,
+      "end": 21120
+    },
+    {
+      "index": 69,
+      "char": "完",
+      "py": "wan2",
+      "start": 21120,
+      "end": 21408
+    },
+    {
+      "index": 70,
+      "char": "整",
+      "py": "zheng3",
+      "start": 21408,
+      "end": 21728
+    },
+    {
+      "index": 71,
+      "char": "的",
+      "py": "de5",
+      "start": 21728,
+      "end": 21888
+    },
+    {
+      "index": 72,
+      "char": "现",
+      "py": "xian4",
+      "start": 27584,
+      "end": 27872
+    },
+    {
+      "index": 73,
+      "char": "在",
+      "py": "zai4",
+      "start": 27872,
+      "end": 28128
+    },
+    {
+      "index": 74,
+      "char": "关",
+      "py": "guan1",
+      "start": 28128,
+      "end": 28416
+    },
+    {
+      "index": 75,
+      "char": "掉",
+      "py": "diao4",
+      "start": 28416,
+      "end": 28672
+    },
+    {
+      "index": 76,
+      "char": "鼓",
+      "py": "gu2",
+      "start": 28672,
+      "end": 28928
+    },
+    {
+      "index": 77,
+      "char": "轨",
+      "py": "gui3",
+      "start": 28928,
+      "end": 29312
+    },
+    {
+      "index": 78,
+      "char": "再",
+      "py": "zai4",
+      "start": 29504,
+      "end": 29792
+    },
+    {
+      "index": 79,
+      "char": "听",
+      "py": "ting1",
+      "start": 29792,
+      "end": 30112
+    },
+    {
+      "index": 80,
+      "char": "一",
+      "py": "yi2",
+      "start": 30112,
+      "end": 30272
+    },
+    {
+      "index": 81,
+      "char": "遍",
+      "py": "bian4",
+      "start": 30272,
+      "end": 30560
+    },
+    {
+      "index": 82,
+      "char": "鼓",
+      "py": "gu3",
+      "start": 36256,
+      "end": 36544
+    },
+    {
+      "index": 83,
+      "char": "声",
+      "py": "sheng1",
+      "start": 36544,
+      "end": 36832
+    },
+    {
+      "index": 84,
+      "char": "没",
+      "py": "mei2",
+      "start": 36832,
+      "end": 37120
+    },
+    {
+      "index": 85,
+      "char": "了",
+      "py": "le5",
+      "start": 37120,
+      "end": 37280
+    },
+    {
+      "index": 86,
+      "char": "但",
+      "py": "dan4",
+      "start": 37440,
+      "end": 37664
+    },
+    {
+      "index": 87,
+      "char": "钢",
+      "py": "gang1",
+      "start": 37664,
+      "end": 37952
+    },
+    {
+      "index": 88,
+      "char": "琴",
+      "py": "qin2",
+      "start": 37952,
+      "end": 38272
+    },
+    {
+      "index": 89,
+      "char": "和",
+      "py": "he2",
+      "start": 38272,
+      "end": 38464
+    },
+    {
+      "index": 90,
+      "char": "贝",
+      "py": "bei4",
+      "start": 38464,
+      "end": 38688
+    },
+    {
+      "index": 91,
+      "char": "斯",
+      "py": "si1",
+      "start": 38688,
+      "end": 38976
+    },
+    {
+      "index": 92,
+      "char": "没",
+      "py": "mei2",
+      "start": 38976,
+      "end": 39264
+    },
+    {
+      "index": 93,
+      "char": "变",
+      "py": "bian4",
+      "start": 39264,
+      "end": 39616
+    },
+    {
+      "index": 94,
+      "char": "三",
+      "py": "san1",
+      "start": 39904,
+      "end": 40256
+    },
+    {
+      "index": 95,
+      "char": "条",
+      "py": "tiao2",
+      "start": 40256,
+      "end": 40544
+    },
+    {
+      "index": 96,
+      "char": "声",
+      "py": "sheng1",
+      "start": 40544,
+      "end": 40832
+    },
+    {
+      "index": 97,
+      "char": "音",
+      "py": "yin1",
+      "start": 40832,
+      "end": 41056
+    },
+    {
+      "index": 98,
+      "char": "就",
+      "py": "jiu4",
+      "start": 41184,
+      "end": 41376
+    },
+    {
+      "index": 99,
+      "char": "这",
+      "py": "zhe4",
+      "start": 41376,
+      "end": 41600
+    },
+    {
+      "index": 100,
+      "char": "样",
+      "py": "yang4",
+      "start": 41600,
+      "end": 41824
+    },
+    {
+      "index": 101,
+      "char": "合",
+      "py": "he2",
+      "start": 41824,
+      "end": 42080
+    },
+    {
+      "index": 102,
+      "char": "成",
+      "py": "cheng2",
+      "start": 42080,
+      "end": 42368
+    },
+    {
+      "index": 103,
+      "char": "一",
+      "py": "yi4",
+      "start": 42368,
+      "end": 42560
+    },
+    {
+      "index": 104,
+      "char": "条",
+      "py": "tiao2",
+      "start": 42560,
+      "end": 42976
+    }
+  ],
+  "lines": [
+    {
+      "id": "ask",
+      "caption": "三件乐器，为什么能录到同一条声音里？",
+      "start": 352,
+      "end": 4736,
+      "first": 1,
+      "last": 16,
+      "show": 292,
+      "hide": 4906
+    },
+    {
+      "id": "why",
+      "caption": "每一瞬间，声音的振动都会相加。",
+      "start": 5120,
+      "end": 8736,
+      "first": 17,
+      "last": 29,
+      "show": 5060,
+      "hide": 8906
+    },
+    {
+      "id": "look",
+      "caption": "这一刻，只看钢琴和贝斯。",
+      "start": 9056,
+      "end": 11776,
+      "first": 30,
+      "last": 39,
+      "show": 8996,
+      "hide": 11946
+    },
+    {
+      "id": "right",
+      "caption": "钢琴向右六格，",
+      "start": 12032,
+      "end": 13792,
+      "first": 40,
+      "last": 45,
+      "show": 11972,
+      "hide": 13908
+    },
+    {
+      "id": "left",
+      "caption": "贝斯向左四格，",
+      "start": 13984,
+      "end": 15648,
+      "first": 46,
+      "last": 51,
+      "show": 13924,
+      "hide": 15796
+    },
+    {
+      "id": "sum",
+      "caption": "叠起来，就向右两格。",
+      "start": 15872,
+      "end": 18112,
+      "first": 52,
+      "last": 59,
+      "show": 15812,
+      "hide": 18282
+    },
+    {
+      "id": "less",
+      "caption": "那少了鼓呢？",
+      "start": 18560,
+      "end": 19808,
+      "first": 60,
+      "last": 64,
+      "show": 18500,
+      "hide": 19978
+    },
+    {
+      "id": "first",
+      "caption": "先听一遍完整的。",
+      "start": 20064,
+      "end": 21888,
+      "first": 65,
+      "last": 71,
+      "show": 20004,
+      "hide": 22058
+    },
+    {
+      "id": "mute",
+      "caption": "现在关掉鼓轨，再听一遍。",
+      "start": 27584,
+      "end": 30560,
+      "first": 72,
+      "last": 81,
+      "show": 27524,
+      "hide": 30730
+    },
+    {
+      "id": "gone",
+      "caption": "鼓声没了，",
+      "start": 36256,
+      "end": 37280,
+      "first": 82,
+      "last": 85,
+      "show": 36196,
+      "hide": 37364
+    },
+    {
+      "id": "same",
+      "caption": "但钢琴和贝斯没变。",
+      "start": 37440,
+      "end": 39616,
+      "first": 86,
+      "last": 93,
+      "show": 37380,
+      "hide": 39786
+    },
+    {
+      "id": "end",
+      "caption": "三条声音，就这样合成一条。",
+      "start": 39904,
+      "end": 42976,
+      "first": 94,
+      "last": 104,
+      "show": 39844,
+      "hide": 43146
+    }
+  ],
+  "windows": [
+    {
+      "start": 22240,
+      "end": 27240,
+      "offset": 0
+    },
+    {
+      "start": 30920,
+      "end": 35920,
+      "offset": 5000
+    }
+  ]
+}

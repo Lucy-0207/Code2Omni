@@ -1,0 +1,28 @@
+{
+  "encoder": "Code2Omni 2.0.0-rc.1 audio2svg → decode",
+  "profile": "mdct-r16000-h512-q9",
+  "lossy": true,
+  "input": {
+    "samples": 76800,
+    "channels": 1,
+    "rate_Hz": 16000,
+    "seconds": 4.8,
+    "peak_FS": 0.549988,
+    "rms_dBFS": -21.6221,
+    "silent": false
+  },
+  "decoded": {
+    "samples": 76800,
+    "channels": 1,
+    "rate_Hz": 16000,
+    "seconds": 4.8,
+    "peak_FS": 0.517578,
+    "rms_dBFS": -21.7019,
+    "silent": false
+  },
+  "measurement": "PCM s16le / 32768, all samples, no level or timing adjustment. SNR = 10 log10(sum(x²) / sum((x−y)²)).",
+  "rmse_FS": 0.01047754,
+  "snr_dB": 17.9727,
+  "cosine_similarity": 0.99199419,
+  "max_abs_error_FS": 0.08746338
+}

@@ -1,0 +1,549 @@
+{
+  "ms": 43480,
+  "frames": 1087,
+  "fps": 25,
+  "words": [
+    {
+      "index": 1,
+      "char": "Three",
+      "start": 352,
+      "end": 800
+    },
+    {
+      "index": 2,
+      "char": "instruments",
+      "start": 800,
+      "end": 2048
+    },
+    {
+      "index": 3,
+      "char": "one",
+      "start": 2048,
+      "end": 2464
+    },
+    {
+      "index": 4,
+      "char": "recording",
+      "start": 2464,
+      "end": 3360
+    },
+    {
+      "index": 5,
+      "char": "how",
+      "start": 3360,
+      "end": 3712
+    },
+    {
+      "index": 6,
+      "char": "does",
+      "start": 3712,
+      "end": 3968
+    },
+    {
+      "index": 7,
+      "char": "that",
+      "start": 3968,
+      "end": 4224
+    },
+    {
+      "index": 8,
+      "char": "work",
+      "start": 4224,
+      "end": 4736
+    },
+    {
+      "index": 9,
+      "char": "At",
+      "start": 5120,
+      "end": 5280
+    },
+    {
+      "index": 10,
+      "char": "every",
+      "start": 5280,
+      "end": 5728
+    },
+    {
+      "index": 11,
+      "char": "instant",
+      "start": 5728,
+      "end": 6528
+    },
+    {
+      "index": 12,
+      "char": "their",
+      "start": 6528,
+      "end": 6784
+    },
+    {
+      "index": 13,
+      "char": "vibrations",
+      "start": 6784,
+      "end": 7776
+    },
+    {
+      "index": 14,
+      "char": "add",
+      "start": 7776,
+      "end": 8064
+    },
+    {
+      "index": 15,
+      "char": "together",
+      "start": 8064,
+      "end": 8736
+    },
+    {
+      "index": 16,
+      "char": "Take",
+      "start": 9056,
+      "end": 9568
+    },
+    {
+      "index": 17,
+      "char": "the",
+      "start": 9568,
+      "end": 9760
+    },
+    {
+      "index": 18,
+      "char": "piano",
+      "start": 9760,
+      "end": 10592
+    },
+    {
+      "index": 19,
+      "char": "and",
+      "start": 10592,
+      "end": 10912
+    },
+    {
+      "index": 20,
+      "char": "the",
+      "start": 10912,
+      "end": 11104
+    },
+    {
+      "index": 21,
+      "char": "bass",
+      "start": 11104,
+      "end": 11776
+    },
+    {
+      "index": 22,
+      "char": "Piano",
+      "start": 12032,
+      "end": 12544
+    },
+    {
+      "index": 23,
+      "char": "six",
+      "start": 12544,
+      "end": 13056
+    },
+    {
+      "index": 24,
+      "char": "to",
+      "start": 13056,
+      "end": 13216
+    },
+    {
+      "index": 25,
+      "char": "the",
+      "start": 13216,
+      "end": 13344
+    },
+    {
+      "index": 26,
+      "char": "right",
+      "start": 13344,
+      "end": 13792
+    },
+    {
+      "index": 27,
+      "char": "Bass",
+      "start": 13984,
+      "end": 14368
+    },
+    {
+      "index": 28,
+      "char": "four",
+      "start": 14368,
+      "end": 14816
+    },
+    {
+      "index": 29,
+      "char": "to",
+      "start": 14816,
+      "end": 15008
+    },
+    {
+      "index": 30,
+      "char": "the",
+      "start": 15008,
+      "end": 15136
+    },
+    {
+      "index": 31,
+      "char": "left",
+      "start": 15136,
+      "end": 15648
+    },
+    {
+      "index": 32,
+      "char": "Together",
+      "start": 15872,
+      "end": 16672
+    },
+    {
+      "index": 33,
+      "char": "two",
+      "start": 16672,
+      "end": 17088
+    },
+    {
+      "index": 34,
+      "char": "to",
+      "start": 17088,
+      "end": 17344
+    },
+    {
+      "index": 35,
+      "char": "the",
+      "start": 17344,
+      "end": 17504
+    },
+    {
+      "index": 36,
+      "char": "right",
+      "start": 17504,
+      "end": 18112
+    },
+    {
+      "index": 37,
+      "char": "What",
+      "start": 18560,
+      "end": 18848
+    },
+    {
+      "index": 38,
+      "char": "about",
+      "start": 18848,
+      "end": 19168
+    },
+    {
+      "index": 39,
+      "char": "the",
+      "start": 19168,
+      "end": 19296
+    },
+    {
+      "index": 40,
+      "char": "drums",
+      "start": 19296,
+      "end": 19808
+    },
+    {
+      "index": 41,
+      "char": "Listen",
+      "start": 20064,
+      "end": 20608
+    },
+    {
+      "index": 42,
+      "char": "to",
+      "start": 20608,
+      "end": 20800
+    },
+    {
+      "index": 43,
+      "char": "the",
+      "start": 20800,
+      "end": 20928
+    },
+    {
+      "index": 44,
+      "char": "full",
+      "start": 20928,
+      "end": 21344
+    },
+    {
+      "index": 45,
+      "char": "mix",
+      "start": 21344,
+      "end": 21888
+    },
+    {
+      "index": 46,
+      "char": "Now",
+      "start": 27584,
+      "end": 27936
+    },
+    {
+      "index": 47,
+      "char": "mute",
+      "start": 27936,
+      "end": 28480
+    },
+    {
+      "index": 48,
+      "char": "the",
+      "start": 28480,
+      "end": 28672
+    },
+    {
+      "index": 49,
+      "char": "drums",
+      "start": 28672,
+      "end": 29280
+    },
+    {
+      "index": 50,
+      "char": "Listen",
+      "start": 29280,
+      "end": 29920
+    },
+    {
+      "index": 51,
+      "char": "again",
+      "start": 29920,
+      "end": 30560
+    },
+    {
+      "index": 52,
+      "char": "The",
+      "start": 36256,
+      "end": 36352
+    },
+    {
+      "index": 53,
+      "char": "drums",
+      "start": 36352,
+      "end": 36768
+    },
+    {
+      "index": 54,
+      "char": "are",
+      "start": 36768,
+      "end": 36896
+    },
+    {
+      "index": 55,
+      "char": "gone",
+      "start": 36896,
+      "end": 37280
+    },
+    {
+      "index": 56,
+      "char": "The",
+      "start": 37440,
+      "end": 37568
+    },
+    {
+      "index": 57,
+      "char": "piano",
+      "start": 37568,
+      "end": 38080
+    },
+    {
+      "index": 58,
+      "char": "and",
+      "start": 38080,
+      "end": 38304
+    },
+    {
+      "index": 59,
+      "char": "bass",
+      "start": 38304,
+      "end": 38656
+    },
+    {
+      "index": 60,
+      "char": "are",
+      "start": 38656,
+      "end": 38816
+    },
+    {
+      "index": 61,
+      "char": "unchanged",
+      "start": 38816,
+      "end": 39616
+    },
+    {
+      "index": 62,
+      "char": "That's",
+      "start": 39904,
+      "end": 40288
+    },
+    {
+      "index": 63,
+      "char": "how",
+      "start": 40288,
+      "end": 40480
+    },
+    {
+      "index": 64,
+      "char": "three",
+      "start": 40480,
+      "end": 40864
+    },
+    {
+      "index": 65,
+      "char": "sounds",
+      "start": 40864,
+      "end": 41408
+    },
+    {
+      "index": 66,
+      "char": "become",
+      "start": 41408,
+      "end": 41856
+    },
+    {
+      "index": 67,
+      "char": "one",
+      "start": 41856,
+      "end": 42208
+    },
+    {
+      "index": 68,
+      "char": "recording",
+      "start": 42208,
+      "end": 42976
+    }
+  ],
+  "lines": [
+    {
+      "id": "ask",
+      "caption": "Three instruments, one recording. How does that work?",
+      "start": 352,
+      "end": 4736,
+      "first": 1,
+      "last": 8,
+      "show": 292,
+      "hide": 4906
+    },
+    {
+      "id": "why",
+      "caption": "At every instant, their vibrations add together.",
+      "start": 5120,
+      "end": 8736,
+      "first": 9,
+      "last": 15,
+      "show": 5060,
+      "hide": 8906
+    },
+    {
+      "id": "look",
+      "caption": "Take the piano and the bass.",
+      "start": 9056,
+      "end": 11776,
+      "first": 16,
+      "last": 21,
+      "show": 8996,
+      "hide": 11946
+    },
+    {
+      "id": "right",
+      "caption": "Piano: six to the right.",
+      "start": 12032,
+      "end": 13792,
+      "first": 22,
+      "last": 26,
+      "show": 11972,
+      "hide": 13908
+    },
+    {
+      "id": "left",
+      "caption": "Bass: four to the left.",
+      "start": 13984,
+      "end": 15648,
+      "first": 27,
+      "last": 31,
+      "show": 13924,
+      "hide": 15796
+    },
+    {
+      "id": "sum",
+      "caption": "Together: two to the right.",
+      "start": 15872,
+      "end": 18112,
+      "first": 32,
+      "last": 36,
+      "show": 15812,
+      "hide": 18282
+    },
+    {
+      "id": "less",
+      "caption": "What about the drums?",
+      "start": 18560,
+      "end": 19808,
+      "first": 37,
+      "last": 40,
+      "show": 18500,
+      "hide": 19978
+    },
+    {
+      "id": "first",
+      "caption": "Listen to the full mix.",
+      "start": 20064,
+      "end": 21888,
+      "first": 41,
+      "last": 45,
+      "show": 20004,
+      "hide": 22058
+    },
+    {
+      "id": "mute",
+      "caption": "Now mute the drums. Listen again.",
+      "start": 27584,
+      "end": 30560,
+      "first": 46,
+      "last": 51,
+      "show": 27524,
+      "hide": 30730
+    },
+    {
+      "id": "gone",
+      "caption": "The drums are gone.",
+      "start": 36256,
+      "end": 37280,
+      "first": 52,
+      "last": 55,
+      "show": 36196,
+      "hide": 37364
+    },
+    {
+      "id": "same",
+      "caption": "The piano and bass are unchanged.",
+      "start": 37440,
+      "end": 39616,
+      "first": 56,
+      "last": 61,
+      "show": 37380,
+      "hide": 39786
+    },
+    {
+      "id": "end",
+      "caption": "That's how three sounds become one recording.",
+      "start": 39904,
+      "end": 42976,
+      "first": 62,
+      "last": 68,
+      "show": 39844,
+      "hide": 43146
+    }
+  ],
+  "windows": [
+    {
+      "start": 22240,
+      "end": 27240,
+      "offset": 0
+    },
+    {
+      "start": 30920,
+      "end": 35920,
+      "offset": 5000
+    }
+  ]
+}

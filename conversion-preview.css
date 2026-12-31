@@ -1,0 +1,15 @@
+.convert-grid{margin:44px auto 65px;border-top:1px solid #9b998f;padding-top:18px}
+.convert-box{margin:25px 0 42px;padding:24px 26px;border:1px solid #ded9d0;background:#f5f1e9;border-radius:5px}
+.convert-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:24px;font-weight:600;margin-bottom:18px}
+.convert-heading small{font:12px Menlo,monospace;color:#a2482b;letter-spacing:.08em}
+.convert-flow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.04fr) minmax(0,1fr);gap:18px;align-items:stretch}
+.convert-cell{min-width:0;display:flex;flex-direction:column;gap:12px}
+.convert-overline{font-size:12px;color:#7c7467;letter-spacing:.08em;text-transform:uppercase}
+.convert-cell img{width:100%;object-fit:contain;background:#fffdf8;border:1px solid #e4ded1;display:block;aspect-ratio:1.6}
+.convert-cell pre{font:12px/1.65 Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere;background:#293b36;color:#e4eee5;border-radius:4px;padding:16px;min-height:160px;flex:1}
+.convert-cell audio{width:100%;height:44px}
+.convert-cell a{width:fit-content;font-size:12px;border-bottom:1px solid #a2482b;padding:3px 0;color:#a2482b}
+.convert-cell .metric{font:400 24px Georgia,serif;color:#364a43}
+.convert-cell .metric small{display:block;font:12px/1.5 sans-serif;color:#706d65}
+.convert-box .note{font-size:13px;margin:16px 0 0}
+@media(max-width:720px){.convert-box{padding:16px}.convert-flow{grid-template-columns:1fr}.convert-heading{font-size:20px}.convert-cell pre{min-height:110px}.convert-cell img{aspect-ratio:auto;max-height:260px}}

@@ -1,0 +1,9 @@
+
+/* Stable release entry points in the existing project header. */
+#title .release-links{grid-column:1;grid-row:3;display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:9px;min-width:0}
+#title .release-link{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:40px;padding:8px 13px;border:1px solid #dfe4ed;border-radius:8px;background:#fff;color:#40516f;text-decoration:none;font:650 14px/1.18 var(--body);white-space:nowrap;transition:background-color .15s,border-color .15s,color .15s;box-sizing:border-box;outline-offset:3px}
+#title .release-link.primary{background:#eff3ff;border-color:#cbd6f4;color:#3653a1}
+#title .release-link:hover{background:#edf1fb;border-color:#a7b8df;color:#294681}
+#title .release-link svg{width:17px;height:17px;flex:0 0 17px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:700px){#title .release-links{gap:6px;margin-top:4px}#title .release-link{font-size:13px;padding:8px 10px;min-height:40px;gap:5px}#title .release-link svg{width:15px;height:15px;flex-basis:15px}}
+@media(prefers-reduced-motion:reduce){#title .release-link{transition:none}}

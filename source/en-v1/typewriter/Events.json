@@ -1,0 +1,2397 @@
+{
+  "rate": 48000,
+  "samples": 1812480,
+  "duration": 37.76,
+  "objects": 182,
+  "events": [
+    {
+      "id": "guide",
+      "line": 40,
+      "kind": "mdct",
+      "begin": "0s",
+      "start": 0,
+      "end": 1812480,
+      "seconds": 0,
+      "words": [
+        {
+          "index": 1,
+          "char": "How",
+          "start": 18432,
+          "end": 43008
+        },
+        {
+          "index": 2,
+          "char": "does",
+          "start": 43008,
+          "end": 61440
+        },
+        {
+          "index": 3,
+          "char": "a",
+          "start": 61440,
+          "end": 67584
+        },
+        {
+          "index": 4,
+          "char": "key",
+          "start": 67584,
+          "end": 92160
+        },
+        {
+          "index": 5,
+          "char": "put",
+          "start": 92160,
+          "end": 118272
+        },
+        {
+          "index": 6,
+          "char": "a",
+          "start": 118272,
+          "end": 124416
+        },
+        {
+          "index": 7,
+          "char": "letter",
+          "start": 124416,
+          "end": 155136
+        },
+        {
+          "index": 8,
+          "char": "on",
+          "start": 155136,
+          "end": 176640
+        },
+        {
+          "index": 9,
+          "char": "paper",
+          "start": 176640,
+          "end": 215040
+        },
+        {
+          "index": 10,
+          "char": "Press",
+          "start": 235008,
+          "end": 261120
+        },
+        {
+          "index": 11,
+          "char": "a",
+          "start": 261120,
+          "end": 265728
+        },
+        {
+          "index": 12,
+          "char": "key",
+          "start": 265728,
+          "end": 284160
+        },
+        {
+          "index": 13,
+          "char": "the",
+          "start": 284160,
+          "end": 291840
+        },
+        {
+          "index": 14,
+          "char": "lever",
+          "start": 291840,
+          "end": 316416
+        },
+        {
+          "index": 15,
+          "char": "pulls",
+          "start": 316416,
+          "end": 342528
+        },
+        {
+          "index": 16,
+          "char": "a",
+          "start": 342528,
+          "end": 347136
+        },
+        {
+          "index": 17,
+          "char": "link",
+          "start": 347136,
+          "end": 373248
+        },
+        {
+          "index": 18,
+          "char": "and",
+          "start": 373248,
+          "end": 387072
+        },
+        {
+          "index": 19,
+          "char": "lifts",
+          "start": 387072,
+          "end": 419328
+        },
+        {
+          "index": 20,
+          "char": "the",
+          "start": 419328,
+          "end": 427008
+        },
+        {
+          "index": 21,
+          "char": "typebar",
+          "start": 427008,
+          "end": 466944
+        },
+        {
+          "index": 22,
+          "char": "Before",
+          "start": 483840,
+          "end": 513024
+        },
+        {
+          "index": 23,
+          "char": "the",
+          "start": 513024,
+          "end": 520704
+        },
+        {
+          "index": 24,
+          "char": "type",
+          "start": 520704,
+          "end": 539136
+        },
+        {
+          "index": 25,
+          "char": "reaches",
+          "start": 539136,
+          "end": 569856
+        },
+        {
+          "index": 26,
+          "char": "the",
+          "start": 569856,
+          "end": 577536
+        },
+        {
+          "index": 27,
+          "char": "paper",
+          "start": 577536,
+          "end": 602112
+        },
+        {
+          "index": 28,
+          "char": "the",
+          "start": 609792,
+          "end": 619008
+        },
+        {
+          "index": 29,
+          "char": "ink",
+          "start": 619008,
+          "end": 642048
+        },
+        {
+          "index": 30,
+          "char": "ribbon",
+          "start": 642048,
+          "end": 675840
+        },
+        {
+          "index": 31,
+          "char": "rises",
+          "start": 675840,
+          "end": 714240
+        },
+        {
+          "index": 32,
+          "char": "The",
+          "start": 732672,
+          "end": 738816
+        },
+        {
+          "index": 33,
+          "char": "type",
+          "start": 738816,
+          "end": 755712
+        },
+        {
+          "index": 34,
+          "char": "strikes",
+          "start": 755712,
+          "end": 789504
+        },
+        {
+          "index": 35,
+          "char": "and",
+          "start": 804864,
+          "end": 815616
+        },
+        {
+          "index": 36,
+          "char": "prints",
+          "start": 815616,
+          "end": 846336
+        },
+        {
+          "index": 37,
+          "char": "ink",
+          "start": 846336,
+          "end": 863232
+        },
+        {
+          "index": 38,
+          "char": "on",
+          "start": 863232,
+          "end": 875520
+        },
+        {
+          "index": 39,
+          "char": "paper",
+          "start": 875520,
+          "end": 898560
+        },
+        {
+          "index": 40,
+          "char": "The",
+          "start": 918528,
+          "end": 923136
+        },
+        {
+          "index": 41,
+          "char": "typebar",
+          "start": 923136,
+          "end": 946176
+        },
+        {
+          "index": 42,
+          "char": "springs",
+          "start": 946176,
+          "end": 969216
+        },
+        {
+          "index": 43,
+          "char": "back",
+          "start": 969216,
+          "end": 981504
+        },
+        {
+          "index": 44,
+          "char": "The",
+          "start": 989184,
+          "end": 995328
+        },
+        {
+          "index": 45,
+          "char": "escapement",
+          "start": 995328,
+          "end": 1033728
+        },
+        {
+          "index": 46,
+          "char": "moves",
+          "start": 1033728,
+          "end": 1053696
+        },
+        {
+          "index": 47,
+          "char": "the",
+          "start": 1053696,
+          "end": 1059840
+        },
+        {
+          "index": 48,
+          "char": "carriage",
+          "start": 1059840,
+          "end": 1084416
+        },
+        {
+          "index": 49,
+          "char": "one",
+          "start": 1084416,
+          "end": 1101312
+        },
+        {
+          "index": 50,
+          "char": "space",
+          "start": 1101312,
+          "end": 1124352
+        },
+        {
+          "index": 51,
+          "char": "left",
+          "start": 1124352,
+          "end": 1144320
+        },
+        {
+          "index": 52,
+          "char": "That",
+          "start": 1155072,
+          "end": 1167360
+        },
+        {
+          "index": 53,
+          "char": "leaves",
+          "start": 1167360,
+          "end": 1187328
+        },
+        {
+          "index": 54,
+          "char": "room",
+          "start": 1187328,
+          "end": 1204224
+        },
+        {
+          "index": 55,
+          "char": "for",
+          "start": 1204224,
+          "end": 1211904
+        },
+        {
+          "index": 56,
+          "char": "the",
+          "start": 1211904,
+          "end": 1218048
+        },
+        {
+          "index": 57,
+          "char": "next",
+          "start": 1218048,
+          "end": 1241088
+        },
+        {
+          "index": 58,
+          "char": "letter",
+          "start": 1241088,
+          "end": 1257984
+        },
+        {
+          "index": 59,
+          "char": "Press",
+          "start": 1279488,
+          "end": 1308672
+        },
+        {
+          "index": 60,
+          "char": "another",
+          "start": 1308672,
+          "end": 1340928
+        },
+        {
+          "index": 61,
+          "char": "key",
+          "start": 1340928,
+          "end": 1363968
+        },
+        {
+          "index": 62,
+          "char": "The",
+          "start": 1373184,
+          "end": 1382400
+        },
+        {
+          "index": 63,
+          "char": "same",
+          "start": 1382400,
+          "end": 1410048
+        },
+        {
+          "index": 64,
+          "char": "motion",
+          "start": 1410048,
+          "end": 1446912
+        },
+        {
+          "index": 65,
+          "char": "repeats",
+          "start": 1446912,
+          "end": 1489920
+        },
+        {
+          "index": 66,
+          "char": "Near",
+          "start": 1511424,
+          "end": 1531392
+        },
+        {
+          "index": 67,
+          "char": "the",
+          "start": 1531392,
+          "end": 1539072
+        },
+        {
+          "index": 68,
+          "char": "end",
+          "start": 1539072,
+          "end": 1555968
+        },
+        {
+          "index": 69,
+          "char": "of",
+          "start": 1555968,
+          "end": 1563648
+        },
+        {
+          "index": 70,
+          "char": "the",
+          "start": 1563648,
+          "end": 1572864
+        },
+        {
+          "index": 71,
+          "char": "line",
+          "start": 1572864,
+          "end": 1594368
+        },
+        {
+          "index": 72,
+          "char": "a",
+          "start": 1594368,
+          "end": 1597440
+        },
+        {
+          "index": 73,
+          "char": "bell",
+          "start": 1597440,
+          "end": 1615872
+        },
+        {
+          "index": 74,
+          "char": "rings",
+          "start": 1615872,
+          "end": 1643520
+        },
+        {
+          "index": 75,
+          "char": "Return",
+          "start": 1663488,
+          "end": 1688064
+        },
+        {
+          "index": 76,
+          "char": "the",
+          "start": 1688064,
+          "end": 1694208
+        },
+        {
+          "index": 77,
+          "char": "carriage",
+          "start": 1694208,
+          "end": 1720320
+        },
+        {
+          "index": 78,
+          "char": "for",
+          "start": 1720320,
+          "end": 1729536
+        },
+        {
+          "index": 79,
+          "char": "a",
+          "start": 1729536,
+          "end": 1734144
+        },
+        {
+          "index": 80,
+          "char": "new",
+          "start": 1734144,
+          "end": 1746432
+        },
+        {
+          "index": 81,
+          "char": "line",
+          "start": 1746432,
+          "end": 1767936
+        }
+      ]
+    },
+    {
+      "id": "shot-desk",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "0ms",
+      "start": 0,
+      "end": 220800,
+      "seconds": 0
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "0ms",
+      "start": 0,
+      "end": 220800,
+      "seconds": 0
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "0ms",
+      "start": 0,
+      "end": 220800,
+      "seconds": 0
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "0ms",
+      "start": 0,
+      "end": 220800,
+      "seconds": 0
+    },
+    {
+      "id": "titleIn",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "120ms",
+      "start": 5760,
+      "end": 162240,
+      "seconds": 0.12
+    },
+    {
+      "id": "enCaption0",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "384ms",
+      "start": 18432,
+      "end": 215040,
+      "seconds": 0.384
+    },
+    {
+      "id": "findT",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "480ms",
+      "start": 23040,
+      "end": 204480,
+      "seconds": 0.48
+    },
+    {
+      "id": "sheetIntro",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "guide.word(7)-32ms",
+      "start": 122880,
+      "end": 204960,
+      "seconds": 2.56
+    },
+    {
+      "id": "shot-section",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "4600ms",
+      "start": 220800,
+      "end": 984960,
+      "seconds": 4.6
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "4600ms",
+      "start": 220800,
+      "end": 984960,
+      "seconds": 4.6
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "4600ms",
+      "start": 220800,
+      "end": 984960,
+      "seconds": 4.6
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "4600ms",
+      "start": 220800,
+      "end": 984960,
+      "seconds": 4.6
+    },
+    {
+      "id": "keyCup",
+      "line": 1314,
+      "kind": "mdct",
+      "begin": "guide.word(10)-32ms",
+      "start": 233472,
+      "end": 250368,
+      "seconds": 4.864,
+      "words": []
+    },
+    {
+      "id": "press",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(10)",
+      "start": 235008,
+      "end": 282288,
+      "seconds": 4.896
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(10)",
+      "start": 235008,
+      "end": 779520,
+      "seconds": 4.896
+    },
+    {
+      "id": "keyLever",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(10)",
+      "start": 235008,
+      "end": 779520,
+      "seconds": 4.896
+    },
+    {
+      "id": "downArrow",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(10)",
+      "start": 235008,
+      "end": 294048,
+      "seconds": 4.896
+    },
+    {
+      "id": "bellCrank",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(10)",
+      "start": 235008,
+      "end": 779520,
+      "seconds": 4.896
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(10)",
+      "start": 235008,
+      "end": 779520,
+      "seconds": 4.896
+    },
+    {
+      "id": "shortLink",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(10)",
+      "start": 235008,
+      "end": 779520,
+      "seconds": 4.896
+    },
+    {
+      "id": "rise",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(10)",
+      "start": 235008,
+      "end": 779520,
+      "seconds": 4.896
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(10)",
+      "start": 235008,
+      "end": 779520,
+      "seconds": 4.896
+    },
+    {
+      "id": "pullLink",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(10)",
+      "start": 235008,
+      "end": 779520,
+      "seconds": 4.896
+    },
+    {
+      "id": "enCaption1",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "4896ms",
+      "start": 235008,
+      "end": 466944,
+      "seconds": 4.896
+    },
+    {
+      "id": "keyBottom",
+      "line": 1325,
+      "kind": "mdct",
+      "begin": "press.end-32ms",
+      "start": 280752,
+      "end": 294576,
+      "seconds": 5.849,
+      "words": []
+    },
+    {
+      "id": "keyLeverTag",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(14)-64ms",
+      "start": 288768,
+      "end": 461568,
+      "seconds": 6.016
+    },
+    {
+      "id": "pressure",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(14)-64ms",
+      "start": 288768,
+      "end": 368448,
+      "seconds": 6.016
+    },
+    {
+      "id": "pin",
+      "line": 1334,
+      "kind": "mdct",
+      "begin": "pullLight.begin-32ms",
+      "start": 348672,
+      "end": 364032,
+      "seconds": 7.264,
+      "words": []
+    },
+    {
+      "id": "pullLight",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(17)+64ms",
+      "start": 350208,
+      "end": 430848,
+      "seconds": 7.296
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(17)+64ms",
+      "start": 350208,
+      "end": 407808,
+      "seconds": 7.296
+    },
+    {
+      "id": "linkTag",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(17)+64ms",
+      "start": 350208,
+      "end": 467328,
+      "seconds": 7.296
+    },
+    {
+      "id": "whip",
+      "line": 1344,
+      "kind": "mdct",
+      "begin": "fling.begin-32ms",
+      "start": 402432,
+      "end": 437760,
+      "seconds": 8.384,
+      "words": []
+    },
+    {
+      "id": "fling",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(21)-480ms",
+      "start": 403968,
+      "end": 487488,
+      "seconds": 8.416
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(21)-480ms",
+      "start": 403968,
+      "end": 497568,
+      "seconds": 8.416
+    },
+    {
+      "id": "barTag",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(21)-480ms",
+      "start": 403968,
+      "end": 497568,
+      "seconds": 8.416
+    },
+    {
+      "id": "enCaption2",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "10080ms",
+      "start": 483840,
+      "end": 602112,
+      "seconds": 10.08
+    },
+    {
+      "id": "platenTag",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(23)+32ms",
+      "start": 514560,
+      "end": 805440,
+      "seconds": 10.72
+    },
+    {
+      "id": "paperTag",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(25)-32ms",
+      "start": 537600,
+      "end": 795360,
+      "seconds": 11.2
+    },
+    {
+      "id": "silkTag",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(30)-672ms",
+      "start": 609792,
+      "end": 797952,
+      "seconds": 12.704
+    },
+    {
+      "id": "enCaption3",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "12704ms",
+      "start": 609792,
+      "end": 714240,
+      "seconds": 12.704
+    },
+    {
+      "id": "ribbon",
+      "line": 1367,
+      "kind": "mdct",
+      "begin": "ribbonUp.begin-32ms",
+      "start": 635904,
+      "end": 669696,
+      "seconds": 13.248,
+      "words": []
+    },
+    {
+      "id": "ribbonUp",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(30)-96ms",
+      "start": 637440,
+      "end": 672768,
+      "seconds": 13.28
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(30)-96ms",
+      "start": 637440,
+      "end": 672768,
+      "seconds": 13.28
+    },
+    {
+      "id": "enCaption4",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "15264ms",
+      "start": 732672,
+      "end": 789504,
+      "seconds": 15.264
+    },
+    {
+      "id": "imprint",
+      "line": 1389,
+      "kind": "mdct",
+      "begin": "rise.end-32ms",
+      "start": 777984,
+      "end": 802560,
+      "seconds": 16.208,
+      "words": []
+    },
+    {
+      "id": "impact",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(34)+496ms",
+      "start": 779520,
+      "end": 791280,
+      "seconds": 16.24
+    },
+    {
+      "id": "inkEdge",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(34)+496ms",
+      "start": 779520,
+      "end": 983520,
+      "seconds": 16.24
+    },
+    {
+      "id": "inkView",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "guide.word(35)",
+      "start": 804864,
+      "end": 907584,
+      "seconds": 16.768
+    },
+    {
+      "id": "enCaption5",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "16768ms",
+      "start": 804864,
+      "end": 898560,
+      "seconds": 16.768
+    },
+    {
+      "id": "enCaption6",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "19136ms",
+      "start": 918528,
+      "end": 981504,
+      "seconds": 19.136
+    },
+    {
+      "id": "keyReturn",
+      "line": 1405,
+      "kind": "mdct",
+      "begin": "recoil.begin-32ms",
+      "start": 947712,
+      "end": 986112,
+      "seconds": 19.744,
+      "words": []
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(42)+64ms",
+      "start": 949248,
+      "end": 976608,
+      "seconds": 19.776
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(42)+64ms",
+      "start": 949248,
+      "end": 982560,
+      "seconds": 19.776
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(42)+64ms",
+      "start": 949248,
+      "end": 982560,
+      "seconds": 19.776
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(42)+64ms",
+      "start": 949248,
+      "end": 982560,
+      "seconds": 19.776
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(42)+64ms",
+      "start": 949248,
+      "end": 982560,
+      "seconds": 19.776
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(42)+64ms",
+      "start": 949248,
+      "end": 982560,
+      "seconds": 19.776
+    },
+    {
+      "id": "ribbonDown",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(42)+64ms",
+      "start": 949248,
+      "end": 967200,
+      "seconds": 19.776
+    },
+    {
+      "id": "recoil",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(42)+64ms",
+      "start": 949248,
+      "end": 982560,
+      "seconds": 19.776
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(42)+64ms",
+      "start": 949248,
+      "end": 982560,
+      "seconds": 19.776
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(42)+64ms",
+      "start": 949248,
+      "end": 982560,
+      "seconds": 19.776
+    },
+    {
+      "id": "shot-type",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "20520ms",
+      "start": 984960,
+      "end": 1570560,
+      "seconds": 20.52
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "20520ms",
+      "start": 984960,
+      "end": 1570560,
+      "seconds": 20.52
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "20520ms",
+      "start": 984960,
+      "end": 1570560,
+      "seconds": 20.52
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "20520ms",
+      "start": 984960,
+      "end": 1570560,
+      "seconds": 20.52
+    },
+    {
+      "id": "fixedPoint",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "20520ms",
+      "start": 984960,
+      "end": 1402080,
+      "seconds": 20.52
+    },
+    {
+      "id": "escapementWindow",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "20520ms",
+      "start": 984960,
+      "end": 1272480,
+      "seconds": 20.52
+    },
+    {
+      "id": "enCaption7",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "20608ms",
+      "start": 989184,
+      "end": 1144320,
+      "seconds": 20.608
+    },
+    {
+      "id": "leftward",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "guide.word(48)",
+      "start": 1059840,
+      "end": 1261440,
+      "seconds": 22.08
+    },
+    {
+      "id": "carriageTag",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "guide.word(48)",
+      "start": 1059840,
+      "end": 1221120,
+      "seconds": 22.08
+    },
+    {
+      "id": "fixedDog",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "guide.word(49)-186ms",
+      "start": 1075488,
+      "end": 1135488,
+      "seconds": 22.406
+    },
+    {
+      "id": "looseDog",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "guide.word(49)-186ms",
+      "start": 1075488,
+      "end": 1135488,
+      "seconds": 22.406
+    },
+    {
+      "id": "tripLoose",
+      "line": 1430,
+      "kind": "mdct",
+      "begin": "advance.begin-32ms",
+      "start": 1085952,
+      "end": 1102848,
+      "seconds": 22.624,
+      "words": []
+    },
+    {
+      "id": "paperStep",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(49)+64ms",
+      "start": 1087488,
+      "end": 1135488,
+      "seconds": 22.656
+    },
+    {
+      "id": "advance",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "guide.word(49)+64ms",
+      "start": 1087488,
+      "end": 1135488,
+      "seconds": 22.656
+    },
+    {
+      "id": "oneTooth",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "advance.begin",
+      "start": 1087488,
+      "end": 1135488,
+      "seconds": 22.656
+    },
+    {
+      "id": "pitchMark",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "guide.word(49)+64ms",
+      "start": 1087488,
+      "end": 1217088,
+      "seconds": 22.656
+    },
+    {
+      "id": "stopRack",
+      "line": 1441,
+      "kind": "mdct",
+      "begin": "advance.begin+858ms",
+      "start": 1128672,
+      "end": 1144032,
+      "seconds": 23.514,
+      "words": []
+    },
+    {
+      "id": "newCell",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "guide.word(52)",
+      "start": 1155072,
+      "end": 1377312,
+      "seconds": 24.064
+    },
+    {
+      "id": "enCaption8",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "24064ms",
+      "start": 1155072,
+      "end": 1257984,
+      "seconds": 24.064
+    },
+    {
+      "id": "findY",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "26520ms",
+      "start": 1272960,
+      "end": 1418880,
+      "seconds": 26.52
+    },
+    {
+      "id": "nextKey",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "26520ms",
+      "start": 1272960,
+      "end": 1409280,
+      "seconds": 26.52
+    },
+    {
+      "id": "enCaption9",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "26656ms",
+      "start": 1279488,
+      "end": 1363968,
+      "seconds": 26.656
+    },
+    {
+      "id": "pressY",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(60)-128ms",
+      "start": 1302528,
+      "end": 1357728,
+      "seconds": 27.136
+    },
+    {
+      "id": "enCaption10",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "28608ms",
+      "start": 1373184,
+      "end": 1489920,
+      "seconds": 28.608
+    },
+    {
+      "id": "touch1",
+      "line": 1451,
+      "kind": "mdct",
+      "begin": "lift1.begin-32ms",
+      "start": 1403472,
+      "end": 1412688,
+      "seconds": 29.239,
+      "words": []
+    },
+    {
+      "id": "lift1",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print1.begin-89ms",
+      "start": 1405008,
+      "end": 1414752,
+      "seconds": 29.271
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print1.begin-89ms",
+      "start": 1405008,
+      "end": 1414752,
+      "seconds": 29.271
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print1.begin-89ms",
+      "start": 1405008,
+      "end": 1414752,
+      "seconds": 29.271
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print1.begin-80ms",
+      "start": 1405440,
+      "end": 1415040,
+      "seconds": 29.28
+    },
+    {
+      "id": "slug1",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print1.begin-80ms",
+      "start": 1405440,
+      "end": 1415040,
+      "seconds": 29.28
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print1.begin-80ms",
+      "start": 1405440,
+      "end": 1415040,
+      "seconds": 29.28
+    },
+    {
+      "id": "type1",
+      "line": 1457,
+      "kind": "mdct",
+      "begin": "print1.begin-32ms",
+      "start": 1407744,
+      "end": 1426176,
+      "seconds": 29.328,
+      "words": []
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(64)-32ms",
+      "start": 1408512,
+      "end": 1423392,
+      "seconds": 29.344
+    },
+    {
+      "id": "print1",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(64)-16ms",
+      "start": 1409280,
+      "end": 1409664,
+      "seconds": 29.36
+    },
+    {
+      "id": "openGate",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "29360ms",
+      "start": 1409280,
+      "end": 1466400,
+      "seconds": 29.36
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print1.begin+45ms",
+      "start": 1411440,
+      "end": 1415616,
+      "seconds": 29.405
+    },
+    {
+      "id": "space1",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print1.begin+45ms",
+      "start": 1411440,
+      "end": 1415616,
+      "seconds": 29.405
+    },
+    {
+      "id": "touch2",
+      "line": 1469,
+      "kind": "mdct",
+      "begin": "lift2.begin-32ms",
+      "start": 1466832,
+      "end": 1476048,
+      "seconds": 30.559,
+      "words": []
+    },
+    {
+      "id": "lift2",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print2.begin-89ms",
+      "start": 1468368,
+      "end": 1478112,
+      "seconds": 30.591
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print2.begin-89ms",
+      "start": 1468368,
+      "end": 1478112,
+      "seconds": 30.591
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print2.begin-89ms",
+      "start": 1468368,
+      "end": 1478112,
+      "seconds": 30.591
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print2.begin-80ms",
+      "start": 1468800,
+      "end": 1478400,
+      "seconds": 30.6
+    },
+    {
+      "id": "slug2",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print2.begin-80ms",
+      "start": 1468800,
+      "end": 1478400,
+      "seconds": 30.6
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print2.begin-80ms",
+      "start": 1468800,
+      "end": 1478400,
+      "seconds": 30.6
+    },
+    {
+      "id": "type2",
+      "line": 1475,
+      "kind": "mdct",
+      "begin": "print2.begin-32ms",
+      "start": 1471104,
+      "end": 1489536,
+      "seconds": 30.648,
+      "words": []
+    },
+    {
+      "id": "print2",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(65)+536ms",
+      "start": 1472640,
+      "end": 1473024,
+      "seconds": 30.68
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print2.begin+45ms",
+      "start": 1474800,
+      "end": 1478976,
+      "seconds": 30.725
+    },
+    {
+      "id": "space2",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print2.begin+45ms",
+      "start": 1474800,
+      "end": 1478976,
+      "seconds": 30.725
+    },
+    {
+      "id": "touch3",
+      "line": 1487,
+      "kind": "mdct",
+      "begin": "lift3.begin-32ms",
+      "start": 1505232,
+      "end": 1514448,
+      "seconds": 31.359,
+      "words": []
+    },
+    {
+      "id": "lift3",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print3.begin-89ms",
+      "start": 1506768,
+      "end": 1516512,
+      "seconds": 31.391
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print3.begin-89ms",
+      "start": 1506768,
+      "end": 1516512,
+      "seconds": 31.391
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print3.begin-89ms",
+      "start": 1506768,
+      "end": 1516512,
+      "seconds": 31.391
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print3.begin-80ms",
+      "start": 1507200,
+      "end": 1516800,
+      "seconds": 31.4
+    },
+    {
+      "id": "slug3",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print3.begin-80ms",
+      "start": 1507200,
+      "end": 1516800,
+      "seconds": 31.4
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print3.begin-80ms",
+      "start": 1507200,
+      "end": 1516800,
+      "seconds": 31.4
+    },
+    {
+      "id": "type3",
+      "line": 1493,
+      "kind": "mdct",
+      "begin": "print3.begin-32ms",
+      "start": 1509504,
+      "end": 1527936,
+      "seconds": 31.448,
+      "words": []
+    },
+    {
+      "id": "print3",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(66)-8ms",
+      "start": 1511040,
+      "end": 1511424,
+      "seconds": 31.48
+    },
+    {
+      "id": "enCaption11",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "31488ms",
+      "start": 1511424,
+      "end": 1643520,
+      "seconds": 31.488
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print3.begin+45ms",
+      "start": 1513200,
+      "end": 1517376,
+      "seconds": 31.525
+    },
+    {
+      "id": "space3",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print3.begin+45ms",
+      "start": 1513200,
+      "end": 1517376,
+      "seconds": 31.525
+    },
+    {
+      "id": "touch4",
+      "line": 1505,
+      "kind": "mdct",
+      "begin": "lift4.begin-32ms",
+      "start": 1560912,
+      "end": 1570128,
+      "seconds": 32.519,
+      "words": []
+    },
+    {
+      "id": "lift4",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print4.begin-89ms",
+      "start": 1562448,
+      "end": 1572192,
+      "seconds": 32.551
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print4.begin-89ms",
+      "start": 1562448,
+      "end": 1572192,
+      "seconds": 32.551
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print4.begin-89ms",
+      "start": 1562448,
+      "end": 1572192,
+      "seconds": 32.551
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print4.begin-80ms",
+      "start": 1562880,
+      "end": 1572480,
+      "seconds": 32.56
+    },
+    {
+      "id": "slug4",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print4.begin-80ms",
+      "start": 1562880,
+      "end": 1572480,
+      "seconds": 32.56
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print4.begin-80ms",
+      "start": 1562880,
+      "end": 1572480,
+      "seconds": 32.56
+    },
+    {
+      "id": "type4",
+      "line": 1511,
+      "kind": "mdct",
+      "begin": "print4.begin-32ms",
+      "start": 1565184,
+      "end": 1583616,
+      "seconds": 32.608,
+      "words": []
+    },
+    {
+      "id": "print4",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(70)+64ms",
+      "start": 1566720,
+      "end": 1567104,
+      "seconds": 32.64
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print4.begin+45ms",
+      "start": 1568880,
+      "end": 1573056,
+      "seconds": 32.685
+    },
+    {
+      "id": "space4",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print4.begin+45ms",
+      "start": 1568880,
+      "end": 1573056,
+      "seconds": 32.685
+    },
+    {
+      "id": "shot-chime",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "32720ms",
+      "start": 1570560,
+      "end": 1603200,
+      "seconds": 32.72
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "32720ms",
+      "start": 1570560,
+      "end": 1603200,
+      "seconds": 32.72
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "32720ms",
+      "start": 1570560,
+      "end": 1603200,
+      "seconds": 32.72
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "32720ms",
+      "start": 1570560,
+      "end": 1603200,
+      "seconds": 32.72
+    },
+    {
+      "id": "trip",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "space4.end",
+      "start": 1573056,
+      "end": 1578912,
+      "seconds": 32.772
+    },
+    {
+      "id": "hammer",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "trip.begin",
+      "start": 1573056,
+      "end": 1580160,
+      "seconds": 32.772
+    },
+    {
+      "id": "warning",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "trip.begin",
+      "start": 1573056,
+      "end": 1601136,
+      "seconds": 32.772
+    },
+    {
+      "id": "marginBell",
+      "line": 1613,
+      "kind": "mdct",
+      "begin": "hammer.end-32ms",
+      "start": 1578624,
+      "end": 1660032,
+      "seconds": 32.888,
+      "words": []
+    },
+    {
+      "id": "ringOut",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "trip.begin+148ms",
+      "start": 1580160,
+      "end": 1599120,
+      "seconds": 32.92
+    },
+    {
+      "id": "hammerReset",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "hammer.end",
+      "start": 1580160,
+      "end": 1589280,
+      "seconds": 32.92
+    },
+    {
+      "id": "ringLight",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "hammer.end",
+      "start": 1580160,
+      "end": 1593744,
+      "seconds": 32.92
+    },
+    {
+      "id": "touch5",
+      "line": 1523,
+      "kind": "mdct",
+      "begin": "lift5.begin-32ms",
+      "start": 1599312,
+      "end": 1608528,
+      "seconds": 33.319,
+      "words": []
+    },
+    {
+      "id": "lift5",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print5.begin-89ms",
+      "start": 1600848,
+      "end": 1610592,
+      "seconds": 33.351
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print5.begin-89ms",
+      "start": 1600848,
+      "end": 1610592,
+      "seconds": 33.351
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print5.begin-89ms",
+      "start": 1600848,
+      "end": 1610592,
+      "seconds": 33.351
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print5.begin-80ms",
+      "start": 1601280,
+      "end": 1610880,
+      "seconds": 33.36
+    },
+    {
+      "id": "slug5",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print5.begin-80ms",
+      "start": 1601280,
+      "end": 1610880,
+      "seconds": 33.36
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print5.begin-80ms",
+      "start": 1601280,
+      "end": 1610880,
+      "seconds": 33.36
+    },
+    {
+      "id": "shot-word",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "33400ms",
+      "start": 1603200,
+      "end": 1658880,
+      "seconds": 33.4
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "33400ms",
+      "start": 1603200,
+      "end": 1658880,
+      "seconds": 33.4
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "33400ms",
+      "start": 1603200,
+      "end": 1658880,
+      "seconds": 33.4
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "33400ms",
+      "start": 1603200,
+      "end": 1658880,
+      "seconds": 33.4
+    },
+    {
+      "id": "type5",
+      "line": 1529,
+      "kind": "mdct",
+      "begin": "print5.begin-32ms",
+      "start": 1603584,
+      "end": 1622016,
+      "seconds": 33.408,
+      "words": []
+    },
+    {
+      "id": "print5",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(73)+160ms",
+      "start": 1605120,
+      "end": 1605504,
+      "seconds": 33.44
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print5.begin+45ms",
+      "start": 1607280,
+      "end": 1611456,
+      "seconds": 33.485
+    },
+    {
+      "id": "space5",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print5.begin+45ms",
+      "start": 1607280,
+      "end": 1611456,
+      "seconds": 33.485
+    },
+    {
+      "id": "touch6",
+      "line": 1541,
+      "kind": "mdct",
+      "begin": "lift6.begin-32ms",
+      "start": 1608912,
+      "end": 1618128,
+      "seconds": 33.519,
+      "words": []
+    },
+    {
+      "id": "lift6",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print6.begin-89ms",
+      "start": 1610448,
+      "end": 1620192,
+      "seconds": 33.551
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print6.begin-89ms",
+      "start": 1610448,
+      "end": 1620192,
+      "seconds": 33.551
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print6.begin-89ms",
+      "start": 1610448,
+      "end": 1620192,
+      "seconds": 33.551
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print6.begin-80ms",
+      "start": 1610880,
+      "end": 1620480,
+      "seconds": 33.56
+    },
+    {
+      "id": "slug6",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print6.begin-80ms",
+      "start": 1610880,
+      "end": 1620480,
+      "seconds": 33.56
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print6.begin-80ms",
+      "start": 1610880,
+      "end": 1620480,
+      "seconds": 33.56
+    },
+    {
+      "id": "type6",
+      "line": 1547,
+      "kind": "mdct",
+      "begin": "print6.begin-32ms",
+      "start": 1613184,
+      "end": 1631616,
+      "seconds": 33.608,
+      "words": []
+    },
+    {
+      "id": "print6",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(73)+360ms",
+      "start": 1614720,
+      "end": 1615104,
+      "seconds": 33.64
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print6.begin+45ms",
+      "start": 1616880,
+      "end": 1621056,
+      "seconds": 33.685
+    },
+    {
+      "id": "space6",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print6.begin+45ms",
+      "start": 1616880,
+      "end": 1621056,
+      "seconds": 33.685
+    },
+    {
+      "id": "touch7",
+      "line": 1559,
+      "kind": "mdct",
+      "begin": "lift7.begin-32ms",
+      "start": 1618512,
+      "end": 1627728,
+      "seconds": 33.719,
+      "words": []
+    },
+    {
+      "id": "lift7",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print7.begin-89ms",
+      "start": 1620048,
+      "end": 1629792,
+      "seconds": 33.751
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print7.begin-89ms",
+      "start": 1620048,
+      "end": 1629792,
+      "seconds": 33.751
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print7.begin-89ms",
+      "start": 1620048,
+      "end": 1629792,
+      "seconds": 33.751
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print7.begin-80ms",
+      "start": 1620480,
+      "end": 1630080,
+      "seconds": 33.76
+    },
+    {
+      "id": "slug7",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print7.begin-80ms",
+      "start": 1620480,
+      "end": 1630080,
+      "seconds": 33.76
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print7.begin-80ms",
+      "start": 1620480,
+      "end": 1630080,
+      "seconds": 33.76
+    },
+    {
+      "id": "type7",
+      "line": 1565,
+      "kind": "mdct",
+      "begin": "print7.begin-32ms",
+      "start": 1622784,
+      "end": 1641216,
+      "seconds": 33.808,
+      "words": []
+    },
+    {
+      "id": "print7",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(73)+560ms",
+      "start": 1624320,
+      "end": 1624704,
+      "seconds": 33.84
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print7.begin+45ms",
+      "start": 1626480,
+      "end": 1630656,
+      "seconds": 33.885
+    },
+    {
+      "id": "space7",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print7.begin+45ms",
+      "start": 1626480,
+      "end": 1630656,
+      "seconds": 33.885
+    },
+    {
+      "id": "touch8",
+      "line": 1577,
+      "kind": "mdct",
+      "begin": "lift8.begin-32ms",
+      "start": 1628112,
+      "end": 1637328,
+      "seconds": 33.919,
+      "words": []
+    },
+    {
+      "id": "lift8",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print8.begin-89ms",
+      "start": 1629648,
+      "end": 1639392,
+      "seconds": 33.951
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print8.begin-89ms",
+      "start": 1629648,
+      "end": 1639392,
+      "seconds": 33.951
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print8.begin-89ms",
+      "start": 1629648,
+      "end": 1639392,
+      "seconds": 33.951
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print8.begin-80ms",
+      "start": 1630080,
+      "end": 1639680,
+      "seconds": 33.96
+    },
+    {
+      "id": "slug8",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print8.begin-80ms",
+      "start": 1630080,
+      "end": 1639680,
+      "seconds": 33.96
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print8.begin-80ms",
+      "start": 1630080,
+      "end": 1639680,
+      "seconds": 33.96
+    },
+    {
+      "id": "type8",
+      "line": 1583,
+      "kind": "mdct",
+      "begin": "print8.begin-32ms",
+      "start": 1632384,
+      "end": 1650816,
+      "seconds": 34.008,
+      "words": []
+    },
+    {
+      "id": "print8",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(73)+760ms",
+      "start": 1633920,
+      "end": 1634304,
+      "seconds": 34.04
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print8.begin+45ms",
+      "start": 1636080,
+      "end": 1640256,
+      "seconds": 34.085
+    },
+    {
+      "id": "space8",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print8.begin+45ms",
+      "start": 1636080,
+      "end": 1640256,
+      "seconds": 34.085
+    },
+    {
+      "id": "touch9",
+      "line": 1595,
+      "kind": "mdct",
+      "begin": "lift9.begin-32ms",
+      "start": 1637712,
+      "end": 1646928,
+      "seconds": 34.119,
+      "words": []
+    },
+    {
+      "id": "lift9",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print9.begin-89ms",
+      "start": 1639248,
+      "end": 1648992,
+      "seconds": 34.151
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print9.begin-89ms",
+      "start": 1639248,
+      "end": 1648992,
+      "seconds": 34.151
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print9.begin-89ms",
+      "start": 1639248,
+      "end": 1648992,
+      "seconds": 34.151
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print9.begin-80ms",
+      "start": 1639680,
+      "end": 1649280,
+      "seconds": 34.16
+    },
+    {
+      "id": "slug9",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print9.begin-80ms",
+      "start": 1639680,
+      "end": 1649280,
+      "seconds": 34.16
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print9.begin-80ms",
+      "start": 1639680,
+      "end": 1649280,
+      "seconds": 34.16
+    },
+    {
+      "id": "type9",
+      "line": 1601,
+      "kind": "mdct",
+      "begin": "print9.begin-32ms",
+      "start": 1641984,
+      "end": 1660416,
+      "seconds": 34.208,
+      "words": []
+    },
+    {
+      "id": "print9",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "guide.word(73)+960ms",
+      "start": 1643520,
+      "end": 1643904,
+      "seconds": 34.24
+    },
+    {
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print9.begin+45ms",
+      "start": 1645680,
+      "end": 1649856,
+      "seconds": 34.285
+    },
+    {
+      "id": "space9",
+      "line": 1741,
+      "kind": "motion",
+      "begin": "print9.begin+45ms",
+      "start": 1645680,
+      "end": 1649856,
+      "seconds": 34.285
+    },
+    {
+      "id": "shot-return",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "34560ms",
+      "start": 1658880,
+      "end": 1812480,
+      "seconds": 34.56
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "34560ms",
+      "start": 1658880,
+      "end": 1812480,
+      "seconds": 34.56
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "34560ms",
+      "start": 1658880,
+      "end": 1812480,
+      "seconds": 34.56
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "34560ms",
+      "start": 1658880,
+      "end": 1812480,
+      "seconds": 34.56
+    },
+    {
+      "id": "lever",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "guide.word(75)",
+      "start": 1663488,
+      "end": 1795488,
+      "seconds": 34.656
+    },
+    {
+      "id": "leverTag",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "guide.word(75)",
+      "start": 1663488,
+      "end": 1734048,
+      "seconds": 34.656
+    },
+    {
+      "id": "enCaption12",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "34656ms",
+      "start": 1663488,
+      "end": 1767936,
+      "seconds": 34.656
+    },
+    {
+      "id": "glide",
+      "line": 1691,
+      "kind": "mdct",
+      "begin": "return.begin-32ms",
+      "start": 1675776,
+      "end": 1751040,
+      "seconds": 34.912,
+      "words": []
+    },
+    {
+      "id": "return",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "guide.word(76)-224ms",
+      "start": 1677312,
+      "end": 1733472,
+      "seconds": 34.944
+    },
+    {
+      "id": "lineSpace",
+      "line": 1666,
+      "kind": "mdct",
+      "begin": "feed.begin-32ms",
+      "start": 1732608,
+      "end": 1771008,
+      "seconds": 36.096,
+      "words": []
+    },
+    {
+      "id": "feed",
+      "line": 1742,
+      "kind": "motion",
+      "begin": "guide.word(80)",
+      "start": 1734144,
+      "end": 1760784,
+      "seconds": 36.128
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "37320ms",
+      "start": 1791360,
+      "end": 1812480,
+      "seconds": 37.32
+    },
+    {
+      "line": 1742,
+      "kind": "motion",
+      "begin": "37320ms",
+      "start": 1791360,
+      "end": 1812480,
+      "seconds": 37.32
+    }
+  ],
+  "subtitles": "manual",
+  "captions": [],
+  "audio": {
+    "peak": 0.63612961769104,
+    "firstAudibleSample": 16970,
+    "silent": false
+  }
+}
