@@ -33,6 +33,7 @@ body[data-chapter="index"] .contributors {
   font-weight: 500;
   overflow-wrap: anywhere;
   text-decoration: none;
+  cursor: pointer;
 }
 .contributor-grid .contributor img {
   width: 88px;
@@ -43,6 +44,7 @@ body[data-chapter="index"] .contributors {
   transition: box-shadow .2s ease, transform .2s ease;
   background: #f3f5f9;
 }
+.contributor-grid .contributor span { color: var(--chapter-accent); text-decoration: underline; text-underline-offset: 3px; }
 .contributor-grid .contributor:hover { color: var(--chapter-accent); }
 .contributor-grid .contributor:hover img { transform: translateY(-2px); box-shadow: 0 6px 14px #17263e14; }
 @media(max-width:600px) {
