@@ -146,3 +146,25 @@ body[data-chapter] #opening .hero-project b span{color:inherit;font-style:normal
   .top-nav{gap:4px}
   .top-nav .chapter-link{padding:0 3px}
 }
+
+/* Quiet glass scrollspy: one moving highlight, with a small specular rim. */
+.chapter-sidebar .chapter-subnav{position:relative;isolation:isolate}
+.chapter-sidebar .chapter-subnav.glass-ready::before{
+  content:"";position:absolute;inset:0 1px auto 3px;height:var(--glass-height,36px);
+  transform:translate3d(0,var(--glass-top,0px),0);z-index:0;pointer-events:none;
+  border-radius:10px;border:1px solid #d5def5;
+  background:linear-gradient(145deg,rgba(255,255,255,.88) 0%,rgba(232,238,255,.69) 45%,rgba(216,226,251,.58) 100%);
+  box-shadow:inset 0 1px 1px rgba(255,255,255,.98),inset 0 -1px 2px rgba(158,178,229,.13),0 3px 10px rgba(57,83,156,.075);
+  backdrop-filter:blur(9px) saturate(135%);-webkit-backdrop-filter:blur(9px) saturate(135%);
+  transition:transform .38s cubic-bezier(.22,.9,.27,1),height .3s ease;
+}
+.chapter-sidebar .chapter-subnav a{z-index:1;border-radius:9px;transition:color .18s ease,background .2s ease,box-shadow .2s ease}
+.chapter-sidebar .chapter-subnav.glass-ready a[aria-current="location"]::before{opacity:0}
+.chapter-sidebar .chapter-subnav a[aria-current="location"]{color:#4159bb}
+@media(hover:hover){
+  .chapter-sidebar .chapter-subnav a:not([aria-current="location"]):hover{background:rgba(238,242,252,.62);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px #e9edf7}
+  .chapter-sidebar .chapter-subnav a[aria-current="location"]:hover{background:rgba(255,255,255,.18)}
+}
+@media(prefers-reduced-motion:reduce){
+  .chapter-sidebar .chapter-subnav.glass-ready::before,.chapter-sidebar .chapter-subnav a{transition:none}
+}
