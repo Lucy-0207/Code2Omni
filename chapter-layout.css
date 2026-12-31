@@ -121,3 +121,9 @@ body[data-chapter] #opening .hero-project b span{color:inherit;font-style:normal
 .omni-brand img{width:47px;height:auto}.brand-display img{width:clamp(62px,6.8vw,93px);height:auto}.hero-mark{width:48px;height:auto;margin-right:8px}.brand-display{gap:12px}
 @media(max-width:850px){.omni-brand img{width:39px;height:auto}}
 @media(max-width:540px){.brand-display img{width:61px}.brand-display{gap:8px}}
+
+/* Approved C lockup, with a restrained warm accent against cool blue. */
+.omni-brand,.brand-display h1,body[data-chapter] #opening .hero-project b{font-family:"Avenir Next","Helvetica Neue",Arial,sans-serif;font-weight:600;letter-spacing:-.041em}
+.omni-brand{gap:8px}.omni-brand img{width:29px;height:auto}.brand-display{gap:.85rem}.brand-display img{width:clamp(56px,6.1vw,87px);height:auto}.hero-mark{width:39px;height:auto;margin-right:8px}
+@media(max-width:850px){.omni-brand img{width:27px}}
+@media(max-width:540px){.brand-display img{width:48px}.brand-display{gap:9px}}
